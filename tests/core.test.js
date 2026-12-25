@@ -36,3 +36,11 @@ test('nearby points merge without losing any organizations', () => {
   const groups = core.clusterPoints([{x: 0, y: 0, count: 2}, {x: 5, y: 0, count: 9}, {x: 90, y: 0, count: 1}], 30);
   assert.deepEqual(groups.map(g => g.count), [11, 1]);
 });
+
+test('finance filters follow what a company does, not stray words', () => {
+  const filters = (category, tags, description) => core.financeFilters({category, tags, description});
+  assert.deepEqual(filters('Fintech', ['Tax credits'], 'Prepares research tax credit claims.'), ['Finance']);
+  assert.deepEqual(filters('Fintech', ['Mortgages'], 'AI for lenders.'), ['Finance', 'Credit & lending']);
+  assert.deepEqual(filters('Cybersecurity', ['Payments', 'Fraud'], 'Blocks payment fraud.'), ['Fraud detection']);
+  assert.deepEqual(filters('Robotics', ['Drones'], 'Inspection robots.'), []);
+});

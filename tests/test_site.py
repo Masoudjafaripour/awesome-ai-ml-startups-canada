@@ -168,6 +168,17 @@ class Site(unittest.TestCase):
         self.assertIn('OnDeck', page.locator('.company-card').all_inner_texts().__str__())
         self.assertEqual(page.locator('[data-topic=VLM]').count(), 0)
 
+    def test_finance_filters(self):
+        page = self.open()
+        found = {}
+        for topic in ('Finance', 'Trading & investing', 'Credit & lending', 'Fraud detection', 'Insurance'):
+            page.click(f'[data-topic="{topic}"]')
+            found[topic] = self.count(page)
+            self.assertGreater(found[topic], 3, topic)
+        self.assertEqual(found['Finance'], max(found.values()))
+        shared = self.open('?topic=Fraud%20detection')
+        self.assertEqual(self.count(shared), found['Fraud detection'])
+
     def test_estimated_size_is_labelled(self):
         page = self.open('?q=Acerta')
         self.assertEqual(page.locator('.size').first.inner_text(), '11–50 people (est.)')

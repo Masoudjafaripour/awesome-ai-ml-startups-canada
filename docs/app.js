@@ -15,7 +15,7 @@ const sizeRank=c=>c.size?SIZES.indexOf(c.size.range):-1;
 const sizeText=c=>c.size?`${c.size.range} people${c.size.type.startsWith('estimate')?' (est.)':''}`:'Size unknown';
 const SOURCE_LABELS={'government listing':'Gov. sourced','official company website':'Company sourced','municipal business directory':'Municipal sourced','news report':'Media sourced'};
 const SUPPORT_LABELS={identity:'identity',location:'location',ai_activity:'AI activity'};
-const TOPICS=['LLM','Agents','Robotics','Computer vision','Generative AI','Healthcare','Automation','Geospatial','Autonomous driving','Gaming'];
+const TOPICS=['LLM','Agents','Robotics','Computer vision','Generative AI','Healthcare','Automation','Geospatial','Autonomous driving','Gaming','Forecasting',...Object.keys(AtlasCore.FINANCE_FILTERS)];
 const el=(id)=>document.getElementById(id);
 const html=(s)=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl=(s)=>{try{const u=new URL(s);return ['https:','http:'].includes(u.protocol)?u.href:null;}catch{return null;}};
@@ -59,7 +59,7 @@ function start(){
   fetch('./data/companies.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(`HTTP ${r.status}`);return r.json();}).then(data=>{
     if(!Array.isArray(data))throw Error('Invalid company dataset');
     state.companies=data;
-    for(const c of data)c.searchText=AtlasCore.fold([c.name,c.legal_name,c.city,c.municipality,REGIONS[c.province],c.province,c.category,c.description,...(c.tags||[]),...Object.keys(c.keywords||{})].join(' '));
+    for(const c of data){c.financeFilters=AtlasCore.financeFilters(c);c.searchText=AtlasCore.fold([...c.financeFilters,c.name,c.legal_name,c.city,c.municipality,REGIONS[c.province],c.province,c.category,c.description,...(c.tags||[]),...Object.keys(c.keywords||{})].join(' '));}
     el('companyStat').textContent=data.length;
     el('cityStat').textContent=new Set(data.map(c=>`${c.city}/${c.province}`)).size;
     const cats=[...new Set(data.map(c=>c.category))].sort((a,b)=>a.localeCompare(b));
@@ -81,7 +81,8 @@ function filterCompany(c){
   if(state.city&&c.city!==state.city)return false;
   if(state.category&&c.category!==state.category)return false;
   if(state.savedOnly&&!state.saved.has(c.id))return false;
-  return AtlasCore.matchesQuery(c.searchText,state.search)&&AtlasCore.matchesQuery(c.searchText,state.topic);
+  if(!AtlasCore.matchesQuery(c.searchText,state.search))return false;
+  return Object.hasOwn(AtlasCore.FINANCE_FILTERS,state.topic)?c.financeFilters.includes(state.topic):AtlasCore.matchesQuery(c.searchText,state.topic);
 }
 function update(zoomMap){
   state.filtered=state.companies.filter(filterCompany);

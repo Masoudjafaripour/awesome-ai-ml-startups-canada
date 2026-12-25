@@ -20,6 +20,21 @@ const AtlasCore = {
     [/\bself[- ]driving( cars?| vehicles?)?\b|\bdriverless( cars?| vehicles?)?\b|\bautonomous (cars?|vehicles?)\b/g, 'autonomous driving'],
     [/\b(video ?)?games?\b/g, 'gaming'],
   ],
+  // Finance filters: matched on tags and description, since a word search for
+  // "credit" would also return tax credits. Finance also covers all of Fintech.
+  FINANCE_FILTERS: {
+    'Finance': /\b(financ\w*|bank(s|ing)?|accounting|bookkeeping)\b/,
+    'Trading & investing': /\b(trading|invest(ing|ments?|ors?)|stocks?|portfolio|wealth|capital markets|securiti[sz]ation)\b/,
+    'Credit & lending': /(?<!tax )\bcredit\b(?! unions?)|\b(lend(ing|ers?)?|loans?|mortgages?)\b/,
+    'Fraud detection': /\b(fraud\w*|money[- ]laundering|financial crimes?|manipulated|altered)\b/,
+    'Insurance': /\b(insurance|insurers?|insurtech)\b/,
+  },
+  financeFilters(company) {
+    const text = AtlasCore.fold([...(company.tags || []), company.description].join(' | '));
+    return Object.entries(AtlasCore.FINANCE_FILTERS)
+      .filter(([name, pattern]) => pattern.test(text) || (name === 'Finance' && company.category === 'Fintech'))
+      .map(([name]) => name);
+  },
   // Accent- and case-insensitive form, so "montreal" matches "Montréal".
   fold(text) {
     return String(text ?? '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().trim();
