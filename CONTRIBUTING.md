@@ -35,6 +35,7 @@ Please don't copy descriptions or import other directories in bulk. Use them onl
 | `logo` | `logos/<id>.png`, stored in `docs/logos/` |
 | `keywords` | Hidden search terms, such as VLM or RAG, each with the page that supports it. Searchable but not shown. `find_keywords.py` suggests them from company websites; keep only what describes the company's own work |
 | `size` | Employee range with its source and check date. Start `type` with `estimate from` for third-party directories, which shows "est." on the site. Leave it out if unknown or if sources conflict |
+| `ai_team` | AI/ML headcount stated by the company or the press: `count` ("13", "200+", "about 200"), `role` (who is counted), `url` and `checked_on`. Never estimate it |
 | `review_note` | A known doubt, shown on the site |
 
 ## Find new companies

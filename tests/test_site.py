@@ -252,6 +252,33 @@ class Site(unittest.TestCase):
         page.reload()
         page.wait_for_selector('.favorite.active')
 
+    def test_open_company_is_in_the_address(self):
+        page = self.open('?city=Toronto&company=waabi')
+        query = lambda: page.evaluate('location.search')
+        self.assertIn('company=waabi', query())
+        for close in (lambda: page.click('#closeCompany'), lambda: page.keyboard.press('Escape'),
+                      lambda: page.evaluate("document.querySelector('#companyDialog').click()")):
+            page.evaluate("showCompany('waabi')")
+            self.assertIn('company=waabi', query())
+            close()
+            page.wait_for_function("!location.search.includes('company')")
+            self.assertIn('city=Toronto', query())
+        self.assertFalse(self.open('?company=nope').evaluate("document.querySelector('#companyDialog').open"))
+
+    def test_details_show_people_and_ai_team(self):
+        page = self.open('?company=sportlogiq')
+        self.assertIn('13 AI researchers', page.inner_text('.detail-people'))
+        page.evaluate("document.querySelector('#companyDialog').close()")
+        page.evaluate("showCompany('waabi')")
+        self.assertIn('Not found', page.inner_text('.detail-people'))
+
+    def test_city_view_keeps_suburban_pins_in_view(self):
+        for query in ('?province=BC&city=Surrey', '?province=ON&city=Ottawa'):
+            page = self.open(query)
+            outside = page.evaluate('''() => { const b = state.map.getBounds();
+                return state.filtered.filter(x => x.location && !b.contains([x.location.lat, x.location.lng])).map(x => x.name); }''')
+            self.assertEqual(outside, [], query)
+
     def test_details_link_and_suggestion(self):
         page = self.open('?company=waabi')
         self.assertIn('supports', page.inner_text('#companyDetail'))

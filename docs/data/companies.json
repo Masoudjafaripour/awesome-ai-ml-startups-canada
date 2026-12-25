@@ -22,7 +22,12 @@
       "Screening"
     ],
     "description": "AI that flags possible low bone density on routine X-rays.",
-    "size": null,
+    "size": {
+      "range": "1–10",
+      "url": "https://www.reveliolabs.com/companies/16-bit/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.16bit.ai/",
     "careers": null,
     "github": null,
@@ -66,7 +71,12 @@
       "Brokers"
     ],
     "description": "Mortgage broker with an AI platform that captures deal data and guides agents.",
-    "size": null,
+    "size": {
+      "range": "201–500",
+      "url": "https://www.reveliolabs.com/companies/8twelve-mortgage/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://8twelve.mortgage/",
     "careers": null,
     "github": null,
@@ -522,11 +532,16 @@
       "Automation"
     ],
     "description": "AI agents that answer customer service questions for large companies.",
-    "size": null,
+    "size": {
+      "range": "201–500",
+      "url": "https://builtin.com/company/ada",
+      "type": "estimate from Built In",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.ada.cx/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/ada.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/ic,033-2026-2027-Q2-515756,current",
@@ -724,7 +739,12 @@
       "Assistants"
     ],
     "description": "AI help for diagnosing and repairing farm equipment.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://builtin.com/company/agvisorpro",
+      "type": "estimate from Built In",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://agvisorpro.com/",
     "careers": null,
     "github": null,
@@ -962,7 +982,12 @@
       "Computer vision": "https://www.airy3d.com/"
     },
     "description": "Single-sensor 3D vision for robots, vehicles and devices.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://builtin.com/company/airy3d",
+      "type": "estimate from Built In",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.airy3d.com/",
     "careers": null,
     "github": null,
@@ -1014,7 +1039,12 @@
       "Agents"
     ],
     "description": "Home care software with AI for scheduling and care coordination.",
-    "size": null,
+    "size": {
+      "range": "501–1,000",
+      "url": "https://alayacare.com/",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://alayacare.com/",
     "careers": null,
     "github": null,
@@ -1275,7 +1305,12 @@
       "Deep learning": "https://www.altislabs.com/about"
     },
     "description": "Predicts cancer treatment outcomes from medical images for clinical trials.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/altis-labs/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.altislabs.com/",
     "careers": null,
     "github": null,
@@ -1484,11 +1519,16 @@
       "Automation"
     ],
     "description": "Vision software that helps factory robots pick, place and inspect parts.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/apera-ai/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.apera.ai/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/apera-ai.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/ic,033-2026-2027-Q2-515761,current",
@@ -1771,7 +1811,12 @@
       "Robotics"
     ],
     "description": "Maker of the game AI Arena, now building ways to evaluate robots and learning agents.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/arenax-labs/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.arenaxlabs.com/",
     "careers": null,
     "github": null,
@@ -1880,7 +1925,7 @@
     "website": "https://arlyx.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/arlyx.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2024-2025-Q4-1026693,current",
@@ -2024,7 +2069,7 @@
     "website": "https://www.arolytics.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/arolytics.png",
     "evidence": [
       {
         "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
@@ -2119,7 +2164,7 @@
     "website": "https://www.artificial.agency/",
     "careers": "https://www.artificial.agency/careers",
     "github": null,
-    "logo": null,
+    "logo": "logos/artificial-agency.png",
     "evidence": [
       {
         "url": "https://www.artificial.agency/",
@@ -2255,7 +2300,12 @@
       "Corporate records"
     ],
     "description": "Entity management and governance software with AI features.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.athennian.com/team",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.athennian.com/",
     "careers": null,
     "github": null,
@@ -2469,7 +2519,12 @@
       "Sales"
     ],
     "description": "Credit qualification software for car dealerships.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://builtin.com/company/autocorp-ai",
+      "type": "estimate from Built In",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://autocorp.ai/",
     "careers": null,
     "github": null,
@@ -2751,7 +2806,12 @@
       "LLM": "https://axonify.com/"
     },
     "description": "AI-assisted training and communication for frontline workers.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/axonify/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://axonify.com/",
     "careers": null,
     "github": null,
@@ -3156,7 +3216,7 @@
     "website": "https://www.benchsci.com/",
     "careers": "https://www.benchsci.com/careers",
     "github": null,
-    "logo": null,
+    "logo": "logos/benchsci.png",
     "evidence": [
       {
         "url": "https://www.benchsci.com/",
@@ -3207,7 +3267,12 @@
       "Fraud detection": "https://benevity.com/"
     },
     "description": "Corporate giving and volunteering software with AI features.",
-    "size": null,
+    "size": {
+      "range": "501–1,000",
+      "url": "https://benevity.com/join-the-team",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://benevity.com/",
     "careers": null,
     "github": null,
@@ -3385,9 +3450,9 @@
     "lat": 49.1063,
     "lng": -122.8251,
     "location": {
-      "lat": 49.232,
-      "lng": -122.63,
-      "precision": "postal code",
+      "lat": 49.05,
+      "lng": -122.785,
+      "precision": "area",
       "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2025-2026-Q2-1032837,current"
     },
     "category": "Fintech",
@@ -3584,7 +3649,12 @@
       "Early detection"
     ],
     "description": "Virtual twins that help detect diseases such as cancer early.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/biotwin/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://biotwin.ai/",
     "careers": null,
     "github": null,
@@ -3785,7 +3855,12 @@
       "AI assistants"
     ],
     "description": "AI-assisted CRM for financial advisors.",
-    "size": null,
+    "size": {
+      "range": "1–10",
+      "url": "https://www.reveliolabs.com/companies/bloks/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.bloks.ai/",
     "careers": null,
     "github": null,
@@ -3983,7 +4058,12 @@
       "Low power"
     ],
     "description": "Very low-power analog chips for running AI on small devices.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/blumind/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://blumind.ai/",
     "careers": null,
     "github": null,
@@ -4087,7 +4167,12 @@
       "Quantum"
     ],
     "description": "Bank with an institute for applied AI and quantum computing.",
-    "size": null,
+    "size": {
+      "range": "1,000+",
+      "url": "https://stockanalysis.com/quote/tsx/BMO/employees/",
+      "type": "company filings via StockAnalysis, worldwide",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.bmo.com/",
     "careers": null,
     "github": null,
@@ -4389,7 +4474,12 @@
       "Optimization"
     ],
     "description": "AI that controls heating and cooling to cut energy use in buildings.",
-    "size": null,
+    "size": {
+      "range": "201–500",
+      "url": "https://www.reveliolabs.com/companies/brainbox-ai/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://brainboxai.com/en/",
     "careers": null,
     "github": null,
@@ -4598,7 +4688,12 @@
       "Automation"
     ],
     "description": "No-code tool that extracts and monitors data from websites.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/browse-ai/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.browse.ai/",
     "careers": null,
     "github": null,
@@ -5055,7 +5150,12 @@
       "LLM": "https://caseway.ai/faqs"
     },
     "description": "AI for legal research, forms and document work.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://caseway.ai/about",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://caseway.ai/",
     "careers": null,
     "github": null,
@@ -5107,7 +5207,12 @@
       "Analytics"
     ],
     "description": "Dairy herd management software with AI decision support.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://cattleytics.com/about",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://cattleytics.com/",
     "careers": null,
     "github": null,
@@ -5525,7 +5630,12 @@
       "Agents"
     ],
     "description": "Bank that built its own generative AI platform, CIBC AI, for employees.",
-    "size": null,
+    "size": {
+      "range": "1,000+",
+      "url": "https://stockanalysis.com/quote/tsx/CM/employees/",
+      "type": "company filings via StockAnalysis, worldwide",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.cibc.com/",
     "careers": null,
     "github": null,
@@ -5676,7 +5786,7 @@
     "website": "https://www.circuitiq.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/circuitiq.png",
     "evidence": [
       {
         "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
@@ -5809,7 +5919,12 @@
       "Devices"
     ],
     "description": "Handheld wireless ultrasound scanners with AI measurement.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://clarius.com/about/careers/",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://clarius.com/",
     "careers": null,
     "github": null,
@@ -5960,7 +6075,12 @@
       "Digital twins": "https://www.climative.ai/advisor/"
     },
     "description": "Property-level energy and climate data for homes and buildings.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/climative/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.climative.ai/",
     "careers": null,
     "github": null,
@@ -6072,7 +6192,12 @@
       "Customer engagement"
     ],
     "description": "Appointment and branch software with AI for banks and credit unions.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/coconut-software/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.coconutsoftware.com/",
     "careers": null,
     "github": null,
@@ -6182,7 +6307,12 @@
       "LLM": "https://www.coginov.com/en/"
     },
     "description": "Document and information management with semantic technology.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.coginov.com/",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.coginov.com/",
     "careers": null,
     "github": null,
@@ -6277,7 +6407,12 @@
       "Planning"
     ],
     "description": "Planning software with AI for corporate learning teams.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/cognota/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://cognota.com/",
     "careers": null,
     "github": null,
@@ -6394,7 +6529,12 @@
       "Knowledge graphs": "https://www.colabsoftware.com/"
     },
     "description": "Design review software with AI checks for engineering teams.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.colabsoftware.com/careers",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.colabsoftware.com/",
     "careers": null,
     "github": null,
@@ -6497,7 +6637,12 @@
       "Proteins"
     ],
     "description": "Uses AI to design drugs that correct misfolded proteins.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/congruence-therapeutics/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://congruencetx.com/",
     "careers": null,
     "github": null,
@@ -6548,7 +6693,12 @@
       "Advisors"
     ],
     "description": "Financial planning software with an AI advice engine.",
-    "size": null,
+    "size": {
+      "range": "201–500",
+      "url": "https://www.reveliolabs.com/companies/conquest-planning/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://conquestplanning.com/",
     "careers": null,
     "github": null,
@@ -6876,7 +7026,12 @@
       "Field reporting"
     ],
     "description": "Collects and analyzes reports from construction and mining crews.",
-    "size": null,
+    "size": {
+      "range": "1–10",
+      "url": "https://www.reveliolabs.com/companies/crewscope/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://crewscope.com/",
     "careers": null,
     "github": null,
@@ -6981,7 +7136,12 @@
       "Assessment"
     ],
     "description": "Online grading platform with AI-assisted assessment.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/crowdmark/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.crowdmark.com/",
     "careers": null,
     "github": null,
@@ -7033,7 +7193,12 @@
       "Control rooms"
     ],
     "description": "AI-powered automation for pipelines and other heavy industry control rooms.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/cruxocm/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://cruxocm.com/",
     "careers": null,
     "github": null,
@@ -7089,7 +7254,7 @@
     "website": "https://www.cyberworksrobotics.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/cyberworks-robotics.png",
     "evidence": [
       {
         "url": "https://www.cyberworksrobotics.com/about",
@@ -7137,7 +7302,12 @@
       "Advisors"
     ],
     "description": "Wealth management platform with AI access to portfolio data for advisors.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/d1g1t/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.d1g1t.com/",
     "careers": null,
     "github": null,
@@ -7458,7 +7628,12 @@
       "Deep learning": "https://deepbreathe.ai/"
     },
     "description": "AI that interprets lung ultrasound at the bedside.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/deep-breathe/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://deepbreathe.ai/",
     "careers": null,
     "github": null,
@@ -7667,11 +7842,16 @@
       "Medical imaging"
     ],
     "description": "AI for breast density and mammography quality.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/densitas/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://densitashealth.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/densitas.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2024-2025-Q2-1021860,current",
@@ -7760,7 +7940,12 @@
       "Deep learning": "https://diagnosmedical.com/"
     },
     "description": "AI that analyzes retinal images to screen for eye and vascular disease.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/diagnos/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://diagnosmedical.com/",
     "careers": null,
     "github": null,
@@ -7851,7 +8036,12 @@
       "Sensors"
     ],
     "description": "Smart street lighting with AI pedestrian detection under development.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.dimonoff.com/about-us/",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.dimonoff.com/",
     "careers": null,
     "github": null,
@@ -7951,7 +8141,12 @@
       "LLM": "https://www.distillersr.com/"
     },
     "description": "AI-assisted software for systematic literature reviews.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/distillersr/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.distillersr.com/",
     "careers": null,
     "github": null,
@@ -8007,7 +8202,12 @@
       "Federated learning": "https://dnastack.com/studies/"
     },
     "description": "Platform for sharing and analyzing genomic and health data.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/dnastack/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://dnastack.com/",
     "careers": null,
     "github": null,
@@ -8114,7 +8314,12 @@
       "Digital twins": "https://draganfly.com/drone-services/"
     },
     "description": "Makes drones and related software for public safety, farming and industry.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/draganfly/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://draganfly.com/",
     "careers": null,
     "github": null,
@@ -8501,7 +8706,12 @@
       "Search and rescue"
     ],
     "description": "AI that helps drone crews spot missing people.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/eagle-eyes-search/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://eagleeyessearch.com/",
     "careers": null,
     "github": null,
@@ -8817,7 +9027,7 @@
     "website": "https://edgeailabs.ca/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/edgeai-labs.png",
     "evidence": [
       {
         "url": "https://www.inuvik.ca/business-directory/business-directory-details-page/?directoryId=TNT-TOI-00000219-6212EBD8-6F03-4A8E-B877-F33B8FC61ECA",
@@ -8856,7 +9066,12 @@
       "Industry"
     ],
     "description": "AI energy management for industrial sites.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/edgecom-energy/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://edgecom.ai/",
     "careers": null,
     "github": null,
@@ -8913,7 +9128,7 @@
     "website": "https://eecomobility.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/eecomobility.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2025-2026-Q1-1030248,current",
@@ -9065,7 +9280,12 @@
       "Reinforcement learning"
     ],
     "description": "EA Sports studio using machine learning for player movement and in-game behaviour.",
-    "size": null,
+    "size": {
+      "range": "1,000+",
+      "url": "https://stockanalysis.com/stocks/ea/employees/",
+      "type": "company filings via StockAnalysis, worldwide",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.ea.com/",
     "careers": null,
     "github": null,
@@ -9113,7 +9333,12 @@
       "Digital twins": "https://elemission.ca/products/"
     },
     "description": "Fast laser-based mineral analysis for mining.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://elemission.ca/about-us/",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://elemission.ca/",
     "careers": null,
     "github": null,
@@ -9170,7 +9395,7 @@
     "website": "https://emaww.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/emaww.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/ic,033-2026-2027-Q2-515903,current",
@@ -9474,7 +9699,7 @@
     "website": "https://www.epicgames.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/epic-games-montreal.png",
     "evidence": [
       {
         "url": "https://www.epicgames.com/site/careers/jobs",
@@ -10292,7 +10517,12 @@
       "Computer vision"
     ],
     "description": "Camera-based AI that spots wildfires early. From Nu Terra Labs.",
-    "size": null,
+    "size": {
+      "range": "1–10",
+      "url": "https://nuterralabs.com/about/",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://nuterralabs.com/",
     "careers": null,
     "github": null,
@@ -10343,7 +10573,7 @@
     "website": "https://www.fireweedai.ca/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/fireweed-ai.png",
     "evidence": [
       {
         "url": "https://www.fireweedai.ca/about",
@@ -10387,7 +10617,7 @@
     "website": "https://fispan.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/fispan.png",
     "evidence": [
       {
         "url": "https://fispan.com/",
@@ -10581,7 +10811,12 @@
       "Wearables"
     ],
     "description": "Wearable ultrasound patch, with AI under development for detecting blood loss.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/flosonics-medical/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://flosonicsmedical.com/",
     "careers": null,
     "github": null,
@@ -10740,7 +10975,12 @@
       "Digital twins"
     ],
     "description": "AI that tailors digital services to each customer, mainly for banks.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/flybits/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.flybits.com/",
     "careers": null,
     "github": null,
@@ -10848,7 +11088,7 @@
     "website": "https://www.formic.ai/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/formic-ai.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/ic,033-2026-2027-Q2-515791,current",
@@ -10994,11 +11234,16 @@
       "Underwriting"
     ],
     "description": "Mortgage origination software using AI.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/fundmore/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://fundmore.ai/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/fundmore-ai.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2026-2027-Q1-1041855,current",
@@ -11108,7 +11353,12 @@
       "LLM": "https://www.futurefit.ai/how-it-works"
     },
     "description": "AI career guidance and workforce development platform.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/futurefit-ai/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.futurefit.ai/",
     "careers": null,
     "github": null,
@@ -11376,7 +11626,12 @@
       "Analytics"
     ],
     "description": "AI-driven platform for managing vehicle fleets.",
-    "size": null,
+    "size": {
+      "range": "1,000+",
+      "url": "https://www.geotab.com/about/",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.geotab.com/",
     "careers": null,
     "github": null,
@@ -11431,7 +11686,12 @@
       "Hyperspectral imaging": "https://www.ghgsat.com/about-us/"
     },
     "description": "Measures greenhouse gas emissions from industrial sites by satellite.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.ghgsat.com/ghgsat-team/",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.ghgsat.com/",
     "careers": null,
     "github": null,
@@ -11691,7 +11951,7 @@
     "website": "https://greenspacehealth.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/greenspace-health.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/ic,033-2026-2027-Q2-515828,current",
@@ -11730,7 +11990,12 @@
       "Computer vision"
     ],
     "description": "AI grain grading for farms and combines.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/ground-truth-agriculture/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://groundtruth.ag/",
     "careers": null,
     "github": null,
@@ -11777,7 +12042,12 @@
       "No-code"
     ],
     "description": "Platform for building AI agents and workflows, with a Vancouver office.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.ycombinator.com/companies/gumloop",
+      "type": "Y Combinator company profile",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.gumloop.com/",
     "careers": null,
     "github": null,
@@ -11885,7 +12155,7 @@
     "website": "https://www.handymetrics.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/handymetrics.png",
     "evidence": [
       {
         "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
@@ -11934,7 +12204,7 @@
     "website": "https://www.haply.co/",
     "careers": "https://www.haply.co/careers",
     "github": null,
-    "logo": null,
+    "logo": "logos/haply-robotics.png",
     "evidence": [
       {
         "url": "https://www.haply.co/careers",
@@ -12032,7 +12302,12 @@
       "Analytics"
     ],
     "description": "AI characters and analytics for game studios and brands.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/helika/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.helika.io/",
     "careers": null,
     "github": null,
@@ -12092,7 +12367,7 @@
     "website": "https://heroai.ca/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/hero-ai.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2026-2027-Q1-1043627,current",
@@ -12279,11 +12554,16 @@
       "Valuation"
     ],
     "description": "Home value estimates based on machine learning.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/honestdoor/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.honestdoor.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/honestdoor.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2022-2023-Q2-994652,current",
@@ -12384,11 +12664,16 @@
       "Mobility"
     ],
     "description": "Self-balancing robotic exoskeleton for people with mobility impairments.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/human-in-motion-robotics/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://humaninmotion.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/human-in-motion-robotics.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/pacifican,240-2025-2026-Q4-00033,current",
@@ -12496,7 +12781,7 @@
     "website": "https://www.humanitas.io/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/humanitas-solutions.png",
     "evidence": [
       {
         "url": "https://www.humanitas.io/",
@@ -12633,7 +12918,12 @@
       "Digital twins": "https://hyperviewhq.com/"
     },
     "description": "Data centre management software with AI-assisted operations.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://hyperviewhq.com/",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://hyperviewhq.com/",
     "careers": null,
     "github": null,
@@ -13355,11 +13645,16 @@
       "Data science"
     ],
     "description": "Home, auto and business insurer that has used AI since 2016.",
-    "size": null,
+    "size": {
+      "range": "1,000+",
+      "url": "https://stockanalysis.com/quote/tsx/IFC/employees/",
+      "type": "company filings via StockAnalysis, worldwide",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.intactfc.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/intact-financial.png",
     "evidence": [
       {
         "url": "https://thelogic.co/news/canadian-insurers-are-using-ai-more-than-their-global-rivals/",
@@ -13403,7 +13698,12 @@
       "Insurance"
     ],
     "description": "Enterprise AI company known for training models on data that stays where it is stored.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/integrate-ai/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.integrate.ai/",
     "careers": null,
     "github": null,
@@ -13551,7 +13851,12 @@
       "Professional services"
     ],
     "description": "Uses AI to map business relationships for law, accounting and finance firms.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.introhive.com/about-introhive/",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.introhive.com/",
     "careers": null,
     "github": null,
@@ -13675,7 +13980,12 @@
       "Digital twins": "https://invision.ai/technology/"
     },
     "description": "Computer vision for traffic, rail and transport safety.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/invision-ai/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://invision.ai/",
     "careers": null,
     "github": null,
@@ -13814,7 +14124,12 @@
       "Consulting"
     ],
     "description": "Builds AI systems for planning and supply chain decisions in large companies.",
-    "size": null,
+    "size": {
+      "range": "201–500",
+      "url": "https://www.reveliolabs.com/companies/ivado-labs/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://ivadolabs.com/fr/",
     "careers": null,
     "github": null,
@@ -14050,7 +14365,7 @@
     "website": "https://kama.ai/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/kama-ai.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/feddevontario,062-2024-2025-Q1-00024,current",
@@ -14413,7 +14728,12 @@
       "Agents"
     ],
     "description": "Supply chain planning software with machine learning and AI agents.",
-    "size": null,
+    "size": {
+      "range": "1,000+",
+      "url": "https://stockanalysis.com/quote/tsx/KXS/employees/",
+      "type": "company filings via StockAnalysis, worldwide",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.kinaxis.com/en",
     "careers": null,
     "github": null,
@@ -14465,7 +14785,12 @@
       "Research"
     ],
     "description": "Lightweight robotic arms for research, medicine and assistance.",
-    "size": null,
+    "size": {
+      "range": "501–1,000",
+      "url": "https://www.reveliolabs.com/companies/kinova/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.kinovarobotics.com/",
     "careers": null,
     "github": null,
@@ -14569,7 +14894,12 @@
       "Explainable AI": "https://knockri.com/"
     },
     "description": "AI-assisted structured assessments for hiring and promotion.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/knockri/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://knockri.com/",
     "careers": null,
     "github": null,
@@ -14733,7 +15063,12 @@
       "Speech recognition": "https://koat.ai/platform"
     },
     "description": "Turns open-source data into real-time intelligence.",
-    "size": null,
+    "size": {
+      "range": "1–10",
+      "url": "https://www.reveliolabs.com/companies/koat-ai/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://koat.ai/",
     "careers": null,
     "github": null,
@@ -14785,7 +15120,12 @@
       "Remote support"
     ],
     "description": "Mixed reality and AI support for frontline workers.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/kognitiv-spark/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.kognitivspark.com/",
     "careers": null,
     "github": null,
@@ -14886,7 +15226,7 @@
     "website": "https://korechi.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/korechi.png",
     "evidence": [
       {
         "url": "https://korechi.com/careers/",
@@ -14984,7 +15324,12 @@
       "Multimodal": "https://www.korrai.com/about-us"
     },
     "description": "Tracks ground movement and risk at mines and infrastructure.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.korrai.com/",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.korrai.com/",
     "careers": null,
     "github": null,
@@ -15042,7 +15387,12 @@
       "LLM": "https://koiosintelligence.ca/about-us/"
     },
     "description": "AI agents for insurance submissions, quotes and service.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/koios-intelligence/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://koiosintelligence.ca/",
     "careers": null,
     "github": null,
@@ -15151,11 +15501,16 @@
       "Predictive maintenance": "https://labscubed.com/"
     },
     "description": "Automated materials testing machines with vision-based measurement.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/labscubed/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://labscubed.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/labscubed.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2024-2025-Q4-1027031,current",
@@ -15311,6 +15666,12 @@
     ],
     "description": "Decision support and AI assistants for defence and security.",
     "size": null,
+    "ai_team": {
+      "count": "25+",
+      "role": "team members trained as data scientists",
+      "url": "https://www.larus.com/who-we-are/",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.larus.com/",
     "careers": null,
     "github": null,
@@ -15435,7 +15796,18 @@
       "Recommendation systems": "https://layer6.ai/"
     },
     "description": "Machine learning research and products within TD Bank Group.",
-    "size": null,
+    "size": {
+      "range": "201–500",
+      "url": "https://stories.td.com/ca/en/article/td-ai-jobs-layer-6",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
+    "ai_team": {
+      "count": "200+",
+      "role": "people in this TD AI group, all roles",
+      "url": "https://stories.td.com/ca/en/article/td-ai-jobs-layer-6",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://layer6.ai/",
     "careers": null,
     "github": null,
@@ -15649,7 +16021,12 @@
       "Leasing"
     ],
     "description": "Leasing automation for residential property managers.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.leasey.ai/about-us/",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.leasey.ai/",
     "careers": null,
     "github": null,
@@ -15766,7 +16143,7 @@
     "website": "https://lenzvu.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/lenzvu.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2026-2027-Q2-1044957,current",
@@ -16229,7 +16606,12 @@
       "Data"
     ],
     "description": "Local data and analysis tools for government teams.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/localintel/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://localintel.com/",
     "careers": null,
     "github": null,
@@ -16325,7 +16707,12 @@
       "Sales"
     ],
     "description": "AI-assisted software for answering requests for proposals.",
-    "size": null,
+    "size": {
+      "range": "201–500",
+      "url": "https://www.reveliolabs.com/companies/loopio/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://loopio.com/",
     "careers": null,
     "github": null,
@@ -16381,7 +16768,7 @@
     "website": "https://loopx.ai/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/loopx.png",
     "evidence": [
       {
         "url": "https://loopx.ai/",
@@ -16643,7 +17030,12 @@
       "Health data"
     ],
     "description": "Predicts health risk for insurers.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/lydia-ai/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://lydia.ai/",
     "careers": null,
     "github": null,
@@ -16696,7 +17088,12 @@
       "Pricing"
     ],
     "description": "AI pricing and sourcing data for electronic components.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/lytica/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.lytica.com/",
     "careers": null,
     "github": null,
@@ -16887,7 +17284,12 @@
       "Design"
     ],
     "description": "Generates and edits home floor plans and renderings from written requirements.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/maket/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.maket.ai/",
     "careers": null,
     "github": null,
@@ -16990,7 +17392,12 @@
       "Computer vision"
     ],
     "description": "AI vision agents for inspecting and sorting products. Legal name Laplace Robotics.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/maneva/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.maneva.ai/",
     "careers": null,
     "github": null,
@@ -17089,7 +17496,18 @@
       "Generative AI"
     ],
     "description": "Insurer ranked among the global leaders in using AI.",
-    "size": null,
+    "size": {
+      "range": "1,000+",
+      "url": "https://stockanalysis.com/quote/tsx/MFC/employees/",
+      "type": "company filings via StockAnalysis, worldwide",
+      "checked_on": "2026-12-24"
+    },
+    "ai_team": {
+      "count": "200",
+      "role": "data scientists and machine learning engineers",
+      "url": "https://www.fintech.ca/2025/06/19/canadian-insurance-punch-global-ai-adoption-index/",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.manulife.com/",
     "careers": null,
     "github": null,
@@ -17133,7 +17551,12 @@
       "3D"
     ],
     "description": "Indoor maps built with AI from floor plans for large venues.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.mappedin.com/about-us/",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.mappedin.com/",
     "careers": null,
     "github": null,
@@ -17392,7 +17815,7 @@
     "website": "https://markitech.ca/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/markitech.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2026-2027-Q2-1045951,current",
@@ -17966,11 +18389,16 @@
       "Sales"
     ],
     "description": "Finds early construction projects from permit and public data.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/mercator-ai/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.mercator.ai/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/mercator-ai.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2025-2026-Q4-1039985,current",
@@ -18125,7 +18553,12 @@
       "Generative AI"
     ],
     "description": "AI-assisted management of regulated customer communications.",
-    "size": null,
+    "size": {
+      "range": "201–500",
+      "url": "https://www.reveliolabs.com/companies/messagepoint/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.messagepoint.com/",
     "careers": null,
     "github": null,
@@ -18237,7 +18670,7 @@
     "website": "https://metegrity.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/metegrity.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2025-2026-Q3-1035693,current",
@@ -18589,7 +19022,12 @@
       "OCR": "https://www.minutebox.com/features/"
     },
     "description": "Corporate records and entity management with AI tools for law firms.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/minutebox/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.minutebox.com/",
     "careers": null,
     "github": null,
@@ -19114,7 +19552,12 @@
       "NLP": "https://www.montrium.com/about"
     },
     "description": "Clinical trial document software with AI-assisted filing.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.montrium.com/",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.montrium.com/",
     "careers": null,
     "github": null,
@@ -19323,7 +19766,7 @@
     "website": "https://muutaa.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/muutaa.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2025-2026-Q4-1037730,current",
@@ -19469,7 +19912,12 @@
       "Deep learning": "https://www.mycionics.ai/about"
     },
     "description": "Robots that pick and handle fragile produce such as mushrooms.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.mycionics.ai/about",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.mycionics.ai/",
     "careers": null,
     "github": null,
@@ -19673,7 +20121,12 @@
       "NLP": "https://nakisa.com/ai-platform/"
     },
     "description": "AI-assisted workforce, lease and finance software for large companies.",
-    "size": null,
+    "size": {
+      "range": "201–500",
+      "url": "https://www.reveliolabs.com/companies/nakisa/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://nakisa.com/",
     "careers": null,
     "github": null,
@@ -19874,7 +20327,12 @@
       "Generative AI"
     ],
     "description": "Bank with an AI team working on prediction, risk and customer service.",
-    "size": null,
+    "size": {
+      "range": "1,000+",
+      "url": "https://stockanalysis.com/quote/tsx/NA/employees/",
+      "type": "company filings via StockAnalysis, worldwide",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.nbc.ca/",
     "careers": null,
     "github": null,
@@ -19926,7 +20384,12 @@
       "AI assistants"
     ],
     "description": "Online training and AI knowledge tools for organizations.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.neovation.com/about/team",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.neovation.com/",
     "careers": null,
     "github": null,
@@ -19978,11 +20441,16 @@
       "Onboarding"
     ],
     "description": "Business credit checks with AI that spots signs of fraud.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/netnow/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.netnow.io/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/netnow.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2025-2026-Q4-1040585,current",
@@ -20082,7 +20550,12 @@
       "Warehouses"
     ],
     "description": "Robotic grippers and AI perception for picking varied objects.",
-    "size": null,
+    "size": {
+      "range": "1–10",
+      "url": "https://www.reveliolabs.com/companies/nexera-robotics/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": null,
     "careers": null,
     "github": null,
@@ -20183,7 +20656,12 @@
       "Inspection"
     ],
     "description": "Drone and AI inspection of dams, bridges and other concrete structures.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.niricson.com/careers/",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.niricson.com/",
     "careers": null,
     "github": null,
@@ -20348,7 +20826,7 @@
     "website": "https://novaresp.ai/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/novaresp.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2023-2024-Q4-1016511,current",
@@ -20399,7 +20877,12 @@
       "Digital twins": "https://novisto.com/solutions/sb-253"
     },
     "description": "AI-supported sustainability reporting for large companies.",
-    "size": null,
+    "size": {
+      "range": "201–500",
+      "url": "https://www.reveliolabs.com/companies/novisto/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://novisto.com/",
     "careers": null,
     "github": null,
@@ -20620,7 +21103,7 @@
     "website": "https://nuleaffarms.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/nuleaf-farms.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/ic,033-2026-2027-Q2-515905,current",
@@ -20660,7 +21143,12 @@
       "Logistics"
     ],
     "description": "Self-driving technology for trucks that move freight between warehouses and yards.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/nuport-robotics/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.nuport.ai/",
     "careers": null,
     "github": null,
@@ -20767,7 +21255,12 @@
       "Multimodal": "https://www.nurau.com/articles/nurau-named-2026-industrial-ai-company-of-the-year-by-mcrock-capital"
     },
     "description": "AI support for frontline managers in warehouses and care settings.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/nurau/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.nurau.com/",
     "careers": null,
     "github": null,
@@ -21029,7 +21522,12 @@
       "Edge AI": "https://oceanaid.ai/"
     },
     "description": "AI fish detection and sizing from boat sonar.",
-    "size": null,
+    "size": {
+      "range": "1–10",
+      "url": "https://www.reveliolabs.com/companies/ocean-aid/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://oceanaid.ai/",
     "careers": null,
     "github": null,
@@ -21251,7 +21749,7 @@
     "website": "https://ondeckai.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/ondeck-fisheries-ai.png",
     "evidence": [
       {
         "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
@@ -21348,7 +21846,7 @@
     "website": "https://www.sovra.com/suppliers/solutions/ontopical/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/ontopical.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/prairiescan,GC-WD-DEO-2024-2025-Q4-175,current",
@@ -21450,7 +21948,12 @@
       "Voice AI"
     ],
     "description": "Voice AI for insurance underwriting.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/opifiny/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://opifiny.com/",
     "careers": null,
     "github": null,
@@ -21638,7 +22141,12 @@
       "Clinical workflow"
     ],
     "description": "AI clinical decision support for dentists.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/oraq-ai/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://oraq.ai/",
     "careers": null,
     "github": null,
@@ -21691,11 +22199,16 @@
       "Investing"
     ],
     "description": "Data and AI for people investing in power, storage and clean fuels.",
-    "size": null,
+    "size": {
+      "range": "201–500",
+      "url": "https://www.reveliolabs.com/companies/orennia/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://orennia.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/orennia.png",
     "evidence": [
       {
         "url": "https://orennia.com/",
@@ -21802,7 +22315,7 @@
     "website": "https://orx.ai/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/orx-ai.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/pacifican,240-2026-2027-Q2-00005,current",
@@ -21899,7 +22412,7 @@
     "website": "https://outerinsights.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/outer-insights.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/ic,033-2026-2027-Q2-515898,current",
@@ -21995,7 +22508,12 @@
       "3D reconstruction": "https://ova.ai/newsroom"
     },
     "description": "Immersive training with an AI instructor and real-time field guidance.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/ova-inc/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://ova.ai/",
     "careers": null,
     "github": null,
@@ -22309,7 +22827,12 @@
       "Testing"
     ],
     "description": "Tests electronics for defects and tampering using physics and AI.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/palitronica/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.palitronica.com/",
     "careers": null,
     "github": null,
@@ -22510,7 +23033,12 @@
       "Open finance"
     ],
     "description": "Portfolio tools for investors, developing AI review of open finance apps.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/passiv/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://passiv.com/",
     "careers": null,
     "github": null,
@@ -22658,7 +23186,12 @@
       "Automation"
     ],
     "description": "Automates back-office payment work for banks and card issuers.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/paytic/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://paytic.ai/",
     "careers": null,
     "github": null,
@@ -22815,7 +23348,7 @@
     "website": "https://penfield.ai/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/penfield.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/ic,033-2026-2027-Q2-515879,current",
@@ -23161,7 +23694,12 @@
       "Explainable AI": "https://www.piinpoint.com/"
     },
     "description": "AI-assisted location analysis for retail and real estate.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/piinpoint/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.piinpoint.com/",
     "careers": null,
     "github": null,
@@ -23361,7 +23899,12 @@
       "Computer vision": "https://www.pleora.com/"
     },
     "description": "Machine vision connectivity and AI inspection tools for manufacturers.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.pleora.com/about-us/",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.pleora.com/",
     "careers": null,
     "github": null,
@@ -23414,7 +23957,12 @@
       "Predictive analytics"
     ],
     "description": "Records and care-coordination software for senior care, with AI features.",
-    "size": null,
+    "size": {
+      "range": "1,000+",
+      "url": "https://pointclickcare.com/company/executive-team/",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://pointclickcare.com/",
     "careers": null,
     "github": null,
@@ -23466,7 +24014,12 @@
       "Knowledge"
     ],
     "description": "Connected-worker software with AI for factory teams.",
-    "size": null,
+    "size": {
+      "range": "201–500",
+      "url": "https://www.reveliolabs.com/companies/poka/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.poka.io/",
     "careers": null,
     "github": null,
@@ -23572,7 +24125,12 @@
       "Accessibility"
     ],
     "description": "Brain-computer interfaces that help people with severe disabilities communicate and play.",
-    "size": null,
+    "size": {
+      "range": "1–10",
+      "url": "https://www.reveliolabs.com/companies/possibility-neurotechnologies/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.possibilityneurotechnologies.com/",
     "careers": null,
     "github": null,
@@ -23616,7 +24174,12 @@
       "Analytics"
     ],
     "description": "Survey platform with AI tools for consulting and private equity firms.",
-    "size": null,
+    "size": {
+      "range": "201–500",
+      "url": "https://www.potloc.com/en/about",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.potloc.com/",
     "careers": null,
     "github": null,
@@ -23659,7 +24222,12 @@
       "Computer vision"
     ],
     "description": "Cameras on collection trucks that spot recycling mistakes.",
-    "size": null,
+    "size": {
+      "range": "1–10",
+      "url": "https://www.reveliolabs.com/companies/prairie-robotics/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.prairierobotics.com/",
     "careers": null,
     "github": null,
@@ -23711,11 +24279,16 @@
       "Robotics"
     ],
     "description": "AI for agriculture, from crop-level sensing to farm reasoning models.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/precision-ai/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.precision.ai/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/precision-ai.png",
     "evidence": [
       {
         "url": "https://www.precision.ai/",
@@ -23821,7 +24394,12 @@
       "Digital twins": "https://www.prevu3d.com/"
     },
     "description": "3D digital twins of industrial sites built from scans.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.prevu3d.com/about/",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.prevu3d.com/",
     "careers": null,
     "github": null,
@@ -24034,7 +24612,12 @@
       "Physical AI"
     ],
     "description": "AI-guided robots that build housing components in factories.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/promise-robotics/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://promiserobotics.com/",
     "careers": null,
     "github": null,
@@ -24144,7 +24727,7 @@
     "website": "https://www.pronavigator.ai/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/pronavigator.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2020-2021-Q4-959489,current",
@@ -24178,11 +24761,16 @@
       "Underwriting"
     ],
     "description": "Uses AI underwriting to lend to people underserved by banks.",
-    "size": null,
+    "size": {
+      "range": "501–1,000",
+      "url": "https://stockanalysis.com/quote/tsx/PRL/employees/",
+      "type": "company filings via StockAnalysis, worldwide",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.propelholdings.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/propel-holdings.png",
     "evidence": [
       {
         "url": "https://www.propelholdings.com/news/propel-launches-next-generation-ai-cash-flow-underwriting-model-partners-with-plaid",
@@ -24377,7 +24965,12 @@
       "Assistants"
     ],
     "description": "AI assistants and document analysis for governments and financial regulators.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://proto.cx/about/",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://proto.cx/",
     "careers": null,
     "github": null,
@@ -24647,7 +25240,7 @@
     "website": "https://qnx.software/en",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/qnx.png",
     "evidence": [
       {
         "url": "https://qnx.software/en/about-qnx/our-story",
@@ -24738,7 +25331,12 @@
       "Computer vision"
     ],
     "description": "Detects corrosion in industrial images using computer vision.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/qualiteas/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": null,
     "careers": null,
     "github": null,
@@ -24868,7 +25466,12 @@
       "Brokers"
     ],
     "description": "AI platform that gives insurance staff quick answers and insights.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/quickfacts/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": null,
     "careers": null,
     "github": null,
@@ -24964,7 +25567,12 @@
       "Payments"
     ],
     "description": "AI purchasing and invoice matching for construction companies.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/quotetome/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://quotetome.com/",
     "careers": null,
     "github": null,
@@ -25107,7 +25715,12 @@
       "LLM": "https://railtown.ai/"
     },
     "description": "Tools for building and monitoring AI agents.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/railtown-ai/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://railtown.ai/",
     "careers": null,
     "github": null,
@@ -25215,7 +25828,12 @@
       "Semiconductors"
     ],
     "description": "Optical connections for AI data centres.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/ranovus/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://ranovus.com/",
     "careers": null,
     "github": null,
@@ -25272,7 +25890,12 @@
       "Computer vision": "https://ravenconnected.com/platform/"
     },
     "description": "AI dashcams and vehicle tracking for commercial fleets.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/raven-connected/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://ravenconnected.com/",
     "careers": null,
     "github": null,
@@ -25528,7 +26151,7 @@
     "website": "https://redwoodai.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/redwood-ai.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2026-2027-Q1-1041856,current",
@@ -25846,7 +26469,7 @@
     "website": "https://resiliocs.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/resiliocs-intelligence.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2026-2027-Q1-1044041,current",
@@ -25952,7 +26575,12 @@
       "Explainable AI": "https://www.retispec.com/solution"
     },
     "description": "AI eye scan for early detection of Alzheimer's disease.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/retispec/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.retispec.com/",
     "careers": null,
     "github": null,
@@ -26322,7 +26950,7 @@
     "website": "https://rnarevive.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/rnarevive.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2026-2027-Q1-1041757,current",
@@ -26356,7 +26984,12 @@
       "Robotics"
     ],
     "description": "Robotic fabrication for construction, with a simulator for planning and controlling industrial robots.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.robimtech.com/about",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.robimtech.com/",
     "careers": null,
     "github": null,
@@ -26409,7 +27042,12 @@
       "Manufacturing"
     ],
     "description": "Grippers, sensors and ready-made cells for collaborative robots.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/robotiq/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://robotiq.com/",
     "careers": null,
     "github": null,
@@ -26705,7 +27343,12 @@
       "Resilience"
     ],
     "description": "Simulated cities and populations used to plan for emergencies and energy change.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/runwithit-synthetics/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://rwisynthetics.com/",
     "careers": null,
     "github": null,
@@ -26803,7 +27446,12 @@
       "LLM": "https://www.getsafety.com/"
     },
     "description": "Finds and blocks vulnerable or malicious software packages, including those pulled in by AI coding tools.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.getsafety.com/careers",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.getsafety.com/",
     "careers": null,
     "github": null,
@@ -26952,7 +27600,7 @@
     "website": "https://www.samdesk.io/",
     "careers": "https://www.samdesk.io/careers",
     "github": null,
-    "logo": null,
+    "logo": "logos/samdesk.png",
     "evidence": [
       {
         "url": "https://www.samdesk.io/",
@@ -27241,7 +27889,12 @@
       "Knowledge graphs": "https://www.schemaapp.com/"
     },
     "description": "Builds content knowledge graphs that help search engines and AI understand websites.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.schemaapp.com/about/",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.schemaapp.com/",
     "careers": null,
     "github": null,
@@ -27449,7 +28102,12 @@
       "Fraud"
     ],
     "description": "Bank with its own AI platform, Scotia Intelligence, for staff and clients.",
-    "size": null,
+    "size": {
+      "range": "1,000+",
+      "url": "https://stockanalysis.com/quote/tsx/BNS/employees/",
+      "type": "company filings via StockAnalysis, worldwide",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.scotiabank.com/",
     "careers": null,
     "github": null,
@@ -27668,7 +28326,12 @@
       "LLM": "https://www.shakudo.io/"
     },
     "description": "Platform for running AI and data tools on infrastructure the customer owns.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/shakudo/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.shakudo.io/",
     "careers": null,
     "github": null,
@@ -27712,7 +28375,12 @@
       "Agents"
     ],
     "description": "Online store platform with Sidekick, an AI assistant for merchants.",
-    "size": null,
+    "size": {
+      "range": "1,000+",
+      "url": "https://stockanalysis.com/stocks/shop/employees/",
+      "type": "company filings via StockAnalysis, worldwide",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.shopify.com/",
     "careers": null,
     "github": null,
@@ -27764,7 +28432,12 @@
       "Pricing"
     ],
     "description": "AI tracking of competitors' prices and promotions.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://shopvision.ai/about-shopvision",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://shopvision.ai/",
     "careers": null,
     "github": null,
@@ -28021,7 +28694,12 @@
       "Video"
     ],
     "description": "AI video tools, including removing identities from footage.",
-    "size": null,
+    "size": {
+      "range": "1–10",
+      "url": "https://www.reveliolabs.com/companies/sigen-ai/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": null,
     "careers": null,
     "github": null,
@@ -28116,7 +28794,12 @@
       "Estimating"
     ],
     "description": "Counts steel and other materials from construction drawings.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/sketchdeck-ai/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://sketchdeck.ai/",
     "careers": null,
     "github": null,
@@ -28345,7 +29028,12 @@
       "Drones": "https://skywatch.com/"
     },
     "description": "Platform for finding, buying and using satellite imagery, with AI-assisted analysis.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/skywatch/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://skywatch.com/",
     "careers": null,
     "github": null,
@@ -28453,7 +29141,12 @@
       "Segmentation": "https://www.snapcyte.com/solutions/"
     },
     "description": "AI image analysis for counting and measuring cells in research labs.",
-    "size": null,
+    "size": {
+      "range": "1–10",
+      "url": "https://www.reveliolabs.com/companies/snapcyte/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.snapcyte.com/",
     "careers": null,
     "github": null,
@@ -28980,7 +29673,12 @@
       "NLP": "https://speakai.co/solutions/"
     },
     "description": "Transcribes and analyzes calls, meetings and interviews.",
-    "size": null,
+    "size": {
+      "range": "1–10",
+      "url": "https://speakai.co/",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://speakai.co/",
     "careers": null,
     "github": null,
@@ -29231,6 +29929,12 @@
       "range": "51–200",
       "url": "https://www.sportlogiq.com/about-us/",
       "type": "company website",
+      "checked_on": "2026-12-24"
+    },
+    "ai_team": {
+      "count": "13",
+      "role": "AI researchers",
+      "url": "https://www.sportlogiq.com/about-us",
       "checked_on": "2026-12-24"
     },
     "website": "https://www.sportlogiq.com/",
@@ -29493,7 +30197,12 @@
       "Analytics"
     ],
     "description": "Hockey data and analytics, with AI search and chat in development.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/stathletes/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://stathletes.com/",
     "careers": null,
     "github": null,
@@ -29602,7 +30311,7 @@
     "website": "https://stemble.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/stemble.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/acoa-apeca,276-2024-2025-Q2-00022,current",
@@ -29801,7 +30510,12 @@
       "Brand protection"
     ],
     "description": "Monitors digital risks, including disinformation and impersonation.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/styx-intelligence/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://styxintel.com/",
     "careers": null,
     "github": null,
@@ -30069,7 +30783,7 @@
     "website": "https://www.symbioticai.ca/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/symbiotic-ai.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2026-2027-Q2-1044309,current",
@@ -30118,7 +30832,12 @@
       "Customer engagement"
     ],
     "description": "Uses behavioural science and AI to help customers resolve overdue bills.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/symend/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.symend.com/",
     "careers": null,
     "github": null,
@@ -30214,7 +30933,12 @@
       "Robotics"
     ],
     "description": "Surgical robotics, brain imaging and planning software.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/synaptive-medical/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.synaptivemedical.com/",
     "careers": null,
     "github": null,
@@ -30322,7 +31046,7 @@
     "website": "https://trex-ai.ca/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/t-rex-ai.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2025-2026-Q3-1036826,current",
@@ -30364,7 +31088,12 @@
       "Inference"
     ],
     "description": "Turns AI models directly into custom chips that run them quickly.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.nextplatform.com/2026/02/19/taalas-etches-ai-models-onto-transistors-to-rocket-boost-inference/4092140",
+      "type": "estimate from The Next Platform",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://taalas.com/",
     "careers": null,
     "github": null,
@@ -30481,7 +31210,7 @@
     "website": "https://www.taiv.tv/",
     "careers": "https://www.taiv.tv/careers",
     "github": null,
-    "logo": null,
+    "logo": "logos/taiv.png",
     "evidence": [
       {
         "url": "https://www.taiv.tv/about",
@@ -30577,7 +31306,12 @@
       "Speech recognition": "https://talkatoo.com/"
     },
     "description": "Dictation and AI record keeping for veterinarians.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/talkatoo/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://talkatoo.com/",
     "careers": null,
     "github": null,
@@ -30918,7 +31652,12 @@
       "Robotics"
     ],
     "description": "Automated system that finds lymph nodes in tissue for cancer pathology.",
-    "size": null,
+    "size": {
+      "range": "1–10",
+      "url": "https://www.tenomix.com/",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.tenomix.com/",
     "careers": null,
     "github": null,
@@ -31133,7 +31872,7 @@
     "website": "https://www.thinkingcap.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/thinkingcap.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/ic,033-2026-2027-Q2-515866,current",
@@ -31172,7 +31911,12 @@
       "Signals"
     ],
     "description": "Radio spectrum monitoring with AI signal analysis.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/thinkrf/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://thinkrf.com/",
     "careers": null,
     "github": null,
@@ -31228,7 +31972,7 @@
     "website": "https://thinkrr.ai/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/thinkrr-ai.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2025-2026-Q4-1037360,current",
@@ -31533,7 +32277,7 @@
     "website": "https://tracel.ai/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/tracel.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2025-2026-Q3-1035907,current",
@@ -31727,7 +32471,12 @@
       "Reinforcement learning"
     ],
     "description": "Games and interactive stories in which players train AI creatures.",
-    "size": null,
+    "size": {
+      "range": "1–10",
+      "url": "https://www.reveliolabs.com/companies/transitional-forms/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.transforms.ai/",
     "careers": null,
     "github": null,
@@ -31929,11 +32678,16 @@
       "Testing"
     ],
     "description": "Tests and protects AI models against attacks.",
-    "size": null,
+    "size": {
+      "range": "1–10",
+      "url": "https://www.reveliolabs.com/companies/trojai/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://troj.ai/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/trojai.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2023-2024-Q1-1004935,current",
@@ -31982,7 +32736,12 @@
       "Automation"
     ],
     "description": "Digital and AI tools for insurance brokers.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/trufla-technology/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.trufla.com/",
     "careers": null,
     "github": null,
@@ -32038,7 +32797,12 @@
       "Fraud detection": "https://www.trulioo.com/"
     },
     "description": "Identity verification and fraud intelligence using machine learning.",
-    "size": null,
+    "size": {
+      "range": "201–500",
+      "url": "https://www.reveliolabs.com/companies/trulioo-information/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.trulioo.com/",
     "careers": null,
     "github": null,
@@ -32641,7 +33405,7 @@
     "website": "https://vegforecast.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/vegforecast.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/ic,033-2026-2027-Q2-515854,current",
@@ -32733,7 +33497,12 @@
       "Fraud detection": "https://verafin.com/"
     },
     "description": "Fraud and money-laundering detection for banks, owned by Nasdaq.",
-    "size": null,
+    "size": {
+      "range": "501–1,000",
+      "url": "https://www.reveliolabs.com/companies/verafin/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://verafin.com/",
     "careers": null,
     "github": null,
@@ -32776,7 +33545,12 @@
       "Hospitals"
     ],
     "description": "Digital twin platform that joins up patient data for hospitals.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/verto-inc/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://verto.health/",
     "careers": null,
     "github": null,
@@ -32878,7 +33652,12 @@
       "Generative AI"
     ],
     "description": "Business video platform with AI-generated sales videos.",
-    "size": null,
+    "size": {
+      "range": "201–500",
+      "url": "https://www.ycombinator.com/companies/vidyard",
+      "type": "Y Combinator company profile",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.vidyard.com/",
     "careers": null,
     "github": null,
@@ -33247,7 +34026,12 @@
       "Cities"
     ],
     "description": "AI video tools for road and city monitoring.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/visual-defence/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.visualdefence.com/",
     "careers": null,
     "github": null,
@@ -33346,7 +34130,12 @@
       "Computer vision": "https://www.vivid-machines.com/"
     },
     "description": "Camera system that counts and measures fruit on the tree for growers.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/vivid-machines/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.vivid-machines.com/",
     "careers": null,
     "github": null,
@@ -33459,7 +34248,12 @@
       "LLM": "https://www.voiceflow.com/research"
     },
     "description": "Platform for designing and running voice and chat agents.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/voiceflow/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.voiceflow.com/",
     "careers": null,
     "github": null,
@@ -33615,7 +34409,12 @@
       "Remote monitoring"
     ],
     "description": "Cellular security cameras with AI detection for remote sites.",
-    "size": null,
+    "size": {
+      "range": "201–500",
+      "url": "https://www.reveliolabs.com/companies/vosker/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.vosker.com/ca/en",
     "careers": null,
     "github": null,
@@ -33815,7 +34614,12 @@
       "Computer vision": "https://vrify.com/product"
     },
     "description": "AI-assisted mineral exploration and 3D project presentations.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://vrify.com/about",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://vrify.com/",
     "careers": null,
     "github": null,
@@ -33870,7 +34674,12 @@
       "Facial recognition": "https://www.videoexpertsgroup.com/"
     },
     "description": "Cloud video surveillance platform with generative AI search.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/vxg/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.videoexpertsgroup.com/",
     "careers": null,
     "github": null,
@@ -33933,7 +34742,7 @@
     "website": "https://waabi.ai/",
     "careers": "https://waabi.ai/careers",
     "github": null,
-    "logo": null,
+    "logo": "logos/waabi.png",
     "evidence": [
       {
         "url": "https://waabi.ai/",
@@ -34024,11 +34833,16 @@
       "Sorting"
     ],
     "description": "Robots that sort waste using AI vision.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/waste-robotics/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://wasterobotic.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/waste-robotics.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2025-2026-Q2-1033515,current",
@@ -34324,7 +35138,7 @@
     "website": "https://wifiglass.ca/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/wifiglass-ai.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2026-2027-Q2-1044083,current",
@@ -34376,7 +35190,7 @@
     "website": "https://www.willowglensystems.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/willowglen-systems.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2022-2023-Q3-999044,current",
@@ -34487,7 +35301,7 @@
     "website": "https://www.wisedocs.ai/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/wisedocs.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2026-2027-Q1-1041715,current",
@@ -34527,7 +35341,12 @@
       "Workforce"
     ],
     "description": "HR software with an AI agent that supports managers.",
-    "size": null,
+    "size": {
+      "range": "201–500",
+      "url": "https://workleap.com/",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://workleap.com/",
     "careers": null,
     "github": null,
@@ -34675,7 +35494,12 @@
       "Hyperspectral imaging"
     ],
     "description": "Hyperspectral satellite imagery and analytics.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/wyvern/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://wyvern.space/",
     "careers": null,
     "github": null,
@@ -34824,7 +35648,7 @@
     "website": "https://www.yokegtm.com/",
     "careers": null,
     "github": null,
-    "logo": null,
+    "logo": "logos/yoke.png",
     "evidence": [
       {
         "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2025-2026-Q2-1032301,current",
@@ -34861,8 +35685,8 @@
     "lat": 49.1063,
     "lng": -122.8251,
     "location": {
-      "lat": 49.23,
-      "lng": -122.621,
+      "lat": 49.05,
+      "lng": -122.785,
       "precision": "area",
       "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2026-2027-Q1-1042048,current"
     },
@@ -34917,7 +35741,12 @@
       "Platform"
     ],
     "description": "AI platform that helps banks manage products and pricing.",
-    "size": null,
+    "size": {
+      "range": "501–1,000",
+      "url": "https://zafin.com/our-story/",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://zafin.com/",
     "careers": null,
     "github": null,

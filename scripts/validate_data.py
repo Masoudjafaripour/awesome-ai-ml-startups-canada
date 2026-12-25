@@ -4,6 +4,7 @@ import math
 import argparse
 import datetime as dt
 import json
+import re
 import sys
 from collections import Counter
 
@@ -17,7 +18,7 @@ SOURCE_TYPES = {'government listing', 'official company website', 'municipal bus
 SUPPORTS = {'identity', 'location', 'ai_activity'}
 REQUIRED = ('id', 'name', 'city', 'province', 'country', 'lat', 'lng', 'category', 'tags',
             'description', 'evidence', 'last_checked')
-OPTIONAL = ('keywords', 'location', 'legal_name', 'municipality', 'website', 'careers', 'github', 'logo', 'size', 'status', 'review_note')
+OPTIONAL = ('keywords', 'location', 'legal_name', 'municipality', 'website', 'careers', 'github', 'logo', 'size', 'ai_team', 'status', 'review_note')
 SIZES = ('1–10', '11–50', '51–200', '201–500', '501–1,000', '1,000+')
 PLACEHOLDER_HOSTS = ('example.com', 'example.org', 'example.net')
 STALE_DAYS = 365
@@ -76,6 +77,22 @@ def check_size(size, today):
     return problems + check_date(size['checked_on'], 'size checked_on', today)
 
 
+def check_ai_team(team, today):
+    """Published AI/ML headcount: a number as stated, who it counts, and the page saying so."""
+    if team is None:
+        return []
+    if not isinstance(team, dict) or set(team) != {'count', 'role', 'url', 'checked_on'}:
+        return ['ai_team needs count, role, url and checked_on']
+    problems = []
+    if not isinstance(team['count'], str) or not re.fullmatch(r'(about )?[1-9][\d,]*\+?', team['count']):
+        problems.append('ai_team count must be a number such as "13", "200+" or "about 200"')
+    if not isinstance(team['role'], str) or not team['role'].strip():
+        problems.append('ai_team role must say who is counted')
+    if not valid_url(team['url']):
+        problems.append('invalid ai_team link')
+    return problems + check_date(team['checked_on'], 'ai_team checked_on', today)
+
+
 def check_location(c):
     """Street-map position: near the company's city, with the page it came from."""
     spot = c.get('location')
@@ -127,7 +144,7 @@ def check_row(c, today):
             problems.append(f'placeholder {key}')
     if c.get('logo') and (c['logo'] != f'logos/{c.get("id")}.png' or not (COMPANIES.parents[1] / c['logo']).is_file()):
         problems.append('logo must be an existing file named logos/<id>.png')
-    problems += check_size(c.get('size'), today) + check_location(c)
+    problems += check_size(c.get('size'), today) + check_ai_team(c.get('ai_team'), today) + check_location(c)
     return problems + check_evidence(c.get('evidence'), today) + check_date(c.get('last_checked'), 'last_checked', today)
 
 

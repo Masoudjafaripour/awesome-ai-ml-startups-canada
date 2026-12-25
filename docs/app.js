@@ -21,7 +21,7 @@ const html=(s)=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>'
 const safeUrl=(s)=>{try{const u=new URL(s);return ['https:','http:'].includes(u.protocol)?u.href:null;}catch{return null;}};
 const place=(c)=>`${c.city}, ${c.province}`;
 const params=new URLSearchParams(location.search);
-const state={companies:[],filtered:[],province:params.get('province')||'',city:params.get('city')||'',category:params.get('category')||'',search:params.get('q')||'',topic:params.get('topic')||'',sort:'name',limit:PAGE,savedOnly:false,saved:new Set(),map:null,markers:null,regions:null};
+const state={companies:[],filtered:[],province:params.get('province')||'',city:params.get('city')||'',category:params.get('category')||'',company:'',search:params.get('q')||'',topic:params.get('topic')||'',sort:'name',limit:PAGE,savedOnly:false,saved:new Set(),map:null,markers:null,regions:null};
 if(!REGIONS[state.province])state.province='';
 try{const initial=JSON.parse(localStorage.getItem('caai-saved')||'[]');state.saved=new Set(Array.isArray(initial)?initial:[]);}catch{}
 
@@ -51,6 +51,7 @@ function start(){
   for(const id of ['suggestBtn','sidebarSuggest','footerSuggest']) el(id).addEventListener('click',()=>el('suggestDialog').showModal());
   el('closeSuggest').addEventListener('click',()=>el('suggestDialog').close());
   el('closeCompany').addEventListener('click',()=>el('companyDialog').close());
+  el('companyDialog').addEventListener('close',()=>{state.company='';syncURL();});
   el('suggestForm').addEventListener('submit',suggest);
   for(const dlg of [el('companyDialog'),el('suggestDialog')])dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close();});
   document.addEventListener('keydown',e=>{if(e.key==='/'&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName)&&!e.ctrlKey&&!e.metaKey){e.preventDefault();el('search').focus();}});
@@ -98,10 +99,14 @@ function update(zoomMap){
   el('savedBtn').setAttribute('aria-pressed',String(state.savedOnly));
   el('savedBtn').innerHTML=`${state.savedOnly?'★':'☆'} Saved <span id="savedCount">${state.saved.size}</span>`;
   for(const b of el('topicChips').querySelectorAll('[data-topic]')){b.classList.toggle('selected',b.dataset.topic===state.topic);b.setAttribute('aria-pressed',String(b.dataset.topic===state.topic));}
-  const q=new URLSearchParams();for(const k of ['province','city','category'])if(state[k])q.set(k,state[k]);
-  if(state.search.trim())q.set('q',state.search.trim());if(state.topic)q.set('topic',state.topic);
-  try{history.replaceState(null,'',location.pathname+(q.toString()?'?'+q.toString():'')+location.hash);}catch{}
+  syncURL();
   renderCards();renderMap(zoomMap);
+}
+// Keep filters and the open company in the address, so any view can be shared.
+function syncURL(){
+  const q=new URLSearchParams();for(const k of ['province','city','category'])if(state[k])q.set(k,state[k]);
+  if(state.search.trim())q.set('q',state.search.trim());if(state.topic)q.set('topic',state.topic);if(state.company)q.set('company',state.company);
+  try{history.replaceState(null,'',location.pathname+(q.toString()?'?'+q.toString():'')+location.hash);}catch{}
 }
 function logo(c){
   return c.logo?`<span class="logo"><img src="./${html(c.logo)}" alt="" width="40" height="40" loading="lazy" /></span>`:`<span class="logo logo-initial" aria-hidden="true">${html(c.name.slice(0,1).toUpperCase())}</span>`;
@@ -129,8 +134,9 @@ function showCompany(id){
   const c=state.companies.find(x=>x.id===id);if(!c)return;
   const official=safeUrl(c.website),careers=safeUrl(c.careers),github=safeUrl(c.github);
   const links=[[official,'Visit website'],[careers,'Careers'],[github,'GitHub']].filter(([u])=>u);
-  el('companyDetail').innerHTML=`<div class="detail-type">${html(c.category)}</div><h2>${html(c.name)}</h2><p class="detail-place">${html(place(c))}, Canada${c.municipality?` · part of ${html(c.municipality)}`:''}</p>${c.legal_name&&c.legal_name!==c.name?`<p class="detail-legal">Listed in the source as ${html(c.legal_name)}</p>`:''}<p>${html(c.description)}</p><div class="detail-chips">${(c.tags||[]).map(t=>`<span>${html(t)}</span>`).join('')}</div><div class="detail-links">${links.map(([u,t])=>`<a href="${html(u)}" target="_blank" rel="noopener noreferrer">${t}</a>`).join('')}</div><div class="evidence-box"><h3>Sources</h3>${(c.evidence||[]).map(e=>`<p>${html(e.type)} · checked ${html(e.checked_on)}${e.supports?` · supports ${html(e.supports.map(s=>SUPPORT_LABELS[s]||s).join(', '))}`:''}<br/><a href="${html(safeUrl(e.url)||'#')}" target="_blank" rel="noopener noreferrer">${html(e.url)}</a></p>`).join('')}${c.review_note?`<p class="review-note"><strong>Needs another look:</strong> ${html(c.review_note)}</p>`:''}${c.size?`<p>Company size: ${html(c.size.range)} people. ${html(c.size.type)}, checked ${html(c.size.checked_on)}.<br/><a href="${html(safeUrl(c.size.url)||'#')}" target="_blank" rel="noopener noreferrer">${html(c.size.url)}</a></p>`:''}<p>${c.location?`Map position: ${c.location.precision==='area'?'approximate area':'postal code'}, from <a href="${html(safeUrl(c.location.url)||'#')}" target="_blank" rel="noopener noreferrer">this source</a>.`:'No address found, so it has no pin on the city map.'} Startup status, hiring and company ownership may have changed.</p></div>`;
-  el('companyDialog').showModal();
+  el('companyDetail').innerHTML=`<div class="detail-type">${html(c.category)}</div><h2>${html(c.name)}</h2><p class="detail-place">${html(place(c))}, Canada${c.municipality?` · part of ${html(c.municipality)}`:''}</p>${c.legal_name&&c.legal_name!==c.name?`<p class="detail-legal">Listed in the source as ${html(c.legal_name)}</p>`:''}<p>${html(c.description)}</p><div class="detail-chips">${(c.tags||[]).map(t=>`<span>${html(t)}</span>`).join('')}</div><dl class="detail-people"><div><dt>People</dt><dd>${c.size?html(sizeText(c).replace(' people','')):'Not found'}</dd></div><div><dt>AI/ML team</dt><dd>${c.ai_team?`${html(c.ai_team.count)} <small>${html(c.ai_team.role)}</small>`:'Not found'}</dd></div></dl><div class="detail-links">${links.map(([u,t])=>`<a href="${html(u)}" target="_blank" rel="noopener noreferrer">${t}</a>`).join('')}</div><div class="evidence-box"><h3>Sources</h3>${(c.evidence||[]).map(e=>`<p>${html(e.type)} · checked ${html(e.checked_on)}${e.supports?` · supports ${html(e.supports.map(s=>SUPPORT_LABELS[s]||s).join(', '))}`:''}<br/><a href="${html(safeUrl(e.url)||'#')}" target="_blank" rel="noopener noreferrer">${html(e.url)}</a></p>`).join('')}${c.review_note?`<p class="review-note"><strong>Needs another look:</strong> ${html(c.review_note)}</p>`:''}${c.size?`<p>Company size: ${html(c.size.range)} people. ${html(c.size.type)}, checked ${html(c.size.checked_on)}.<br/><a href="${html(safeUrl(c.size.url)||'#')}" target="_blank" rel="noopener noreferrer">${html(c.size.url)}</a></p>`:''}${c.ai_team?`<p>AI/ML team: ${html(c.ai_team.count)} ${html(c.ai_team.role)}. Checked ${html(c.ai_team.checked_on)}.<br/><a href="${html(safeUrl(c.ai_team.url)||'#')}" target="_blank" rel="noopener noreferrer">${html(c.ai_team.url)}</a></p>`:''}<p>${c.location?`Map position: ${c.location.precision==='area'?'approximate area':'postal code'}, from <a href="${html(safeUrl(c.location.url)||'#')}" target="_blank" rel="noopener noreferrer">this source</a>.`:'No address found, so it has no pin on the city map.'} Startup status, hiring and company ownership may have changed.</p></div>`;
+  if(!el('companyDialog').open)el('companyDialog').showModal();
+  state.company=id;syncURL();
 }
 function resetFilters(){Object.assign(state,{search:'',province:'',city:'',category:'',topic:'',savedOnly:false,limit:PAGE});el('search').value='';el('provinceSelect').value='';el('categorySelect').value='';updateCities();update(true);}
 const MAP_HOME=[[41,-141],[71,-52]];
@@ -243,10 +249,10 @@ function renderLabels(){
   }
 }
 function showCity(city){
-  // Filtered: frame every match. Otherwise frame those near the centre, so one distant suburb does not shrink the map.
+  // Filtered: frame every match. Otherwise leave out a few distant companies only where they would shrink a busy city.
   const inCity=list=>list.filter(c=>c.city===city.city&&c.province===city.province&&c.location),matching=inCity(state.filtered),all=inCity(state.companies),filtered=matching.length>0&&matching.length<all.length;
   const here=(filtered?matching:all).map(c=>L.latLng(c.location.lat,c.location.lng));
-  const centre=L.latLng(city.lat,city.lng),near=here.filter(p=>p.distanceTo(centre)<15000),points=near.length&&!filtered?near:here;
+  const centre=L.latLng(city.lat,city.lng),near=here.filter(p=>p.distanceTo(centre)<15000),points=!filtered&&near.length>=10&&here.length-near.length<=near.length*.05?near:here;
   if(!points.length){state.map.setView(centre,12,{animate:false});return;}
   const bounds=L.latLngBounds(points),zoom=Math.floor(state.map.getBoundsZoom(bounds,false,L.point(80,80)));
   state.map.setView(bounds.getCenter(),Math.max(STREET_ZOOM,Math.min(zoom,14)),{animate:false});
