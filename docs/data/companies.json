@@ -51,7 +51,8 @@
     "tags": [
       "Robotics",
       "Mobility",
-      "Airports"
+      "Airports",
+      "Autonomous driving"
     ],
     "description": "Self-driving mobility devices that carry travellers through airports.",
     "size": null,
@@ -1175,6 +1176,99 @@
     "review_note": null
   },
   {
+    "id": "arbelos-interactive",
+    "name": "Arbelos Interactive",
+    "legal_name": "Arbelos Interactive Corp.",
+    "city": "Hamilton",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.2501,
+    "lng": -79.8496,
+    "category": "Media & Creative",
+    "tags": [
+      "Gaming",
+      "Computer vision",
+      "Tabletop"
+    ],
+    "description": "Game engineering studio combining computer vision and projection for tabletop games.",
+    "size": null,
+    "website": "https://www.arbelosinteractive.com/",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2024-2025-Q4-1026977,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://www.arbelosinteractive.com/about",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "arenax-labs",
+    "name": "ArenaX Labs",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "Media & Creative",
+    "tags": [
+      "Gaming",
+      "Reinforcement learning",
+      "Robotics"
+    ],
+    "description": "Maker of the game AI Arena, now building ways to evaluate robots and learning agents.",
+    "size": null,
+    "website": "https://www.arenaxlabs.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/arenax-labs.png",
+    "evidence": [
+      {
+        "url": "https://betakit.com/arenax-labs-closes-6-million-to-develop-ai-powered-battle-game/",
+        "type": "news report",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://www.arenaxlabs.com/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
     "id": "areto-labs",
     "name": "Areto Labs",
     "legal_name": "Areto Labs Inc.",
@@ -1213,6 +1307,44 @@
         "checked_on": "2026-12-24",
         "supports": [
           "identity",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "arlyx",
+    "name": "ARLYX",
+    "legal_name": "Arlyx Technologies Inc.",
+    "city": "Québec City",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 46.8139,
+    "lng": -71.2082,
+    "category": "Mobility & Transport",
+    "tags": [
+      "Autonomous driving",
+      "Mining",
+      "Electric vehicles"
+    ],
+    "description": "Self-driving electric vehicles that move material in underground mines.",
+    "size": null,
+    "website": "https://arlyx.com/",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2024-2025-Q4-1026693,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
           "ai_activity"
         ]
       }
@@ -1481,6 +1613,53 @@
       },
       {
         "url": "https://www.athennian.com/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "au-zone-technologies",
+    "name": "Au-Zone Technologies",
+    "legal_name": "11811347 Canada Inc.",
+    "city": "Calgary",
+    "municipality": null,
+    "province": "AB",
+    "country": "CA",
+    "lat": 51.0447,
+    "lng": -114.0719,
+    "category": "Computer Vision",
+    "tags": [
+      "Autonomous driving",
+      "Radar",
+      "Off-road vehicles"
+    ],
+    "description": "Radar and camera perception for off-road vehicles, farm machines and robots.",
+    "size": null,
+    "website": "https://www.au-zone.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/au-zone-technologies.png",
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2023-2024-Q2-1008728,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://www.au-zone.com/about-us",
         "type": "official company website",
         "checked_on": "2026-12-24",
         "supports": [
@@ -2407,6 +2586,52 @@
         "supports": [
           "identity",
           "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "botni-vision",
+    "name": "Botni.Vision",
+    "legal_name": "Botni Vision Inc.",
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "category": "Media & Creative",
+    "tags": [
+      "Gaming",
+      "Video search",
+      "Media"
+    ],
+    "description": "AI search and processing of video, aimed at the game industry.",
+    "size": null,
+    "website": "https://botni.vision/",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/ced-dec,093-2024-2025-Q3-00157,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://botni.vision/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity"
         ]
       }
     ],
@@ -3839,6 +4064,53 @@
     "review_note": null
   },
   {
+    "id": "copilot-co",
+    "name": "CoPilot Co.",
+    "legal_name": "CoPilot Collective Inc.",
+    "city": "Winnipeg",
+    "municipality": null,
+    "province": "MB",
+    "country": "CA",
+    "lat": 49.8951,
+    "lng": -97.1384,
+    "category": "Media & Creative",
+    "tags": [
+      "Gaming",
+      "Virtual production",
+      "Unreal Engine"
+    ],
+    "description": "Production studio behind FlightDeck, an AI tool for building scenes in Unreal Engine.",
+    "size": null,
+    "website": "https://www.copilotco.io/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/copilot-co.png",
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2024-2025-Q3-1025974,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://www.copilotco.io/virtual-production",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
     "id": "copoly-ai",
     "name": "Copoly.ai",
     "legal_name": "Copoly.AI Inc.",
@@ -4118,6 +4390,52 @@
       },
       {
         "url": "https://www.crowdmark.com/privacy",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "cyberworks-robotics",
+    "name": "Cyberworks Robotics",
+    "legal_name": null,
+    "city": "Markham",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.8668,
+    "lng": -79.2663,
+    "category": "Robotics",
+    "tags": [
+      "Autonomous driving",
+      "Wheelchairs",
+      "Navigation"
+    ],
+    "description": "Self-driving navigation for wheelchairs, floor scrubbers and material carts.",
+    "size": null,
+    "website": "https://www.cyberworksrobotics.com/",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://www.cyberworksrobotics.com/about",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://www.cyberworksrobotics.com/contact-us",
         "type": "official company website",
         "checked_on": "2026-12-24",
         "supports": [
@@ -6436,8 +6754,8 @@
     "category": "Geospatial",
     "tags": [
       "Mapping",
-      "Autonomous vehicles",
-      "Smart cities"
+      "Smart cities",
+      "Autonomous driving"
     ],
     "keywords": {
       "Digital twins": "https://geomate.ai/",
@@ -6825,6 +7143,53 @@
       },
       {
         "url": "https://hectiq.ai/en",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "helika",
+    "name": "Helika",
+    "legal_name": "12835347 Canada Inc.",
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "category": "Media & Creative",
+    "tags": [
+      "Gaming",
+      "Characters",
+      "Analytics"
+    ],
+    "description": "AI characters and analytics for game studios and brands.",
+    "size": null,
+    "website": "https://www.helika.io/",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/ced-dec,093-2025-2026-Q3-00190,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://www.helika.io/",
         "type": "official company website",
         "checked_on": "2026-12-24",
         "supports": [
@@ -7422,6 +7787,54 @@
     "review_note": null
   },
   {
+    "id": "insights-gg",
+    "name": "Insights.gg",
+    "legal_name": "Insights Gaming Inc.",
+    "city": "Vancouver",
+    "municipality": null,
+    "province": "BC",
+    "country": "CA",
+    "lat": 49.2827,
+    "lng": -123.1207,
+    "category": "Media & Creative",
+    "tags": [
+      "Gaming",
+      "Esports",
+      "Video"
+    ],
+    "description": "Game recording and review tools with AI highlights for players and esports teams.",
+    "size": null,
+    "website": "https://insights.gg/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/insights-gg.png",
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2024-2025-Q2-1021446,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://insights.gg/privacy",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
     "id": "instage",
     "name": "InStage",
     "legal_name": "2618991 ONTARIO INC.",
@@ -7485,7 +7898,7 @@
     "tags": [
       "Simulation",
       "World models",
-      "Autonomy"
+      "Autonomous driving"
     ],
     "keywords": {
       "Diffusion models": "https://www.inverted.ai/company",
@@ -7571,6 +7984,52 @@
       },
       {
         "url": "https://invision.ai/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "jali-research",
+    "name": "JALI Research",
+    "legal_name": "JALI Research Inc.",
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "Media & Creative",
+    "tags": [
+      "Gaming",
+      "Animation",
+      "Lip sync"
+    ],
+    "description": "Automatic lip sync and facial animation for game and film characters.",
+    "size": null,
+    "website": "https://jaliresearch.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/jali-research.png",
+    "evidence": [
+      {
+        "url": "https://jaliresearch.com/pressreleases/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      },
+      {
+        "url": "https://jaliresearch.com/careers/",
         "type": "official company website",
         "checked_on": "2026-12-24",
         "supports": [
@@ -8145,6 +8604,44 @@
         "checked_on": "2026-12-24",
         "supports": [
           "identity",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "korechi",
+    "name": "Korechi",
+    "legal_name": "Korechi Innovations Inc.",
+    "city": "Oshawa",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.9001,
+    "lng": -78.8496,
+    "category": "AgTech",
+    "tags": [
+      "Autonomous driving",
+      "Farming",
+      "Golf"
+    ],
+    "description": "Self-driving robots for farm fields and golf courses.",
+    "size": null,
+    "website": "https://korechi.com/",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://korechi.com/careers/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
           "ai_activity"
         ]
       }
@@ -8951,6 +9448,44 @@
     "review_note": null
   },
   {
+    "id": "locusx",
+    "name": "LocusX",
+    "legal_name": "LocusX Inc.",
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "category": "Media & Creative",
+    "tags": [
+      "Gaming",
+      "Debugging",
+      "Developer tools"
+    ],
+    "description": "KAIRO, an AI tool that finds and fixes bugs in video game code.",
+    "size": null,
+    "website": "https://www.locusx.ai/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/locusx.png",
+    "evidence": [
+      {
+        "url": "https://www.locusx.ai/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
     "id": "loopio",
     "name": "Loopio",
     "legal_name": null,
@@ -8984,6 +9519,52 @@
       },
       {
         "url": "https://loopio.com/contact/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "loopx",
+    "name": "LoopX",
+    "legal_name": "LoopX Innovation Inc.",
+    "city": "Sudbury",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 46.4917,
+    "lng": -80.993,
+    "category": "Industrial AI",
+    "tags": [
+      "Autonomous driving",
+      "Mining",
+      "Collision avoidance"
+    ],
+    "description": "Thermal and vision AI that prevents mining vehicle collisions and prepares fleets for autonomy.",
+    "size": null,
+    "website": "https://loopx.ai/",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://loopx.ai/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://loopx.ai/contact",
         "type": "official company website",
         "checked_on": "2026-12-24",
         "supports": [
@@ -10468,6 +11049,44 @@
     "review_note": null
   },
   {
+    "id": "mojow-autonomous-solutions",
+    "name": "Mojow Autonomous Solutions",
+    "legal_name": "Mojow Autonomous Solutions Inc.",
+    "city": "White City",
+    "municipality": null,
+    "province": "SK",
+    "country": "CA",
+    "lat": 50.4334,
+    "lng": -104.3678,
+    "category": "AgTech",
+    "tags": [
+      "Autonomous driving",
+      "Tractors",
+      "Computer vision"
+    ],
+    "description": "EYEBOX, a camera and computing kit that lets farm tractors drive themselves.",
+    "size": null,
+    "website": "https://mojow.ca/",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2024-2025-Q3-1024032,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "Its website could not be read automatically. Listing rests on a federal grant record."
+  },
+  {
     "id": "molecular-forecaster",
     "name": "Molecular Forecaster",
     "legal_name": "MOLECULAR FORECASTER INC.",
@@ -11506,6 +12125,52 @@
     "review_note": null
   },
   {
+    "id": "nuport-robotics",
+    "name": "NuPort Robotics",
+    "legal_name": "NuPort Robotics Inc.",
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "Mobility & Transport",
+    "tags": [
+      "Autonomous driving",
+      "Trucks",
+      "Logistics"
+    ],
+    "description": "Self-driving technology for trucks that move freight between warehouses and yards.",
+    "size": null,
+    "website": "https://www.nuport.ai/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/nuport-robotics.png",
+    "evidence": [
+      {
+        "url": "https://www.nuport.ai/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://www.nuport.ai/contact",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
     "id": "nuralogix",
     "name": "NuraLogix",
     "legal_name": null,
@@ -12209,6 +12874,44 @@
     "review_note": null
   },
   {
+    "id": "otto",
+    "name": "OTTO",
+    "legal_name": null,
+    "city": "Kitchener",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.4516,
+    "lng": -80.4925,
+    "category": "Robotics",
+    "tags": [
+      "Autonomous driving",
+      "Factories",
+      "Material handling"
+    ],
+    "description": "Self-driving vehicles that move pallets and carts in factories. Part of Rockwell Automation; formerly OTTO Motors.",
+    "size": null,
+    "website": "https://ottomotors.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/otto.png",
+    "evidence": [
+      {
+        "url": "https://ottomotors.com/company/newsroom/press-releases/otto-motors-named-top-20-ai-companies-to-watch-in-canada/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
     "id": "outer-insights",
     "name": "Outer Insights",
     "legal_name": "1442008 B.C. Ltd.",
@@ -12478,6 +13181,53 @@
         "supports": [
           "identity",
           "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "paidia-gaming",
+    "name": "Paidia Gaming",
+    "legal_name": "Paidia Esports Inc.",
+    "city": "Vancouver",
+    "municipality": null,
+    "province": "BC",
+    "country": "CA",
+    "lat": 49.2827,
+    "lng": -123.1207,
+    "category": "Media & Creative",
+    "tags": [
+      "Gaming",
+      "Esports",
+      "Tournaments"
+    ],
+    "description": "Esports tournament platform with AI help for organizers and players.",
+    "size": null,
+    "website": "https://www.paidiagaming.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/paidia-gaming.png",
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2023-2024-Q3-1013796,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://www.paidiagaming.com/bot",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
           "ai_activity"
         ]
       }
@@ -12938,6 +13688,53 @@
       },
       {
         "url": "https://www.piinpoint.com/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "pilotier",
+    "name": "Pilotier",
+    "legal_name": "12914433 Canada Inc.",
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "category": "Mobility & Transport",
+    "tags": [
+      "Autonomous driving",
+      "Cars",
+      "Perception"
+    ],
+    "description": "Camera-first self-driving software for cars on city roads.",
+    "size": null,
+    "website": "https://www.pilotier.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/pilotier.png",
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2023-2024-Q3-1013486,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://www.pilotier.com/",
         "type": "official company website",
         "checked_on": "2026-12-24",
         "supports": [
@@ -13790,6 +14587,44 @@
     "review_note": null
   },
   {
+    "id": "qnx",
+    "name": "QNX",
+    "legal_name": null,
+    "city": "Ottawa",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 45.4215,
+    "lng": -75.6972,
+    "category": "Mobility & Transport",
+    "tags": [
+      "Autonomous driving",
+      "Operating systems",
+      "Automotive"
+    ],
+    "description": "Safety-certified operating system used in cars, robots and driver assistance systems. Part of BlackBerry.",
+    "size": null,
+    "website": "https://qnx.software/en",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://qnx.software/en/about-qnx/our-story",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
     "id": "qohash",
     "name": "Qohash",
     "legal_name": "Qohash Inc.",
@@ -14172,6 +15007,44 @@
         "supports": [
           "identity",
           "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "real-life-robotics",
+    "name": "Real Life Robotics",
+    "legal_name": "Real Life Robotics Inc.",
+    "city": "Kitchener",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.4516,
+    "lng": -80.4925,
+    "category": "Robotics",
+    "tags": [
+      "Autonomous driving",
+      "Delivery robots",
+      "Fleet management"
+    ],
+    "description": "Delivery robots and AI software for managing mixed robot fleets.",
+    "size": null,
+    "website": "https://www.realliferobotics.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/real-life-robotics.png",
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2025-2026-Q1-1030029,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
         ]
       }
     ],
@@ -15569,7 +16442,8 @@
     "tags": [
       "Sensors",
       "Radar",
-      "Perception"
+      "Perception",
+      "Autonomous driving"
     ],
     "keywords": {
       "LiDAR": "https://sensorcortek.ai/",
@@ -15688,6 +16562,52 @@
         "supports": [
           "identity",
           "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "sidefx",
+    "name": "SideFX",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "Media & Creative",
+    "tags": [
+      "Gaming",
+      "3D",
+      "Visual effects"
+    ],
+    "description": "Maker of Houdini, 3D software for games and film with built-in machine learning tools.",
+    "size": null,
+    "website": "https://www.sidefx.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/sidefx.png",
+    "evidence": [
+      {
+        "url": "https://www.sidefx.com/products/houdini/pipeline-ai/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://www.sidefx.com/company/contact-us/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location"
         ]
       }
     ],
@@ -16895,6 +17815,44 @@
     "review_note": null
   },
   {
+    "id": "studio-imugi",
+    "name": "Studio Imugi",
+    "legal_name": "Studio Imugi Inc.",
+    "city": "Québec City",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 46.8139,
+    "lng": -71.2082,
+    "category": "Media & Creative",
+    "tags": [
+      "Gaming",
+      "Strategy games",
+      "Agents"
+    ],
+    "description": "Strategy game studio working on political simulation with AI agents.",
+    "size": null,
+    "website": "https://studioimugi.com/",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2024-2025-Q3-1023642,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
     "id": "super-geoai",
     "name": "Super GeoAI",
     "legal_name": "Super GeoAI Technology Inc.",
@@ -18093,6 +19051,100 @@
     "review_note": null
   },
   {
+    "id": "transitional-forms",
+    "name": "Transitional Forms",
+    "legal_name": "Transitional Forms Inc.",
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "Media & Creative",
+    "tags": [
+      "Gaming",
+      "Storytelling",
+      "Reinforcement learning"
+    ],
+    "description": "Games and interactive stories in which players train AI creatures.",
+    "size": null,
+    "website": "https://www.transforms.ai/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/transitional-forms.png",
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2022-2023-Q1-990510,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://www.transforms.ai/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "traxara-robotics",
+    "name": "Traxara Robotics",
+    "legal_name": "Traxara Robotique Inc.",
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "category": "Mobility & Transport",
+    "tags": [
+      "Autonomous driving",
+      "Simulation",
+      "Robotics"
+    ],
+    "description": "Driving simulators and robotics used to test autonomous vehicles.",
+    "size": null,
+    "website": "https://traxara.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/traxara-robotics.png",
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2024-2025-Q4-1027734,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://traxara.com/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
     "id": "triyo",
     "name": "TRIYO",
     "legal_name": "TS Analytics Canada Ltd.",
@@ -18368,6 +19420,100 @@
     "review_note": null
   },
   {
+    "id": "ubisoft-la-forge",
+    "name": "Ubisoft La Forge",
+    "legal_name": null,
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "category": "Media & Creative",
+    "tags": [
+      "Gaming",
+      "Research",
+      "Animation"
+    ],
+    "description": "Ubisoft's research group, applying AI to animation, sound and game production.",
+    "size": null,
+    "website": "https://www.ubisoft.com/en-us/studio/laforge",
+    "careers": null,
+    "github": null,
+    "logo": "logos/ubisoft-la-forge.png",
+    "evidence": [
+      {
+        "url": "https://www.ubisoft.com/en-us/studio/laforge",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://techcrunch.com/2017/12/22/ubisoft-combines-ai-research-and-game-development-at-la-forge/",
+        "type": "news report",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "uken-games",
+    "name": "Uken Games",
+    "legal_name": "Uken Inc.",
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "Media & Creative",
+    "tags": [
+      "Gaming",
+      "Mobile games",
+      "Level design"
+    ],
+    "description": "Mobile game studio that has used machine learning for level design and an AI game host.",
+    "size": null,
+    "website": "https://www.uken.com/",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2024-2025-Q4-1027986,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2021-2022-Q4-982691,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
     "id": "ultimarii",
     "name": "Ultimarii",
     "legal_name": "Ultimarii Ltd.",
@@ -18454,6 +19600,52 @@
         "supports": [
           "identity",
           "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "upside-robotics",
+    "name": "Upside Robotics",
+    "legal_name": null,
+    "city": "Waterloo",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.4643,
+    "lng": -80.5204,
+    "category": "AgTech",
+    "tags": [
+      "Autonomous driving",
+      "Corn",
+      "Fertilizer"
+    ],
+    "description": "Solar-powered field robots that drive between corn rows and apply fertilizer where it is needed.",
+    "size": null,
+    "website": "https://upsiderobotics.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/upside-robotics.png",
+    "evidence": [
+      {
+        "url": "https://upsiderobotics.com/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://uwaterloo.ca/news/75-million-seed-funding-helps-upside-robotics-plant-seeds",
+        "type": "news report",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location"
         ]
       }
     ],
@@ -19319,9 +20511,9 @@
     "lng": -79.3832,
     "category": "Mobility & Transport",
     "tags": [
-      "Autonomy",
       "Simulation",
-      "Robotics"
+      "Robotics",
+      "Autonomous driving"
     ],
     "keywords": {
       "World models": "https://waabi.ai/research",
@@ -19366,6 +20558,44 @@
     "status": "listed",
     "last_checked": "2026-12-24",
     "review_note": null
+  },
+  {
+    "id": "werkr-tractors",
+    "name": "Werkr Tractors",
+    "legal_name": null,
+    "city": "Kitchener",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.4516,
+    "lng": -80.4925,
+    "category": "AgTech",
+    "tags": [
+      "Autonomous driving",
+      "Tractors",
+      "Weeding"
+    ],
+    "description": "Electric robotic tractor for seeding and mechanical weeding, with AI row following in development.",
+    "size": null,
+    "website": "https://www.werkrtractors.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/werkr-tractors.png",
+    "evidence": [
+      {
+        "url": "https://www.werkrtractors.com/autonomy",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "Gives its location as Kitchener/Waterloo. Placed in Kitchener; confirm the exact city."
   },
   {
     "id": "whale-seeker",
@@ -19883,6 +21113,53 @@
         "supports": [
           "identity",
           "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "elisa-interactive",
+    "name": "Élisa Interactive",
+    "legal_name": "Élisa Interactive Inc.",
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "category": "Media & Creative",
+    "tags": [
+      "Gaming",
+      "3D",
+      "World building"
+    ],
+    "description": "Tools for building 3D scenes and game worlds.",
+    "size": null,
+    "website": "https://elisainteractive.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/elisa-interactive.png",
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2025-2026-Q2-1032162,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://elisainteractive.com/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location"
         ]
       }
     ],

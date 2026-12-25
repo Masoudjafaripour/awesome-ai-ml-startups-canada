@@ -15,7 +15,7 @@ const sizeRank=c=>c.size?SIZES.indexOf(c.size.range):-1;
 const sizeText=c=>c.size?`${c.size.range} people${c.size.type.startsWith('estimate')?' (est.)':''}`:'Size unknown';
 const SOURCE_LABELS={'government listing':'Gov. sourced','official company website':'Company sourced','municipal business directory':'Municipal sourced','news report':'Media sourced'};
 const SUPPORT_LABELS={identity:'identity',location:'location',ai_activity:'AI activity'};
-const TOPICS=['LLM','Agents','Robotics','Computer vision','Generative AI','Healthcare','Automation','Geospatial'];
+const TOPICS=['LLM','Agents','Robotics','Computer vision','Generative AI','Healthcare','Automation','Geospatial','Autonomous driving','Gaming'];
 const el=(id)=>document.getElementById(id);
 const html=(s)=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl=(s)=>{try{const u=new URL(s);return ['https:','http:'].includes(u.protocol)?u.href:null;}catch{return null;}};

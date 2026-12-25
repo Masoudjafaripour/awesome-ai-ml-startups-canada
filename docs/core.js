@@ -17,6 +17,8 @@ const AtlasCore = {
     [/\bxai\b/g, 'explainable ai'],
     [/\buavs?\b|\bdrones\b/g, 'drone'],
     [/\bagentic\b/g, 'agent'],
+    [/\bself[- ]driving( cars?| vehicles?)?\b|\bdriverless( cars?| vehicles?)?\b|\bautonomous (cars?|vehicles?)\b/g, 'autonomous driving'],
+    [/\b(video ?)?games?\b/g, 'gaming'],
   ],
   // Accent- and case-insensitive form, so "montreal" matches "Montréal".
   fold(text) {
