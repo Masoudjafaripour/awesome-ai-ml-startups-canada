@@ -38,6 +38,53 @@
     "review_note": null
   },
   {
+    "id": "8twelve-mortgage",
+    "name": "8Twelve Mortgage",
+    "legal_name": "8Twelve Mortgage Corp.",
+    "city": "Markham",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.8668,
+    "lng": -79.2663,
+    "category": "Fintech",
+    "tags": [
+      "Mortgages",
+      "Automation",
+      "Brokers"
+    ],
+    "description": "Mortgage broker with an AI platform that captures deal data and guides agents.",
+    "size": null,
+    "website": "https://8twelve.mortgage/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/8twelve-mortgage.png",
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2025-2026-Q2-1034599,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://8twelve.mortgage/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
     "id": "a-k-robotics",
     "name": "A&K Robotics",
     "legal_name": null,
@@ -2950,6 +2997,43 @@
     "review_note": null
   },
   {
+    "id": "binta-financial",
+    "name": "Binta Financial",
+    "legal_name": "Binta Financial Inc.",
+    "city": "Surrey",
+    "municipality": null,
+    "province": "BC",
+    "country": "CA",
+    "lat": 49.1063,
+    "lng": -122.8251,
+    "category": "Fintech",
+    "tags": [
+      "Rent",
+      "Credit"
+    ],
+    "description": "AI-powered rent reporting that helps tenants build credit.",
+    "size": null,
+    "website": null,
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2025-2026-Q2-1032837,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "Listing rests on a federal grant record; no website confirmed."
+  },
+  {
     "id": "bioaro",
     "name": "BioAro",
     "legal_name": "BioAro Inc",
@@ -3389,6 +3473,44 @@
     "review_note": null
   },
   {
+    "id": "bluink",
+    "name": "Bluink",
+    "legal_name": "Bluink Ltd.",
+    "city": "Ottawa",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 45.4215,
+    "lng": -75.6972,
+    "category": "Cybersecurity",
+    "tags": [
+      "Digital ID",
+      "Fraud",
+      "Documents"
+    ],
+    "description": "Digital identity checks, developing AI that inspects ID documents for fraud.",
+    "size": null,
+    "website": "https://bluink.ca/",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2025-2026-Q2-1032653,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
     "id": "blumind",
     "name": "Blumind",
     "legal_name": "Blumind Inc.",
@@ -3474,6 +3596,89 @@
       },
       {
         "url": "https://www.bluwave-ai.com/contact",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "bmo",
+    "name": "BMO",
+    "legal_name": "Bank of Montreal",
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "Fintech",
+    "tags": [
+      "Banking",
+      "Research",
+      "Quantum"
+    ],
+    "description": "Bank with an institute for applied AI and quantum computing.",
+    "size": null,
+    "website": "https://www.bmo.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/bmo.png",
+    "evidence": [
+      {
+        "url": "https://newsroom.bmo.com/2026-04-09-BMO-Establishes-Institute-for-Applied-Artificial-Intelligence-Quantum",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "A large bank with in-house AI teams, not a startup. Its AI institute was announced from Toronto, Chicago and San Francisco."
+  },
+  {
+    "id": "boast",
+    "name": "Boast",
+    "legal_name": null,
+    "city": "Vancouver",
+    "municipality": null,
+    "province": "BC",
+    "country": "CA",
+    "lat": 49.2827,
+    "lng": -123.1207,
+    "category": "Fintech",
+    "tags": [
+      "Tax credits",
+      "R&D"
+    ],
+    "description": "Uses AI to prepare research and development tax credit claims.",
+    "size": null,
+    "website": "https://www.boast.ai/en-ca/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/boast.png",
+    "evidence": [
+      {
+        "url": "https://www.boast.ai/en-ca/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://www.boast.ai/en-ca/",
         "type": "official company website",
         "checked_on": "2026-12-24",
         "supports": [
@@ -4680,6 +4885,44 @@
     "review_note": null
   },
   {
+    "id": "cibc",
+    "name": "CIBC",
+    "legal_name": "Canadian Imperial Bank of Commerce",
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "Fintech",
+    "tags": [
+      "Banking",
+      "Generative AI",
+      "Agents"
+    ],
+    "description": "Bank that built its own generative AI platform, CIBC AI, for employees.",
+    "size": null,
+    "website": "https://www.cibc.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/cibc.png",
+    "evidence": [
+      {
+        "url": "https://cibc.mediaroom.com/2025-05-27-CIBC-launches-in-house-AI-platform-enterprise-wide-after-successful-pilot",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "A large bank with in-house AI teams, not a startup."
+  },
+  {
     "id": "cinemagic",
     "name": "Cinemagic",
     "legal_name": "Cinemagic Software Corporation",
@@ -5552,6 +5795,51 @@
     "review_note": null
   },
   {
+    "id": "conquest-planning",
+    "name": "Conquest Planning",
+    "legal_name": null,
+    "city": "Winnipeg",
+    "municipality": null,
+    "province": "MB",
+    "country": "CA",
+    "lat": 49.8951,
+    "lng": -97.1384,
+    "category": "Fintech",
+    "tags": [
+      "Financial planning",
+      "Advisors"
+    ],
+    "description": "Financial planning software with an AI advice engine.",
+    "size": null,
+    "website": "https://conquestplanning.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/conquest-planning.png",
+    "evidence": [
+      {
+        "url": "https://conquestplanning.com/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://conquestplanning.com/contact",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
     "id": "copilot-co",
     "name": "CoPilot Co.",
     "legal_name": "CoPilot Collective Inc.",
@@ -6016,6 +6304,52 @@
       },
       {
         "url": "https://www.cyberworksrobotics.com/contact-us",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "d1g1t",
+    "name": "d1g1t",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "Fintech",
+    "tags": [
+      "Wealth",
+      "Analytics",
+      "Advisors"
+    ],
+    "description": "Wealth management platform with AI access to portfolio data for advisors.",
+    "size": null,
+    "website": "https://www.d1g1t.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/d1g1t.png",
+    "evidence": [
+      {
+        "url": "https://www.d1g1t.com/resources/news/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://www.d1g1t.com/contact-us/",
         "type": "official company website",
         "checked_on": "2026-12-24",
         "supports": [
@@ -6495,6 +6829,52 @@
     "status": "listed",
     "last_checked": "2026-12-24",
     "review_note": null
+  },
+  {
+    "id": "desjardins",
+    "name": "Desjardins",
+    "legal_name": null,
+    "city": "Lévis",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 46.8033,
+    "lng": -71.1779,
+    "category": "Fintech",
+    "tags": [
+      "Banking",
+      "Insurance",
+      "Research"
+    ],
+    "description": "Financial cooperative that works with the Mila institute on AI research.",
+    "size": null,
+    "website": "https://www.desjardins.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/desjardins.png",
+    "evidence": [
+      {
+        "url": "https://mila.quebec/en/news/artificial-intelligence-desjardins-announces-a-new-strategic-partnership-with-mila",
+        "type": "news report",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://insurancebusinessmag.com/ca/news/breaking-news/desjardins-launches-innovation-lab-new-mobile-office-63664.aspx",
+        "type": "news report",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "A large financial cooperative, not a startup. The AI partnership was announced in 2022."
   },
   {
     "id": "diagnos",
@@ -7667,6 +8047,44 @@
     "review_note": null
   },
   {
+    "id": "electronic-arts-ea-vancouver",
+    "name": "Electronic Arts (EA Vancouver)",
+    "legal_name": "Electronic Arts (Canada), Inc.",
+    "city": "Burnaby",
+    "municipality": null,
+    "province": "BC",
+    "country": "CA",
+    "lat": 49.2488,
+    "lng": -122.9805,
+    "category": "Media & Creative",
+    "tags": [
+      "Gaming",
+      "Animation",
+      "Reinforcement learning"
+    ],
+    "description": "EA Sports studio using machine learning for player movement and in-game behaviour.",
+    "size": null,
+    "website": "https://www.ea.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/electronic-arts-ea-vancouver.png",
+    "evidence": [
+      {
+        "url": "https://jobs.ea.com/en_US/careers/JobDetail/Machine-Learning-Engineer-AER/207975",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "Canadian studio of a US company. Evidence is an EA job posting for the Vancouver/Burnaby studio, which may expire."
+  },
+  {
     "id": "elemission",
     "name": "ELEMISSION",
     "legal_name": "ELEMISSION INC.",
@@ -7990,6 +8408,52 @@
     "status": "listed",
     "last_checked": "2026-12-24",
     "review_note": null
+  },
+  {
+    "id": "epic-games-montreal",
+    "name": "Epic Games (Montréal)",
+    "legal_name": null,
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "category": "Media & Creative",
+    "tags": [
+      "Gaming",
+      "Digital humans",
+      "Research"
+    ],
+    "description": "Maker of Unreal Engine and Fortnite, hiring in Montréal for machine learning research.",
+    "size": null,
+    "website": "https://www.epicgames.com/",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://www.epicgames.com/site/careers/jobs",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      },
+      {
+        "url": "https://www.unrealengine.com/en-US/research",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "Canadian office of a US company. Both pages block automated checks and were read through search results."
   },
   {
     "id": "equity-analytics",
@@ -8749,6 +9213,52 @@
           "identity",
           "location",
           "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "fispan",
+    "name": "FISPAN",
+    "legal_name": null,
+    "city": "Vancouver",
+    "municipality": null,
+    "province": "BC",
+    "country": "CA",
+    "lat": 49.2827,
+    "lng": -123.1207,
+    "category": "Fintech",
+    "tags": [
+      "Banking",
+      "Accounting",
+      "Payments"
+    ],
+    "description": "Connects business banking to accounting software, with AI for receivables.",
+    "size": null,
+    "website": "https://fispan.com/",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://fispan.com/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://fispan.com/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location"
         ]
       }
     ],
@@ -9590,6 +10100,52 @@
     "review_note": null
   },
   {
+    "id": "geotab",
+    "name": "Geotab",
+    "legal_name": "Geotab Inc.",
+    "city": "Oakville",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.4501,
+    "lng": -79.6829,
+    "category": "Mobility & Transport",
+    "tags": [
+      "Fleets",
+      "Telematics",
+      "Analytics"
+    ],
+    "description": "AI-driven platform for managing vehicle fleets.",
+    "size": null,
+    "website": "https://www.geotab.com/",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://www.geotab.com/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://www.geotab.com/contact-us/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
     "id": "ghgsat",
     "name": "GHGSat",
     "legal_name": null,
@@ -10225,6 +10781,44 @@
     "review_note": null
   },
   {
+    "id": "hi-finance",
+    "name": "Hi Finance",
+    "legal_name": "Hi Finance Technologies Inc.",
+    "city": "Edmonton",
+    "municipality": null,
+    "province": "AB",
+    "country": "CA",
+    "lat": 53.5461,
+    "lng": -113.4938,
+    "category": "Fintech",
+    "tags": [
+      "Students",
+      "Grants",
+      "Bursaries"
+    ],
+    "description": "Helps students find and apply for grants, bursaries and financial aid.",
+    "size": null,
+    "website": null,
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2026-2027-Q1-1043737,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "Listing rests on a federal grant record; no website confirmed."
+  },
+  {
     "id": "hiringbranch",
     "name": "HiringBranch",
     "legal_name": "LearningBranch Inc.",
@@ -10269,6 +10863,43 @@
     "status": "listed",
     "last_checked": "2026-12-24",
     "review_note": null
+  },
+  {
+    "id": "homeslice-fintech",
+    "name": "Homeslice Fintech",
+    "legal_name": "Homeslice Fintech Inc.",
+    "city": "Vancouver",
+    "municipality": null,
+    "province": "BC",
+    "country": "CA",
+    "lat": 49.2827,
+    "lng": -123.1207,
+    "category": "Fintech",
+    "tags": [
+      "Mortgages",
+      "Matching"
+    ],
+    "description": "AI tool that matches and predicts mortgage deals.",
+    "size": null,
+    "website": null,
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2024-2025-Q3-1025160,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "Listing rests on a federal grant record; no website confirmed."
   },
   {
     "id": "honestdoor",
@@ -11226,6 +11857,54 @@
     "review_note": null
   },
   {
+    "id": "intact-financial",
+    "name": "Intact Financial",
+    "legal_name": "Intact Financial Corporation",
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "Fintech",
+    "tags": [
+      "Insurance",
+      "Pricing",
+      "Data science"
+    ],
+    "description": "Home, auto and business insurer that has used AI since 2016.",
+    "size": null,
+    "website": "https://www.intactfc.com/",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://thelogic.co/news/canadian-insurers-are-using-ai-more-than-their-global-rivals/",
+        "type": "news report",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://www.fintech.ca/2025/06/19/canadian-insurance-punch-global-ai-adoption-index/",
+        "type": "news report",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "A large insurer with in-house AI teams, not a startup."
+  },
+  {
     "id": "integrate-ai",
     "name": "integrate.ai",
     "legal_name": null,
@@ -11316,6 +11995,91 @@
     "status": "listed",
     "last_checked": "2026-12-24",
     "review_note": null
+  },
+  {
+    "id": "interval",
+    "name": "interVal",
+    "legal_name": "Inter-Val Inc.",
+    "city": "London",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 42.9834,
+    "lng": -81.233,
+    "category": "Fintech",
+    "tags": [
+      "Small business",
+      "Valuation",
+      "Data"
+    ],
+    "description": "AI that processes financial data for small and medium-sized businesses.",
+    "size": null,
+    "website": null,
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2024-2025-Q3-1023971,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "Listing rests on a federal grant record; no website confirmed."
+  },
+  {
+    "id": "introhive",
+    "name": "Introhive",
+    "legal_name": "Introhive Services Inc.",
+    "city": "Fredericton",
+    "municipality": null,
+    "province": "NB",
+    "country": "CA",
+    "lat": 45.9636,
+    "lng": -66.6431,
+    "category": "Enterprise AI",
+    "tags": [
+      "CRM",
+      "Sales",
+      "Professional services"
+    ],
+    "description": "Uses AI to map business relationships for law, accounting and finance firms.",
+    "size": null,
+    "website": "https://www.introhive.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/introhive.png",
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2021-2022-Q4-984489,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://www.introhive.com/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "Placed by a 2021 federal grant record. Confirm the current office."
   },
   {
     "id": "inverted-ai",
@@ -11596,6 +12360,43 @@
     "review_note": null
   },
   {
+    "id": "jl13-concepts",
+    "name": "JL13 Concepts",
+    "legal_name": "JL13 Concepts Inc.",
+    "city": "Calgary",
+    "municipality": null,
+    "province": "AB",
+    "country": "CA",
+    "lat": 51.0447,
+    "lng": -114.0719,
+    "category": "Fintech",
+    "tags": [
+      "Lending",
+      "Scoring"
+    ],
+    "description": "AI trust score intended for peer lending.",
+    "size": null,
+    "website": null,
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2025-2026-Q2-1034493,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "Listing rests on a federal grant record; no website confirmed."
+  },
+  {
     "id": "jobber",
     "name": "Jobber",
     "legal_name": "Octopusapp Inc.",
@@ -11631,6 +12432,43 @@
     "status": "listed",
     "last_checked": "2026-12-24",
     "review_note": null
+  },
+  {
+    "id": "kaira",
+    "name": "Kaira",
+    "legal_name": "Kaira Technologies Inc.",
+    "city": "Boucherville",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.591,
+    "lng": -73.436,
+    "category": "Fintech",
+    "tags": [
+      "Wellbeing",
+      "Prediction"
+    ],
+    "description": "Machine learning that measures financial stress.",
+    "size": null,
+    "website": null,
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2025-2026-Q2-1034704,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "Listing rests on a federal grant record; no website confirmed."
   },
   {
     "id": "kama-ai",
@@ -12868,7 +13706,9 @@
     "tags": [
       "Finance",
       "Machine learning",
-      "Research"
+      "Research",
+      "Banking",
+      "TD Bank"
     ],
     "keywords": {
       "LLM": "https://layer6.ai/",
@@ -12954,6 +13794,53 @@
       },
       {
         "url": "https://letechie.com/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "leapap",
+    "name": "LeapAP",
+    "legal_name": "LeapAP Inc.",
+    "city": "Richmond Hill",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.8711,
+    "lng": -79.4373,
+    "category": "Fintech",
+    "tags": [
+      "Invoices",
+      "Property management",
+      "Automation"
+    ],
+    "description": "Reads and processes invoices for property managers.",
+    "size": null,
+    "website": "https://www.leapap.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/leapap.png",
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2026-2027-Q1-1043753,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://www.leapap.com/",
         "type": "official company website",
         "checked_on": "2026-12-24",
         "supports": [
@@ -14290,6 +15177,44 @@
     "review_note": null
   },
   {
+    "id": "manulife",
+    "name": "Manulife",
+    "legal_name": "Manulife Financial Corporation",
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "Fintech",
+    "tags": [
+      "Insurance",
+      "Wealth",
+      "Generative AI"
+    ],
+    "description": "Insurer ranked among the global leaders in using AI.",
+    "size": null,
+    "website": "https://www.manulife.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/manulife.png",
+    "evidence": [
+      {
+        "url": "https://thelogic.co/news/canadian-insurers-are-using-ai-more-than-their-global-rivals/",
+        "type": "news report",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "A large insurer with in-house AI teams, not a startup."
+  },
+  {
     "id": "mappedin",
     "name": "Mappedin",
     "legal_name": null,
@@ -14844,6 +15769,43 @@
     "status": "listed",
     "last_checked": "2026-12-24",
     "review_note": null
+  },
+  {
+    "id": "maxim-one",
+    "name": "Maxim One",
+    "legal_name": "Maxim One Inc.",
+    "city": "Lethbridge",
+    "municipality": null,
+    "province": "AB",
+    "country": "CA",
+    "lat": 49.7,
+    "lng": -112.8186,
+    "category": "Fintech",
+    "tags": [
+      "Financial advice",
+      "LLM"
+    ],
+    "description": "AI platform aimed at making financial advice cheaper for Canadians.",
+    "size": null,
+    "website": null,
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2023-2024-Q2-1007854,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "Listing rests on a federal grant record; no website confirmed."
   },
   {
     "id": "medo-exo",
@@ -15781,6 +16743,52 @@
     "review_note": null
   },
   {
+    "id": "mobilearth",
+    "name": "Mobilearth",
+    "legal_name": "TRG Mobilearth Inc.",
+    "city": "West Vancouver",
+    "municipality": null,
+    "province": "BC",
+    "country": "CA",
+    "lat": 49.3286,
+    "lng": -123.1602,
+    "category": "Fintech",
+    "tags": [
+      "Mobile banking",
+      "Banking"
+    ],
+    "description": "Mobile banking software with AI modules for financial institutions.",
+    "size": null,
+    "website": "https://www.mobilearth.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/mobilearth.png",
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2025-2026-Q1-1029744,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://www.mobilearth.com/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "Placed by its federal grant record. Its website gives a Burnaby address."
+  },
+  {
     "id": "mode40",
     "name": "mode40",
     "legal_name": "mode40 ltd.",
@@ -16369,6 +17377,43 @@
     "review_note": null
   },
   {
+    "id": "myfo",
+    "name": "MyFO",
+    "legal_name": "First Democracy Technology Inc.",
+    "city": "Vancouver",
+    "municipality": null,
+    "province": "BC",
+    "country": "CA",
+    "lat": 49.2827,
+    "lng": -123.1207,
+    "category": "Fintech",
+    "tags": [
+      "Wealth",
+      "Family offices"
+    ],
+    "description": "Family office management platform with AI built into its workflows.",
+    "size": null,
+    "website": null,
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2025-2026-Q4-1040952,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "Listing rests on a federal grant record; no website confirmed."
+  },
+  {
     "id": "mystoria",
     "name": "myStoria",
     "legal_name": "MyStoria Inc.",
@@ -16605,6 +17650,52 @@
     "review_note": null
   },
   {
+    "id": "national-bank-of-canada",
+    "name": "National Bank of Canada",
+    "legal_name": null,
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "category": "Fintech",
+    "tags": [
+      "Banking",
+      "Risk",
+      "Generative AI"
+    ],
+    "description": "Bank with an AI team working on prediction, risk and customer service.",
+    "size": null,
+    "website": "https://www.nbc.ca/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/national-bank-of-canada.png",
+    "evidence": [
+      {
+        "url": "https://thedigitalbanker.com/national-bank-of-canadas-julien-crowe-ai-is-powerful-at-predicting-but-people-remain-indispensable-for-strategic-decision-making/",
+        "type": "news report",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://www.nbc.ca/about-us.html",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "A large bank with in-house AI teams, not a startup."
+  },
+  {
     "id": "neovation",
     "name": "Neovation",
     "legal_name": "Neovation Corporation",
@@ -16649,6 +17740,53 @@
     "status": "listed",
     "last_checked": "2026-12-24",
     "review_note": null
+  },
+  {
+    "id": "netnow",
+    "name": "NetNow",
+    "legal_name": "NetNow Financial Inc.",
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "Fintech",
+    "tags": [
+      "Credit",
+      "Fraud",
+      "Onboarding"
+    ],
+    "description": "Business credit checks with AI that spots signs of fraud.",
+    "size": null,
+    "website": "https://www.netnow.io/",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2025-2026-Q4-1040585,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://www.netnow.io/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "Its website says BlackLine acquired it. Confirm the Canadian office."
   },
   {
     "id": "neuroai",
@@ -18531,6 +19669,53 @@
     "review_note": null
   },
   {
+    "id": "ownwell",
+    "name": "Ownwell",
+    "legal_name": "OwnWell Technologies Inc.",
+    "city": "Vancouver",
+    "municipality": null,
+    "province": "BC",
+    "country": "CA",
+    "lat": 49.2827,
+    "lng": -123.1207,
+    "category": "Fintech",
+    "tags": [
+      "Mortgages",
+      "Homeowners",
+      "Brokers"
+    ],
+    "description": "Homeowner portal and AI assistant for mortgage brokers.",
+    "size": null,
+    "website": "https://ownwell.ca/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/ownwell.png",
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2026-2027-Q2-1047112,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://ownwell.ca/privacy-policy",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
     "id": "p-p-optica",
     "name": "P&P Optica",
     "legal_name": null,
@@ -18793,6 +19978,43 @@
         "checked_on": "2026-12-24",
         "supports": [
           "identity",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "passiv",
+    "name": "Passiv",
+    "legal_name": "Passiv Inc.",
+    "city": "Fredericton",
+    "municipality": null,
+    "province": "NB",
+    "country": "CA",
+    "lat": 45.9636,
+    "lng": -66.6431,
+    "category": "Fintech",
+    "tags": [
+      "Investing",
+      "Open finance"
+    ],
+    "description": "Portfolio tools for investors, developing AI review of open finance apps.",
+    "size": null,
+    "website": "https://passiv.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/passiv.png",
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2026-2027-Q2-1044577,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
           "ai_activity"
         ]
       }
@@ -19431,6 +20653,43 @@
     "review_note": null
   },
   {
+    "id": "pineapple-financial",
+    "name": "Pineapple Financial",
+    "legal_name": "Pineapple Financial Inc.",
+    "city": "North York",
+    "municipality": "Toronto",
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.7615,
+    "lng": -79.4111,
+    "category": "Fintech",
+    "tags": [
+      "Mortgages",
+      "Brokers"
+    ],
+    "description": "Mortgage brokerage platform with AI tools for agents.",
+    "size": null,
+    "website": null,
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2025-2026-Q2-1033543,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "Listing rests on a federal grant record; no website confirmed."
+  },
+  {
     "id": "pippen-ai",
     "name": "Pippen AI",
     "legal_name": null,
@@ -20024,6 +21283,53 @@
     "review_note": null
   },
   {
+    "id": "profitual",
+    "name": "Profitual",
+    "legal_name": "Profitual Inc.",
+    "city": "Hanwell",
+    "municipality": null,
+    "province": "NB",
+    "country": "CA",
+    "lat": 45.8831,
+    "lng": -66.769,
+    "category": "Fintech",
+    "tags": [
+      "Accounting",
+      "Forecasting",
+      "Agents"
+    ],
+    "description": "AI finance assistant that reads a company's books and helps with forecasts.",
+    "size": null,
+    "website": "https://profitual.ai/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/profitual.png",
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2026-2027-Q2-1045354,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://profitual.ai/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
     "id": "promise-robotics",
     "name": "Promise Robotics",
     "legal_name": "Promise Robotics Inc.",
@@ -20156,6 +21462,44 @@
     "review_note": "Placed by a 2020 federal grant record; another directory lists Kitchener. Its website blocked our check."
   },
   {
+    "id": "propel-holdings",
+    "name": "Propel Holdings",
+    "legal_name": "Propel Holdings Inc.",
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "Fintech",
+    "tags": [
+      "Lending",
+      "Credit",
+      "Underwriting"
+    ],
+    "description": "Uses AI underwriting to lend to people underserved by banks.",
+    "size": null,
+    "website": "https://www.propelholdings.com/",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://www.propelholdings.com/news/propel-launches-next-generation-ai-cash-flow-underwriting-model-partners-with-plaid",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
     "id": "property-vista",
     "name": "Property Vista",
     "legal_name": "Property Vista Software Inc.",
@@ -20284,6 +21628,53 @@
         "supports": [
           "identity",
           "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "proto",
+    "name": "Proto",
+    "legal_name": "Proto Global Ltd.",
+    "city": "Waterloo",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.4643,
+    "lng": -80.5204,
+    "category": "LLMs & Agents",
+    "tags": [
+      "Government",
+      "Regulators",
+      "Assistants"
+    ],
+    "description": "AI assistants and document analysis for governments and financial regulators.",
+    "size": null,
+    "website": "https://proto.cx/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/proto.png",
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2025-2026-Q3-1034584,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://proto.cx/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
           "ai_activity"
         ]
       }
@@ -20683,6 +22074,44 @@
     "review_note": null
   },
   {
+    "id": "quickfacts",
+    "name": "QuickFacts",
+    "legal_name": "QuickFacts Inc.",
+    "city": "Dartmouth",
+    "municipality": "Halifax",
+    "province": "NS",
+    "country": "CA",
+    "lat": 44.6661,
+    "lng": -63.5677,
+    "category": "Fintech",
+    "tags": [
+      "Insurance",
+      "Knowledge",
+      "Brokers"
+    ],
+    "description": "AI platform that gives insurance staff quick answers and insights.",
+    "size": null,
+    "website": null,
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2026-2027-Q1-1042205,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "Listing rests on a federal grant record; no website confirmed."
+  },
+  {
     "id": "quminex",
     "name": "Quminex",
     "legal_name": "Quminex Inc.",
@@ -20727,6 +22156,91 @@
     "status": "listed",
     "last_checked": "2026-12-24",
     "review_note": null
+  },
+  {
+    "id": "quotetome",
+    "name": "QuoteToMe",
+    "legal_name": "QuoteToMe Inc.",
+    "city": "Winnipeg",
+    "municipality": null,
+    "province": "MB",
+    "country": "CA",
+    "lat": 49.8951,
+    "lng": -97.1384,
+    "category": "Enterprise AI",
+    "tags": [
+      "Construction",
+      "Procurement",
+      "Payments"
+    ],
+    "description": "AI purchasing and invoice matching for construction companies.",
+    "size": null,
+    "website": "https://quotetome.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/quotetome.png",
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2026-2027-Q2-1045545,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://quotetome.com/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "Placed by its federal grant record. Its website gives Toronto as headquarters and says it was founded in Edmonton."
+  },
+  {
+    "id": "quotus",
+    "name": "Quotus",
+    "legal_name": "Quotus inc.",
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "category": "Fintech",
+    "tags": [
+      "Forecasting",
+      "Car dealers",
+      "Time series"
+    ],
+    "description": "Forecasts car dealership finances from past results.",
+    "size": null,
+    "website": null,
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2026-2027-Q1-1041460,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "Listing rests on a federal grant record; no website confirmed."
   },
   {
     "id": "r3robotics",
@@ -20975,7 +22489,8 @@
     "tags": [
       "Finance",
       "Research",
-      "Machine learning"
+      "Machine learning",
+      "Banking"
     ],
     "keywords": {
       "LLM": "https://rbcborealis.com/",
@@ -22125,6 +23640,43 @@
     "review_note": null
   },
   {
+    "id": "rotessa",
+    "name": "Rotessa",
+    "legal_name": "Rotessa Inc.",
+    "city": "Steinbach",
+    "municipality": null,
+    "province": "MB",
+    "country": "CA",
+    "lat": 49.5258,
+    "lng": -96.6845,
+    "category": "Fintech",
+    "tags": [
+      "Payments",
+      "Automation"
+    ],
+    "description": "Automated bank payment collection, adding AI to its payment processing.",
+    "size": null,
+    "website": null,
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2026-2027-Q2-1045467,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "Listing rests on a federal grant record; no website confirmed."
+  },
+  {
     "id": "routethis",
     "name": "RouteThis",
     "legal_name": "Routethis Inc.",
@@ -22833,6 +24385,52 @@
     "review_note": null
   },
   {
+    "id": "scotiabank",
+    "name": "Scotiabank",
+    "legal_name": "The Bank of Nova Scotia",
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "Fintech",
+    "tags": [
+      "Banking",
+      "Generative AI",
+      "Fraud"
+    ],
+    "description": "Bank with its own AI platform, Scotia Intelligence, for staff and clients.",
+    "size": null,
+    "website": "https://www.scotiabank.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/scotiabank.png",
+    "evidence": [
+      {
+        "url": "https://www.scotiabank.com/ca/en/about/perspectives.articles.digital.2026-05-ai-unpacked-scotia-intelligence.html",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://www.scotiabank.com/ca/en/about/investors-shareholders/contact-us.html",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "A large bank with in-house AI teams, not a startup."
+  },
+  {
     "id": "seamlessmd",
     "name": "SeamlessMD",
     "legal_name": "Seamless Mobile Health Inc.",
@@ -23012,6 +24610,52 @@
           "identity",
           "location",
           "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "shopify",
+    "name": "Shopify",
+    "legal_name": "Shopify Inc.",
+    "city": "Ottawa",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 45.4215,
+    "lng": -75.6972,
+    "category": "Enterprise AI",
+    "tags": [
+      "Ecommerce",
+      "Assistants",
+      "Agents"
+    ],
+    "description": "Online store platform with Sidekick, an AI assistant for merchants.",
+    "size": null,
+    "website": "https://www.shopify.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/shopify.png",
+    "evidence": [
+      {
+        "url": "https://www.shopify.com/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://www.shopify.com/legal/privacy",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location"
         ]
       }
     ],
@@ -25568,6 +27212,52 @@
     "review_note": null
   },
   {
+    "id": "tao-solutions",
+    "name": "TAO Solutions",
+    "legal_name": "TAO Solutions Inc.",
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "Fintech",
+    "tags": [
+      "Securitization",
+      "Structured finance"
+    ],
+    "description": "Securitization software using AI for data mapping and asset selection.",
+    "size": null,
+    "website": "https://www.taosolutions.ca/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/tao-solutions.png",
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2026-2027-Q2-1047010,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://www.taosolutions.ca/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
     "id": "tchat-n-sign",
     "name": "Tchat N Sign",
     "legal_name": "Solutions Tchat N Sign inc.",
@@ -26462,6 +28152,43 @@
     "review_note": null
   },
   {
+    "id": "trading-terminal",
+    "name": "Trading Terminal",
+    "legal_name": "AMS Online Holdings Inc.",
+    "city": "Vancouver",
+    "municipality": null,
+    "province": "BC",
+    "country": "CA",
+    "lat": 49.2827,
+    "lng": -123.1207,
+    "category": "Fintech",
+    "tags": [
+      "Trading",
+      "Stocks"
+    ],
+    "description": "Stock market scanner that uses machine learning to find trading signals.",
+    "size": null,
+    "website": null,
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2025-2026-Q1-1031672,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "Listing rests on a federal grant record; no website confirmed."
+  },
+  {
     "id": "transitional-forms",
     "name": "Transitional Forms",
     "legal_name": "Transitional Forms Inc.",
@@ -27100,6 +28827,42 @@
     "status": "listed",
     "last_checked": "2026-12-24",
     "review_note": null
+  },
+  {
+    "id": "unisystech",
+    "name": "Unisystech",
+    "legal_name": "Unisystech Consulting Inc.",
+    "city": "North York",
+    "municipality": "Toronto",
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.7615,
+    "lng": -79.4111,
+    "category": "Fintech",
+    "tags": [
+      "Fraud detection"
+    ],
+    "description": "Developing machine learning models for fraud detection.",
+    "size": null,
+    "website": null,
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2024-2025-Q4-1026770,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "Listing rests on a federal grant record; no website confirmed."
   },
   {
     "id": "upside-robotics",
@@ -28524,6 +30287,43 @@
     "review_note": null
   },
   {
+    "id": "weevva",
+    "name": "Weevva",
+    "legal_name": "WEEVVA Systems Ltd.",
+    "city": "Paradise",
+    "municipality": null,
+    "province": "NL",
+    "country": "CA",
+    "lat": 47.5291,
+    "lng": -52.8814,
+    "category": "Fintech",
+    "tags": [
+      "Fraud",
+      "Documents"
+    ],
+    "description": "Testing machine learning that detects altered financial documents.",
+    "size": null,
+    "website": null,
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2026-2027-Q2-1045390,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "Listing rests on a federal grant record; no website confirmed."
+  },
+  {
     "id": "wellnify-ai",
     "name": "Wellnify.ai",
     "legal_name": "The Program Technologies Inc.",
@@ -28935,6 +30735,91 @@
     "review_note": null
   },
   {
+    "id": "worthit",
+    "name": "Worthit",
+    "legal_name": "Worthit Management Inc.",
+    "city": "Kelowna",
+    "municipality": null,
+    "province": "BC",
+    "country": "CA",
+    "lat": 49.8831,
+    "lng": -119.4857,
+    "category": "Fintech",
+    "tags": [
+      "Mortgages",
+      "Underwriting",
+      "Lending"
+    ],
+    "description": "AI mortgage underwriting for Canadian lenders.",
+    "size": null,
+    "website": null,
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2025-2026-Q1-1030468,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "Listing rests on a federal grant record; no website confirmed."
+  },
+  {
+    "id": "woveo",
+    "name": "Woveo",
+    "legal_name": "MICC Financial Inc.",
+    "city": "Calgary",
+    "municipality": null,
+    "province": "AB",
+    "country": "CA",
+    "lat": 51.0447,
+    "lng": -114.0719,
+    "category": "Fintech",
+    "tags": [
+      "Lending",
+      "Small business",
+      "Agents"
+    ],
+    "description": "Small business lending platform using AI agents and cash flow data.",
+    "size": null,
+    "website": "https://woveo.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/woveo.png",
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2025-2026-Q2-1033443,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://woveo.com/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
     "id": "wyvern",
     "name": "Wyvern",
     "legal_name": "Wyvern Incorporated",
@@ -29100,6 +30985,90 @@
         "supports": [
           "identity",
           "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "ypilot",
+    "name": "yPilot",
+    "legal_name": "1464007 B.C. Ltd.",
+    "city": "Surrey",
+    "municipality": null,
+    "province": "BC",
+    "country": "CA",
+    "lat": 49.1063,
+    "lng": -122.8251,
+    "category": "Fintech",
+    "tags": [
+      "Compliance",
+      "Banking",
+      "Agents"
+    ],
+    "description": "AI that helps financial institutions keep up with regulations.",
+    "size": null,
+    "website": null,
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2026-2027-Q1-1042048,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "Listing rests on a federal grant record; no website confirmed."
+  },
+  {
+    "id": "zafin",
+    "name": "Zafin",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "Fintech",
+    "tags": [
+      "Banking",
+      "Pricing",
+      "Platform"
+    ],
+    "description": "AI platform that helps banks manage products and pricing.",
+    "size": null,
+    "website": "https://zafin.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/zafin.png",
+    "evidence": [
+      {
+        "url": "https://zafin.com/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://zafin.com/contact-us/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location"
         ]
       }
     ],
