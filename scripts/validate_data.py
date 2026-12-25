@@ -16,7 +16,7 @@ SOURCE_TYPES = {'government listing', 'official company website', 'municipal bus
 SUPPORTS = {'identity', 'location', 'ai_activity'}
 REQUIRED = ('id', 'name', 'city', 'province', 'country', 'lat', 'lng', 'category', 'tags',
             'description', 'evidence', 'last_checked')
-OPTIONAL = ('legal_name', 'municipality', 'website', 'careers', 'github', 'status', 'review_note')
+OPTIONAL = ('legal_name', 'municipality', 'website', 'careers', 'github', 'logo', 'status', 'review_note')
 PLACEHOLDER_HOSTS = ('example.com', 'example.org', 'example.net')
 STALE_DAYS = 365
 
@@ -90,6 +90,8 @@ def check_row(c, today):
             problems.append(f'malformed {key}')
         elif c.get(key) and is_placeholder(c[key]):
             problems.append(f'placeholder {key}')
+    if c.get('logo') and (c['logo'] != f'logos/{c.get("id")}.png' or not (COMPANIES.parents[1] / c['logo']).is_file()):
+        problems.append('logo must be an existing file named logos/<id>.png')
     return problems + check_evidence(c.get('evidence'), today) + check_date(c.get('last_checked'), 'last_checked', today)
 
 

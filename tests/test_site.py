@@ -22,11 +22,16 @@ class Quiet(http.server.SimpleHTTPRequestHandler):
         pass
 
 
+class Server(http.server.ThreadingHTTPServer):
+    # The default queue of 5 drops connections when the page requests many logos at once.
+    request_queue_size = 128
+
+
 @unittest.skipUnless(sync_playwright, 'Playwright is not installed')
 class Site(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.server = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(Quiet, directory=str(DOCS)))
+        cls.server = Server(('127.0.0.1', 0), functools.partial(Quiet, directory=str(DOCS)))
         threading.Thread(target=cls.server.serve_forever, daemon=True).start()
         cls.base = f'http://127.0.0.1:{cls.server.server_port}/'
         cls.playwright = sync_playwright().start()
@@ -83,6 +88,24 @@ class Site(unittest.TestCase):
         page.select_option('#provinceSelect', 'NU')
         self.assertEqual(self.count(page), 1)
         self.assertIn('province=NU', page.url)
+
+    def test_header_search_filters_the_list(self):
+        page = self.open()
+        page.fill('#heroQuery', 'edmonton')
+        page.click('#heroSearch button')
+        self.assertEqual(page.input_value('#search'), 'edmonton')
+        self.assertIn('Edmonton', page.locator('.company-card').first.inner_text())
+        broken = page.evaluate("[...document.querySelectorAll('.logo img')].filter(i => i.complete && !i.naturalWidth).length")
+        self.assertEqual(broken, 0)
+
+    def test_show_more_ends_with_every_company(self):
+        page = self.open()
+        for _ in range(100):
+            if not page.locator('#loadMore').is_visible():
+                break
+            page.click('#loadMore')
+        self.assertFalse(page.locator('#loadMore').is_visible())
+        self.assertEqual(page.locator('.company-card').count(), self.count(page))
 
     def test_marker_filters_to_city(self):
         page = self.open('?province=YT')

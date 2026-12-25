@@ -7,6 +7,9 @@ const REGIONS = {
   QC:'Québec', SK:'Saskatchewan', YT:'Yukon'
 };
 const REPO='https://github.com/Masoudjafaripour/awesome-ai-ml-startups-canada';
+// Each field has a colour, used for its label and for initials when there is no logo.
+const FIELD_COLOURS={'LLMs & Agents':'#5b3fa8','Robotics':'#b3401f','Computer Vision':'#0f6b7d','ML Infrastructure':'#3d4a8f','Healthcare & Bio':'#a82f5c','Climate & Energy':'#2c7040','Enterprise AI':'#2559a8','Fintech':'#7a5600','Geospatial':'#0d6e62','AgTech':'#55701a','Media & Creative':'#963a91','Mobility & Transport':'#9a4b0c','Cybersecurity':'#3b4654','Industrial AI':'#74503a'};
+const PAGE=24;
 const SOURCE_LABELS={'government listing':'Gov. sourced','official company website':'Company sourced','municipal business directory':'Municipal sourced','news report':'Media sourced'};
 const SUPPORT_LABELS={identity:'identity',location:'location',ai_activity:'AI activity'};
 const TOPICS=['LLM','Agents','Robotics','Computer vision','Generative AI','Healthcare','Automation','Geospatial'];
@@ -15,7 +18,7 @@ const html=(s)=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>'
 const safeUrl=(s)=>{try{const u=new URL(s);return ['https:','http:'].includes(u.protocol)?u.href:null;}catch{return null;}};
 const place=(c)=>`${c.city}, ${c.province}`;
 const params=new URLSearchParams(location.search);
-const state={companies:[],filtered:[],province:params.get('province')||'',city:params.get('city')||'',category:params.get('category')||'',search:params.get('q')||'',topic:params.get('topic')||'',sort:'name',limit:12,savedOnly:false,saved:new Set(),map:null,markers:null,regions:null};
+const state={companies:[],filtered:[],province:params.get('province')||'',city:params.get('city')||'',category:params.get('category')||'',search:params.get('q')||'',topic:params.get('topic')||'',sort:'name',limit:PAGE,savedOnly:false,saved:new Set(),map:null,markers:null,regions:null};
 if(!REGIONS[state.province])state.province='';
 try{const initial=JSON.parse(localStorage.getItem('caai-saved')||'[]');state.saved=new Set(Array.isArray(initial)?initial:[]);}catch{}
 
@@ -26,14 +29,18 @@ function start(){
   }
   el('search').value=state.search;
   el('provinceSelect').value=state.province;
-  el('search').addEventListener('input',e=>{state.search=e.target.value;state.limit=12;update(false);});
-  el('provinceSelect').addEventListener('change',e=>{state.province=e.target.value;state.city='';state.limit=12;updateCities();update(true);});
-  el('citySelect').addEventListener('change',e=>{state.city=e.target.value;state.limit=12;update(true);});
-  el('categorySelect').addEventListener('change',e=>{state.category=e.target.value;state.limit=12;update(false);});
+  el('heroSearch').addEventListener('submit',e=>{
+    e.preventDefault();resetFilters();state.search=el('heroQuery').value;el('search').value=state.search;update(true);
+    el('explore').scrollIntoView();
+  });
+  el('search').addEventListener('input',e=>{state.search=e.target.value;state.limit=PAGE;update(false);});
+  el('provinceSelect').addEventListener('change',e=>{state.province=e.target.value;state.city='';state.limit=PAGE;updateCities();update(true);});
+  el('citySelect').addEventListener('change',e=>{state.city=e.target.value;state.limit=PAGE;update(true);});
+  el('categorySelect').addEventListener('change',e=>{state.category=e.target.value;state.limit=PAGE;update(false);});
   el('sortSelect').addEventListener('change',e=>{state.sort=e.target.value;update(false);});
   el('resetBtn').addEventListener('click',resetFilters);
-  el('savedBtn').addEventListener('click',()=>{state.savedOnly=!state.savedOnly;state.limit=12;update(false);});
-  el('loadMore').addEventListener('click',()=>{state.limit+=12;renderCards();});
+  el('savedBtn').addEventListener('click',()=>{state.savedOnly=!state.savedOnly;state.limit=PAGE;update(false);});
+  el('loadMore').addEventListener('click',()=>{state.limit+=PAGE;renderCards();});
   el('exportBtn').addEventListener('click',exportCSV);
   for(const id of ['suggestBtn','sidebarSuggest','footerSuggest']) el(id).addEventListener('click',()=>el('suggestDialog').showModal());
   el('closeSuggest').addEventListener('click',()=>el('suggestDialog').close());
@@ -42,7 +49,7 @@ function start(){
   for(const dlg of [el('companyDialog'),el('suggestDialog')])dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close();});
   document.addEventListener('keydown',e=>{if(e.key==='/'&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName)&&!e.ctrlKey&&!e.metaKey){e.preventDefault();el('search').focus();}});
   el('topicChips').innerHTML=TOPICS.map(t=>`<button class="topic-chip" data-topic="${html(t)}" type="button">${html(t)}</button>`).join('');
-  el('topicChips').addEventListener('click',e=>{const b=e.target.closest('[data-topic]');if(!b)return;const t=b.dataset.topic;state.topic=state.topic===t?'':t;state.limit=12;update(false);});
+  el('topicChips').addEventListener('click',e=>{const b=e.target.closest('[data-topic]');if(!b)return;const t=b.dataset.topic;state.topic=state.topic===t?'':t;state.limit=PAGE;update(false);});
   fetch('./data/companies.json').then(r=>{if(!r.ok)throw Error(`HTTP ${r.status}`);return r.json();}).then(data=>{
     if(!Array.isArray(data))throw Error('Invalid company dataset');
     state.companies=data;
@@ -88,11 +95,14 @@ function update(zoomMap){
   try{history.replaceState(null,'',location.pathname+(q.toString()?'?'+q.toString():'')+location.hash);}catch{}
   renderCards();renderMap(zoomMap);
 }
+function logo(c){
+  return c.logo?`<span class="logo"><img src="./${html(c.logo)}" alt="" width="40" height="40" loading="lazy" /></span>`:`<span class="logo logo-initial" aria-hidden="true">${html(c.name.slice(0,1).toUpperCase())}</span>`;
+}
 function card(c){
   const kind=c.evidence?.[0]?.type||'supporting source';
-  return `<article class="company-card" data-id="${html(c.id)}">
-  <div class="card-top"><div class="card-heading"><h4>${html(c.name)}</h4><span>${html(place(c))}</span></div><button class="favorite ${state.saved.has(c.id)?'active':''}" data-fave="${html(c.id)}" aria-label="${state.saved.has(c.id)?'Remove':'Save'} ${html(c.name)}" title="Save company">${state.saved.has(c.id)?'★':'☆'}</button></div>
-  <p>${html(c.description)}</p><div class="card-tags">${html([c.category,...(c.tags||[]).slice(0,2)].join(", "))}</div>
+  return `<article class="company-card" data-id="${html(c.id)}" style="--field:${FIELD_COLOURS[c.category]||'#3b4654'}">
+  <div class="card-top">${logo(c)}<div class="card-heading"><h4>${html(c.name)}</h4><span>${html(place(c))}</span></div><button class="favorite ${state.saved.has(c.id)?'active':''}" data-fave="${html(c.id)}" aria-label="${state.saved.has(c.id)?'Remove':'Save'} ${html(c.name)}" title="Save company">${state.saved.has(c.id)?'★':'☆'}</button></div>
+  <p>${html(c.description)}</p><div class="card-tags"><span class="field-tag">${html(c.category)}</span> ${html((c.tags||[]).slice(0,2).join(", "))}</div>
   <div class="card-footer"><span class="source-type">${html(SOURCE_LABELS[kind]||'Sourced')}</span><div class="card-actions">${safeUrl(c.website)?`<a href="${html(safeUrl(c.website))}" target="_blank" rel="noopener noreferrer">Website</a>`:''}<button type="button" data-details="${html(c.id)}">Details</button></div></div></article>`;
 }
 function renderCards(){
@@ -114,7 +124,7 @@ function showCompany(id){
   el('companyDetail').innerHTML=`<div class="detail-type">${html(c.category)}</div><h2>${html(c.name)}</h2><p class="detail-place">${html(place(c))}, Canada${c.municipality?` · part of ${html(c.municipality)}`:''}</p>${c.legal_name&&c.legal_name!==c.name?`<p class="detail-legal">Listed in the source as ${html(c.legal_name)}</p>`:''}<p>${html(c.description)}</p><div class="detail-chips">${(c.tags||[]).map(t=>`<span>${html(t)}</span>`).join('')}</div><div class="detail-links">${links.map(([u,t])=>`<a href="${html(u)}" target="_blank" rel="noopener noreferrer">${t}</a>`).join('')}</div><div class="evidence-box"><h3>Sources</h3>${(c.evidence||[]).map(e=>`<p>${html(e.type)} · checked ${html(e.checked_on)}${e.supports?` · supports ${html(e.supports.map(s=>SUPPORT_LABELS[s]||s).join(', '))}`:''}<br/><a href="${html(safeUrl(e.url)||'#')}" target="_blank" rel="noopener noreferrer">${html(e.url)}</a></p>`).join('')}${c.review_note?`<p class="review-note"><strong>Needs another look:</strong> ${html(c.review_note)}</p>`:''}<p>Location marker represents the city centre, not a street-level office. Startup status, hiring and company ownership may have changed.</p></div>`;
   el('companyDialog').showModal();
 }
-function resetFilters(){Object.assign(state,{search:'',province:'',city:'',category:'',topic:'',savedOnly:false,limit:12});el('search').value='';el('provinceSelect').value='';el('categorySelect').value='';updateCities();update(true);}
+function resetFilters(){Object.assign(state,{search:'',province:'',city:'',category:'',topic:'',savedOnly:false,limit:PAGE});el('search').value='';el('provinceSelect').value='';el('categorySelect').value='';updateCities();update(true);}
 const MAP_HOME=[[40,-139],[72,-54]];
 function initMap(){
   if(!window.L){renderSketchMap();return;}
@@ -134,7 +144,7 @@ function regionStyle(f){
   const on=f.properties.code===state.province;
   return {color:'#1d2421',weight:on?2:.9,fillColor:on?'#f0b98d':'#fbf6ec',fillOpacity:1};
 }
-function setPlace(province,city){state.province=province;state.city=city;state.limit=12;el('provinceSelect').value=province;updateCities();update(true);}
+function setPlace(province,city){state.province=province;state.city=city;state.limit=PAGE;el('provinceSelect').value=province;updateCities();update(true);}
 function citiesInView(){
   const byCity=new Map();
   for(const c of state.filtered){const key=`${c.province}:${c.city}`;if(!byCity.has(key))byCity.set(key,{province:c.province,city:c.city,lat:c.lat,lng:c.lng,count:0});byCity.get(key).count++;}
@@ -179,7 +189,7 @@ function renderSketchMap(){
   const dots=[...cities.values()].map(c=>`<g data-place="${html(c.province+':'+c.city)}" tabindex="0" role="button" aria-label="Filter ${html(place(c))} (${c.count} organizations)"><circle cx="${x(c.lng)}" cy="${y(c.lat)}" r="${Math.min(14,6+c.count/2)}" fill="#c23b22" fill-opacity=".24" stroke="#c23b22" stroke-width="1.5"/><circle cx="${x(c.lng)}" cy="${y(c.lat)}" r="2" fill="#c23b22"/><title>${html(place(c))}: ${c.count} organization(s)</title></g>`).join('');
   el('map').innerHTML=`<svg class="sketch-map" viewBox="0 0 ${w} ${h}" role="img" aria-label="Longitude and latitude plot of Canadian AI organizations"><defs><radialGradient id="sketchGrad"><stop offset="0" stop-color="#cfe3df"/><stop offset="1" stop-color="#cfe3df"/></radialGradient></defs><rect width="${w}" height="${h}" fill="url(#sketchGrad)"/>${grid}<text x="25" y="38" fill="#4b5b57" font-size="11" letter-spacing="2">PACIFIC</text><text x="725" y="42" fill="#4b5b57" font-size="11" letter-spacing="2">ARCTIC</text><text x="778" y="268" fill="#4b5b57" font-size="11" letter-spacing="2">ATLANTIC</text>${dots}<text x="28" y="${h-21}" fill="#4b5b57" font-size="11">CITY DISTRIBUTION · LONGITUDE / LATITUDE</text></svg>`;
   for(const node of el('map').querySelectorAll('[data-place]')){
-    const choose=()=>{const [province,...part]=node.getAttribute('data-place').split(':');state.province=province;state.city=part.join(':');state.limit=12;el('provinceSelect').value=province;updateCities();update(false);};
+    const choose=()=>{const [province,...part]=node.getAttribute('data-place').split(':');state.province=province;state.city=part.join(':');state.limit=PAGE;el('provinceSelect').value=province;updateCities();update(false);};
     node.addEventListener('click',choose);
     node.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();choose();}});
   }

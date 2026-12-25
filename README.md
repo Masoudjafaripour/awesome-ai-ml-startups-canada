@@ -2,7 +2,7 @@
 
 **An independent, source-backed explorer of AI companies across Canada.**
 
-> **Status (December 24, 2026):** functional MVP with **56 sourced organizations in 28 cities and communities across all 13 Canadian provinces and territories**. This is a *starter dataset*, not an exhaustive census of the Canadian AI industry. Entries include startups, scaleups, and AI-focused teams; inclusion is not an endorsement or a claim that an employer is hiring.
+> **Status (December 24, 2026):** functional MVP with **130 sourced organizations in 30 cities and communities across all 13 Canadian provinces and territories**. This is a *starter dataset*, not an exhaustive census of the Canadian AI industry. Entries include startups, scaleups, and AI-focused teams; inclusion is not an endorsement or a claim that an employer is hiring.
 
 ### Features
 
@@ -86,13 +86,14 @@ python3 scripts/check_links.py                             # needs internet
 
 **Evidence does not prove that a company is still hiring, still independent, or headquartered at its previously reported location.** Some initial websites are omitted because the exact URL was not verified; the source link is always available. Category/tag labels are editorial classifications, not official company statements.
 
-### Starter sources
+### Sources
+
+- Company websites: 74 organizations were added after their own site was checked for both a Canadian location and AI work. The links are in each record.
+- [canadian-ai-companies](https://github.com/xiaoganghan/canadian-ai-companies) and [awesome-machine-learning-startups](https://github.com/gmberton/awesome-machine-learning-startups) were read for company names to look up. Their descriptions, figures, logos and code were not used.
 
 - [Government of Canada — AI Compute Access Fund 44 SME recipients (Nov 26, 2026)](https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html) — 44 sourced company descriptions/cities, independently rephrased for this project. It gives the recipient's location, which is not proof of a headquarters.
 - [AltaML](https://altaml.com/about), [Cohere](https://cohere.com/about), [Sanctuary AI](https://sanctuary.ai/about-us/), [Inverted AI](https://www.inverted.ai/company), [Waabi](https://waabi.ai/), [TetraGen Robotics](https://www.tetragen.ai/contact), [Picketa](https://www.picketa.com/contact-us), [Solink](https://solink.com/resources/solink-strengthens-ai-leadership-with-ottawa-expansion/) — official organization pages. Waabi, Inverted AI and Picketa also cite news coverage for facts their own pages do not state.
 - [Tracktile](https://tracktile.io/blog/tracktile-seed-funding) and [BetaKit](https://betakit.com/tracktile-banks-on-maritime-hospitality-to-scale-its-operations-software-for-messy-manufacturing/) (PEI), [Fireweed AI](https://www.fireweedai.ca/about) (YT), [Town of Inuvik](https://www.inuvik.ca/business-directory/) (NT), [CBC North](https://www.cbc.ca/news/canada/north/inuit-innovators-ai-inuktitut-1.7618536) (NU) — focused northern and PEI coverage.
-
-The directory owes **no code** or **database records** to `gmberton/awesome-machine-learning-startups`. That project inspired a nationwide research question, but this implementation was written independently. Its publicly visible repository did not display an explicit license when checked; this project does not reuse its code.
 
 ## Responsible use
 
@@ -125,6 +126,6 @@ tests/                   Python, JavaScript and browser tests
 
 ## License & attribution
 
-Code and original presentation: [MIT License](LICENSE). Public directory records contain original short summaries and factual fields alongside their evidence URLs; follow original sources' rights and restrictions if using source contents independently. Optional [GeoNames data](https://www.geonames.org/) is CC BY 4.0 and must be attributed. Province outlines are from [Natural Earth](https://www.naturalearthdata.com/) (public domain). The header photo is [Moraine Lake sunrise](https://commons.wikimedia.org/wiki/File:Moraine_Lake_sunrise.jpg) by Jakub Fryš, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), resized; it keeps that licence and is not covered by MIT. Leaflet is [BSD-2-Clause](docs/vendor/leaflet/LICENSE).
+Code and original presentation: [MIT License](LICENSE). Public directory records contain original short summaries and factual fields alongside their evidence URLs; follow original sources' rights and restrictions if using source contents independently. Optional [GeoNames data](https://www.geonames.org/) is CC BY 4.0 and must be attributed. Province outlines are from [Natural Earth](https://www.naturalearthdata.com/) (public domain). The header photo is [Moraine Lake sunrise](https://commons.wikimedia.org/wiki/File:Moraine_Lake_sunrise.jpg) by Jakub Fryš, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), resized; it keeps that licence and is not covered by MIT. Company logos in `docs/logos/` come from each company's own website, identify that company only, and belong to their owners. Leaflet is [BSD-2-Clause](docs/vendor/leaflet/LICENSE).
 
 Contributions welcome: correct outdated data or submit an organization with a verifiable Canadian location and demonstrated AI activity. See [CONTRIBUTING.md](CONTRIBUTING.md).
