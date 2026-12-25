@@ -200,6 +200,24 @@ class Site(unittest.TestCase):
         self.assertIn('Waabi', toronto.inner_text('#mapCaption'))
         self.assertEqual(self.errors, [])
 
+    def test_national_map_names_places_and_fit_button_restores_view(self):
+        page = self.open()
+        labels = page.locator('.map-label').all_inner_texts()
+        for name in ('Alberta', 'Ontario', 'Nunavut', 'Toronto', 'Montréal', 'Vancouver', 'Calgary'):
+            self.assertIn(name, labels)
+        view = '[state.map.getZoom(), state.map.getCenter().lat.toFixed(1), state.map.getCenter().lng.toFixed(1)]'
+        for query in ('', '?province=AB', '?city=Edmonton'):
+            page = self.open(query)
+            before = page.evaluate(view)
+            page.click('.leaflet-control-zoom-in')
+            page.wait_for_timeout(400)
+            page.evaluate('state.map.panBy([200, 100], {animate: false})')
+            self.assertNotEqual(page.evaluate(view), before, query)
+            page.click('#fitBtn')
+            self.assertEqual(page.evaluate(view), before, query)
+        self.assertEqual(page.locator('.map-label').count(), 0)
+        self.assertEqual(self.errors, [])
+
     def test_finance_filters(self):
         page = self.open()
         found = {}

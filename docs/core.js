@@ -65,6 +65,26 @@ const AtlasCore = {
     }
     return clusters;
   },
+  // Choose a free spot for each label, most important first; drop those with none.
+  // Boxes are [left, top, right, bottom]: stay clear of `taken` and inside `view`.
+  // A label may carry a `short` version to try when the full one does not fit.
+  placeLabels(labels, taken, view) {
+    const used = [...taken], placed = [];
+    const free = (a, b, w, h) => (!view || (a >= view[0] && b >= view[1] && a + w <= view[2] && b + h <= view[3]))
+      && used.every(u => a >= u[2] || a + w <= u[0] || b >= u[3] || b + h <= u[1]);
+    for (const label of labels) for (const l of label.short ? [label, {...label, ...label.short}] : [label]) {
+      const {x, y, w, h, gap = 0} = l, d = gap * .75;
+      const spots = l.centred ? [[x - w / 2, y - h / 2]] : [[x + gap, y - h / 2], [x - gap - w, y - h / 2], [x - w / 2, y - gap - h], [x - w / 2, y + gap],
+        [x + d, y - d - h], [x + d, y + d], [x - d - w, y - d - h], [x - d - w, y + d],
+        [x - 8, y + gap], [x + 8 - w, y + gap], [x - 8, y - gap - h], [x + 8 - w, y - gap - h]];
+      const spot = spots.find(([a, b]) => free(a, b, w, h));
+      if (!spot) continue;
+      used.push([spot[0], spot[1], spot[0] + w, spot[1] + h]);
+      placed.push({...l, left: spot[0], top: spot[1]});
+      break;
+    }
+    return placed;
+  },
   // Push points apart until each pair is `gap` pixels away. Fixed points stay put.
   spreadPoints(points, gap) {
     const out = points.map((p, i) => p.fixed ? {...p} : {...p, x: p.x + Math.cos(i * 2.4) * .5, y: p.y + Math.sin(i * 2.4) * .5});

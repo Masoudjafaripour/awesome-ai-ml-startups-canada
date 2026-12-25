@@ -54,3 +54,11 @@ test('crowded pins are spread apart around their spot', () => {
   for (const p of out) assert.ok(Math.hypot(p.x - 100, p.y - 100) < 130);
   assert.deepEqual(core.spreadPoints([{x: 1, y: 1, fixed: true}], 40), [{x: 1, y: 1, fixed: true}]);
 });
+
+test('map labels never overlap markers or each other', () => {
+  const label = (name, x, y) => ({name, x, y, w: 40, h: 14, gap: 6});
+  const out = core.placeLabels([label('A', 100, 100), label('B', 104, 100), {...label('C', 50, 50), centred: true}], [[30, 40, 70, 60]]);
+  assert.deepEqual(out.map(l => l.name), ['A', 'B']);
+  const [a, b] = out;
+  assert.ok(b.left + 40 <= a.left || b.left >= a.left + 40 || b.top + 14 <= a.top || b.top >= a.top + 14);
+});

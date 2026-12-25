@@ -133,18 +133,33 @@ function showCompany(id){
   el('companyDialog').showModal();
 }
 function resetFilters(){Object.assign(state,{search:'',province:'',city:'',category:'',topic:'',savedOnly:false,limit:PAGE});el('search').value='';el('provinceSelect').value='';el('categorySelect').value='';updateCities();update(true);}
-const MAP_HOME=[[40,-139],[72,-54]];
+const MAP_HOME=[[41,-141],[71,-52]];
 // From this zoom level the map shows streets and one pin per company.
 const STREET_ZOOM=10,PIN_GROUP=12;
+// Where each province name sits, and the cities named on the national map, largest first.
+const REGION_LABELS={BC:[55.2,-125],AB:[56.8,-114.8],SK:[55.6,-105.8],MB:[56,-97.5],ON:[52.6,-87.5],QC:[53.5,-72.5],NL:[53.8,-61.2],NB:[46.6,-66.4],NS:[44.6,-63.8],PE:[46.4,-63.3],YT:[64,-136],NT:[65,-120],NU:[65.5,-97]};
+const ELSEWHERE=[['United States',41.5,-100],['Alaska',64.5,-151],['Greenland',69,-42],['Pacific Ocean',46.5,-140],['Atlantic Ocean',43,-48],['Hudson Bay',59.5,-85.5]];
+const CITY_LABELS=[['Toronto',43.65,-79.38],['Montréal',45.5,-73.57],['Vancouver',49.28,-123.12],['Calgary',51.05,-114.07],['Edmonton',53.55,-113.49],['Ottawa',45.42,-75.7],['Winnipeg',49.9,-97.14],['Québec City',46.81,-71.21],['Halifax',44.65,-63.57],["St. John's",47.56,-52.71],['Saskatoon',52.13,-106.67],['Regina',50.45,-104.62],['Victoria',48.43,-123.37],['Whitehorse',60.72,-135.06],['Yellowknife',62.45,-114.37],['Iqaluit',63.75,-68.52],['Fredericton',45.96,-66.64],['Charlottetown',46.24,-63.13],['Thunder Bay',48.38,-89.25],['Kelowna',49.89,-119.5],['London',42.98,-81.25],['Waterloo',43.47,-80.52],['Windsor',42.31,-83.04],['Sudbury',46.49,-81],['Moncton',46.09,-64.77],['Saguenay',48.43,-71.07],['Prince George',53.92,-122.75],['Kingston',44.23,-76.49],['Sherbrooke',45.4,-71.89],['Lethbridge',49.69,-112.83]];
 function initMap(){
   if(!window.L){renderSketchMap();return;}
   el('map').innerHTML='';
   state.map=L.map('map',{scrollWheelZoom:false,minZoom:2,maxZoom:18,zoomSnap:.25,maxBounds:[[30,-175],[86,-20]]}).fitBounds(MAP_HOME);
   state.map.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
   state.markers=L.layerGroup().addTo(state.map);
+  state.labels=L.layerGroup().addTo(state.map);
+  const Fit=L.Control.extend({options:{position:'topleft'},onAdd(){
+    const box=L.DomUtil.create('div','leaflet-bar'),b=L.DomUtil.create('button','fit-button',box);
+    b.type='button';b.id='fitBtn';b.title='Fit map to selection';b.setAttribute('aria-label',b.title);
+    b.innerHTML='<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>';
+    L.DomEvent.disableClickPropagation(box);b.addEventListener('click',()=>renderMap(true));return box;
+  }});
+  new Fit().addTo(state.map);
   state.streets=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,className:'street-tiles',attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'});
   for(const id of ['map','mapCaption'])el(id).addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b)showCompany(b.dataset.open);});
-  state.map.on('zoomend',()=>renderMap(false));
+  state.map.on('zoomend',()=>renderMap(false));state.map.on('moveend',renderLabels);
+  fetch('./data/neighbours.geojson').then(r=>r.ok?r.json():Promise.reject(Error(`HTTP ${r.status}`))).then(data=>{
+    state.neighbours=L.geoJSON(data,{interactive:false,style:{color:'#b9c3b4',weight:.8,fillColor:'#e6e8da',fillOpacity:1}});renderMap(false);
+  }).catch(err=>console.warn('Neighbouring land unavailable:',err.message));
   fetch('./data/canada.geojson').then(r=>{if(!r.ok)throw Error(`HTTP ${r.status}`);return r.json();}).then(data=>{
     state.regions=L.geoJSON(data,{attribution:'Natural Earth',style:regionStyle,onEachFeature:(f,layer)=>{
       layer.bindTooltip(f.properties.name,{sticky:true});
@@ -178,15 +193,17 @@ function renderMap(zoom){
   }
   const streets=state.map.getZoom()>=STREET_ZOOM;
   const show=(layer,on)=>{if(layer&&state.map.hasLayer(layer)!==on)on?layer.addTo(state.map):layer.remove();};
-  show(state.streets,streets);show(state.regions,!streets);
+  show(state.streets,streets);show(state.regions,!streets);show(state.neighbours,!streets);state.neighbours?.bringToBack();
   el('mapCaption').textContent=streets?'Pins mark each company’s postal code area, not its exact door. Where pins are crowded, a line leads to the real spot. Select one for details.':'Select a province or a marker to filter. Select a city for its street map.';
   const missing=streets&&state.city?state.filtered.filter(c=>!c.location):[];
   if(missing.length)el('mapCaption').insertAdjacentHTML('beforeend',` Not on the map, no address found: ${missing.map(c=>`<button type="button" class="text-button" data-open="${html(c.id)}">${html(c.name)}</button>`).join(', ')}.`);
-  state.markers.clearLayers();
+  state.markers.clearLayers();state.labels.clearLayers();
   if(streets){renderCompanyPins();return;}
   if(state.regions)state.regions.setStyle(regionStyle);
   const points=cities.map(c=>({...c,...(({x,y})=>({x,y}))(state.map.latLngToLayerPoint([c.lat,c.lng]))}));
-  for(const group of AtlasCore.clusterPoints(points,30)){
+  const groups=AtlasCore.clusterPoints(points,30);
+  state.groups=groups;renderLabels();
+  for(const group of groups){
     const n=group.count,main=group.members[0],size=Math.min(44,26+n);
     const single=group.members.length===1;
     const label=`${single?place(main):`${place(main)} and ${group.members.length-1} nearby`}: ${n} organization${n===1?'':'s'}`;
@@ -198,6 +215,31 @@ function renderMap(zoom){
     }).addTo(state.markers);
     // Leaflet only applies `alt` to image icons, so name these buttons explicitly.
     marker.getElement()?.setAttribute('aria-label',label);
+  }
+}
+function renderLabels(){
+  state.labels.clearLayers();
+  if(state.map.getZoom()>=STREET_ZOOM)return;
+  const groups=state.groups||[],size=state.map.getSize(),small=size.x<600&&state.map.getZoom()<4;
+  const at=(lat,lng)=>state.map.latLngToLayerPoint([lat,lng]),o=state.map.containerPointToLayerPoint([0,0]),radius=g=>Math.min(44,26+g.count)/2;
+  const taken=[[o.x,o.y,o.x+50,o.y+122],...groups.map(g=>{const r=radius(g)+2;return [g.x-r,g.y-r,g.x+r,g.y+r];})];
+  const named=new Set(),cities=[];
+  for(const [name,lat,lng] of CITY_LABELS){
+    const p=at(lat,lng),near=groups.find(g=>Math.hypot(g.x-p.x,g.y-p.y)<radius(g)+4);
+    // A marker covering several cities carries only the largest one's name.
+    if(near&&named.has(near))continue;
+    if(near)named.add(near);
+    cities.push({name,x:near?near.x:p.x,y:near?near.y:p.y,gap:near?radius(near)+4:6,w:name.length*6.6+4,h:15,dot:!near});
+  }
+  const regions=Object.entries(REGION_LABELS).map(([code,[lat,lng]])=>{
+    const p=at(lat,lng),lines={BC:['British','Columbia'],NL:['Newfoundland','and Labrador'],NT:['Northwest','Territories'],NB:['New','Brunswick'],NS:['Nova','Scotia']}[code]||[REGIONS[code]];
+    const box=l=>({name:l.join('\n'),w:Math.max(...l.map(x=>x.length))*8.4+4,h:l.length*16});
+    return {...(small||(code==='SK'&&state.map.getZoom()<4)?box([code]):box(lines)),short:box([code]),x:p.x,y:p.y,centred:true,region:true};
+  });
+  const main=small?3:7,elsewhere=small?[]:ELSEWHERE.map(([name,lat,lng])=>{const p=at(lat,lng);return {name,x:p.x,y:p.y,w:name.length*8.4,h:16,centred:true,region:true,far:true};});
+  for(const l of AtlasCore.placeLabels([...cities.slice(0,main),...regions,...cities.slice(main),...elsewhere],taken,[o.x,o.y,o.x+size.x,o.y+size.y])){
+    L.marker(state.map.layerPointToLatLng([l.left,l.top]),{interactive:false,keyboard:false,zIndexOffset:-1000,icon:L.divIcon({className:`map-label${l.region?' region':''}${l.far?' far':''}`,html:html(l.name),iconSize:[l.w,l.h],iconAnchor:[0,0]})}).addTo(state.labels);
+    if(l.dot)L.circleMarker(state.map.layerPointToLatLng([l.x,l.y]),{radius:2.5,weight:0,fillColor:'#1d2421',fillOpacity:1,interactive:false}).addTo(state.labels);
   }
 }
 function showCity(city){
