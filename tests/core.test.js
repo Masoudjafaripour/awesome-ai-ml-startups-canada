@@ -26,6 +26,17 @@ test('other names for a topic find the same companies', () => {
   assert.ok(!core.matchesQuery(core.fold('Computer vision, language AI, foundation models'), 'vision language model'));
 });
 
+test('technical terms match as whole phrases', () => {
+  const phrases = core.phrases([{keywords: {'Image generation': 'x', 'Fine-tuning': 'x', 'Post-training': 'x', 'CNN': 'x'}}, {}]);
+  assert.deepEqual(phrases, ['image generation', 'post training', 'fine tuning']);
+  const has = (text, query) => core.matchesQuery(core.fold(text), query, phrases);
+  assert.ok(!has('Medical image analysis | Lead generation', 'image generation'));
+  assert.ok(has('Ideogram | Toronto | Image generation', 'toronto text-to-image'));
+  for (const query of ['fine-tuning', 'fine tuning', 'finetuning', 'LoRA']) assert.ok(has('Cohere | Fine-tuning', query), query);
+  assert.ok(has('Cohere | Post-training', 'posttraining'));
+  assert.ok(has('Skinopathy | CNN', 'convolutional neural networks'));
+});
+
 test('CSV cells are quoted and cannot run as formulas', () => {
   assert.equal(core.csvCell('a "b"'), '"a ""b"""');
   assert.equal(core.csvCell('=1+1'), '"\'=1+1"');

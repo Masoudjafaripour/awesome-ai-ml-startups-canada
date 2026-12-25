@@ -252,6 +252,15 @@ class Site(unittest.TestCase):
         page.reload()
         page.wait_for_selector('.favorite.active')
 
+    def test_technical_terms_are_searchable(self):
+        page = self.open()
+        for term, company in (('image generation', 'ideogram'), ('text-to-video', 'viggle'), ('finetuning', 'cohere'),
+                              ('post-training', 'cohere'), ('knowledge distillation', 'cohere'), ('quantization', 'taalas')):
+            page.fill('#search', term)
+            page.wait_for_function('t => location.search.includes(new URLSearchParams({q: t}).toString())', arg=term)
+            self.assertIn(company, page.evaluate('state.filtered.map(c => c.id)'), term)
+        self.assertGreater(page.locator('#searchTerms option').count(), 100)
+
     def test_open_company_is_in_the_address(self):
         page = self.open('?city=Toronto&company=waabi')
         query = lambda: page.evaluate('location.search')

@@ -29,7 +29,7 @@
     <div class="hero-copy wrap">
       <h1>Canada builds AI in more places than you think.</h1>
       <p>Explore <span id="companyStat">689</span> companies in <span id="cityStat">97</span> communities, from Vancouver to Iqaluit.</p>
-      <form id="heroSearch" class="hero-search" role="search"><label class="sr-only" for="heroQuery">Search companies</label><input id="heroQuery" type="search" placeholder="Try VLM, robotics or Edmonton" autocomplete="off" /><button class="btn btn-primary" type="submit">Search</button></form>
+      <form id="heroSearch" class="hero-search" role="search"><label class="sr-only" for="heroQuery">Search companies</label><input id="heroQuery" type="search" placeholder="Try VLM, fine-tuning or Edmonton" autocomplete="off" list="searchTerms" /><button class="btn btn-primary" type="submit">Search</button></form>
       <a class="hero-link" href="#explore">Or browse the map</a>
     </div>
     <picture class="hero-photo"><source media="(max-width: 720px)" srcset="./images/moraine-lake-1100.jpg" /><img src="./images/moraine-lake-2400.jpg" width="2400" height="1590" alt="Sunrise on the peaks above Moraine Lake in the Canadian Rockies, Alberta" fetchpriority="high" /></picture>
@@ -40,7 +40,7 @@
     <section class="explore wrap" id="explore">
       <div class="section-intro"><h2>Who is building, and where</h2><button class="btn" id="exportBtn" title="Export visible results as CSV">Export CSV</button></div>
       <div class="filters" role="search" aria-label="Search and filters">
-        <label class="field field-search">Search<input id="search" type="search" placeholder="Name, topic or city" autocomplete="off" /></label>
+        <label class="field field-search">Search<input id="search" type="search" placeholder="Name, topic or city" autocomplete="off" list="searchTerms" /><datalist id="searchTerms"></datalist></label>
         <label class="field">Province or territory<select id="provinceSelect"><option value="">All of Canada</option></select></label>
         <label class="field">City<select id="citySelect"><option value="">All cities</option></select></label>
         <label class="field">Specialization<select id="categorySelect"><option value="">All specializations</option></select></label>

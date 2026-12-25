@@ -13,12 +13,43 @@ const AtlasCore = {
     [/\brl\b/g, 'reinforcement learning'],
     [/\basr\b|\bspeech[- ]to[- ]text\b/g, 'speech recognition'],
     [/\btts\b|\btext-to-speech\b/g, 'text to speech'],
-    [/\bneural networks?\b/g, 'deep learning'],
+    [/(?<!\b(graph|convolutional) )\bneural networks?\b/g, 'deep learning'],
     [/\bxai\b/g, 'explainable ai'],
     [/\buavs?\b|\bdrones\b/g, 'drone'],
     [/\bagentic\b/g, 'agent'],
     [/\bself[- ]driving( cars?| vehicles?)?\b|\bdriverless( cars?| vehicles?)?\b|\bautonomous (cars?|vehicles?)\b/g, 'autonomous driving'],
     [/\b(video ?)?games?\b/g, 'gaming'],
+    [/\btext[- ]to[- ]image\b|\bimage (generators?|synthesis)\b/g, 'image generation'],
+    [/\b(text|image)[- ]to[- ]video\b|\bvideo (generators?|synthesis)\b/g, 'video generation'],
+    [/\btext[- ]to[- ]3d\b/g, '3d generation'],
+    [/\b(music|sound) generat(ion|ors?)\b|\btext[- ]to[- ]music\b/g, 'audio generation'],
+    [/\b(ai coding|coding (agent|assistant)s?|vibe coding)\b/g, 'code generation'],
+    [/\bfine[- ]?tun(e|ed|ing)\b|\bq?lora\b/g, 'fine tuning'],
+    [/\bpost[- ]?train(ed|ing)\b/g, 'post training'],
+    [/\bpre[- ]?train(ed|ing)\b/g, 'pre training'],
+    [/\b(knowledge |model )?distill(ation|ed|ing)\b/g, 'distillation'],
+    [/\b(model )?quanti[sz](ation|ed|ing)\b/g, 'quantization'],
+    [/\b(model )?pruning\b/g, 'model compression'],
+    [/\b(dpo|grpo)\b/g, 'preference optimization'],
+    [/\bzero[- ]shot( learning)?\b/g, 'few shot learning'],
+    [/\bcontrastive learning\b/g, 'self supervised learning'],
+    [/\bmoe\b/g, 'mixture of experts'],
+    [/\bgnns?\b|\bgraph neural (nets?|networks?)\b/g, 'graph neural networks'],
+    [/\bgans\b|\bgenerative adversarial( networks?)?\b/g, 'gan'],
+    [/\bcnns\b|\bconvolutional( neural)?( networks?)?\b/g, 'cnn'],
+    [/\bfunction calling\b|\btool use\b/g, 'tool calling'],
+    [/\bmulti[- ]?agents?( systems?)?\b/g, 'multi agent systems'],
+    [/\bchain[- ]of[- ]thought\b/g, 'reasoning models'],
+    [/\bprompt injections?\b|\bred[- ]teaming\b/g, 'llm security'],
+    [/\bllm evals?\b/g, 'llm evaluation'],
+    [/\bvector (db|search|store)s?\b/g, 'vector database'],
+    [/\bembodied ai\b/g, 'physical ai'],
+    [/\bnpus?\b|\bai accelerators?\b/g, 'ai chips'],
+    [/\bremote sensing\b|\bearth observation\b/g, 'satellite imagery'],
+    [/\bdeep ?fakes?\b/g, 'synthetic media'],
+    [/\bcobots?\b/g, 'collaborative robots'],
+    [/\bbci\b/g, 'brain computer interface'],
+    [/\bner\b|\bnamed entity recognition\b/g, 'entity extraction'],
   ],
   // Finance filters: matched on tags and description, since a word search for
   // "credit" would also return tax credits. Finance also covers all of Fintech.
@@ -45,9 +76,26 @@ const AtlasCore = {
   },
   // Every word must appear somewhere, in any order. Short words such as "rag"
   // must start a word, so they do not match inside "storage".
-  matchesQuery(foldedText, query) {
-    return AtlasCore.canonical(AtlasCore.fold(query)).split(/\s+/).every(word =>
-      word.length > 3 ? foldedText.includes(word) : ` ${foldedText}`.replace(/[^\p{L}\p{N}]+/gu, ' ').includes(` ${word}`));
+  // Known technical terms (`phrases`, plain form) must appear whole, so "image
+  // generation" does not match "medical imaging" plus "lead generation".
+  matchesQuery(foldedText, query, phrases = []) {
+    const plain = ` ${AtlasCore.plain(foldedText)} `;
+    let q = ` ${AtlasCore.plain(AtlasCore.canonical(AtlasCore.fold(query)))} `;
+    for (const phrase of phrases) {
+      if (!q.includes(` ${phrase} `)) continue;
+      if (!plain.includes(` ${phrase}`)) return false;
+      q = q.replace(` ${phrase} `, ' ');
+    }
+    return q.trim().split(' ').every(word => word.length > 3 ? plain.includes(word) : plain.includes(` ${word}`));
+  },
+  // Letters and digits only, so "fine-tuning" and "fine tuning" are the same.
+  plain(foldedText) {
+    return foldedText.replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  },
+  // Every multi-word keyword in the data, longest first.
+  phrases(companies) {
+    const all = companies.flatMap(c => Object.keys(c.keywords || {})).map(k => AtlasCore.plain(AtlasCore.fold(k)));
+    return [...new Set(all)].filter(k => k.includes(' ')).sort((a, b) => b.length - a.length);
   },
   // Quote a CSV cell and stop spreadsheets from running it as a formula.
   csvCell(value) {
