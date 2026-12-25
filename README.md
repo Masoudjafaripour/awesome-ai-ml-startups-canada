@@ -11,9 +11,9 @@ A company is listed when a source shows who it is, where it works and what it do
 ## Companies by city
 
 <!-- companies:start -->
-**629 companies in 94 cities and communities, across 13 provinces and territories.**
+**642 companies in 94 cities and communities, across 13 provinces and territories.**
 
-[Toronto](#toronto) (118) · [Vancouver](#vancouver) (76) · [Montréal](#montréal) (72) · [Calgary](#calgary) (46) · [Edmonton](#edmonton) (40) · [Ottawa](#ottawa) (34) · [Kitchener](#kitchener) (18) · [Québec City](#québec-city) (16) · [St. John's](#st-johns) (11) · [Waterloo](#waterloo) (11) · [Fredericton](#fredericton) (9) · [Halifax](#halifax) (9) · [Winnipeg](#winnipeg) (9) · [North York](#north-york) (8) · [Markham](#markham) (7) · [Hamilton](#hamilton) (6) · [Mississauga](#mississauga) (6) · [Saskatoon](#saskatoon) (6) · [Sherbrooke](#sherbrooke) (6) · [Victoria](#victoria) (6) · [Richmond Hill](#richmond-hill) (5) · [Sudbury](#sudbury) (5) · [Dartmouth](#dartmouth) (4) · [London](#london) (4) · [Regina](#regina) (4) · [More communities](#more-communities) (93)
+[Toronto](#toronto) (124) · [Vancouver](#vancouver) (76) · [Montréal](#montréal) (74) · [Calgary](#calgary) (48) · [Edmonton](#edmonton) (40) · [Ottawa](#ottawa) (34) · [Kitchener](#kitchener) (18) · [Québec City](#québec-city) (16) · [Waterloo](#waterloo) (12) · [St. John's](#st-johns) (11) · [Fredericton](#fredericton) (9) · [Halifax](#halifax) (9) · [Winnipeg](#winnipeg) (9) · [North York](#north-york) (8) · [Markham](#markham) (7) · [Hamilton](#hamilton) (6) · [Mississauga](#mississauga) (6) · [Saskatoon](#saskatoon) (6) · [Sherbrooke](#sherbrooke) (6) · [Victoria](#victoria) (6) · [Richmond Hill](#richmond-hill) (5) · [Sudbury](#sudbury) (5) · [Dartmouth](#dartmouth) (4) · [London](#london) (4) · [North Vancouver](#north-vancouver) (4) · [Regina](#regina) (4) · [More communities](#more-communities) (91)
 
 ### Toronto
 
@@ -40,9 +40,11 @@ A company is listed when a source shows who it is, where it works and what it do
 | [Birdview PSA](https://birdviewpsa.com/) | Enterprise AI | Project and resource management software with AI. |
 | [Blue J](https://www.bluej.com/) | Enterprise AI | AI research platform that answers tax questions for professionals. |
 | [BlueDot](https://bluedot.global/) | Healthcare & Bio | Combines AI and public-health expertise to track infectious disease threats. |
+| [Boosted.ai](https://www.boosted.ai/) | Fintech | AI agents that do research for investment managers. |
 | [Canvass AI](https://canvass.io/) | Industrial AI | Industrial AI software that helps plant engineers improve operations. |
 | [Chillwall AI](https://www.chillwall.ai/) | LLMs & Agents | Visual AI agent for travel and hotels. |
 | [Citylitics](https://citylitics.com/) | Enterprise AI | AI that finds upcoming public infrastructure projects for suppliers. |
+| [Class8](https://www.class8.com/) | Mobility & Transport | Tools for truck drivers and carriers, with AI built into the cab. |
 | [Clearline](https://www.useclearline.com/) | Enterprise AI | AI-native customer management software for car dealerships. |
 | [Cognota](https://cognota.com/) | Enterprise AI | Planning software with AI for corporate learning teams. |
 | [Cohere](https://cohere.com/) | LLMs & Agents | Enterprise foundation models, retrieval and agentic applications. |
@@ -56,6 +58,7 @@ A company is listed when a source shows who it is, where it works and what it do
 | [Ecopia AI](https://www.ecopiatech.com/) | Geospatial | AI-generated high-definition 2D and 3D vector maps and elevation products. |
 | [Enertel AI](https://enertel.ai/) | Climate & Energy | Forecasts power prices for energy traders and operators. |
 | [Fedica](https://fedica.com/) | Enterprise AI | Social media analytics and publishing with AI. |
+| [Flybits](https://www.flybits.com/) | Enterprise AI | AI that tailors digital services to each customer, mainly for banks. |
 | [Formic AI](https://www.formic.ai/) | LLMs & Agents | AI for answering questions from company documents. |
 | [Future Fertility](https://futurefertility.com/) | Healthcare & Bio | AI assessment of egg quality for fertility clinics. |
 | [FutureFit AI](https://www.futurefit.ai/) | Enterprise AI | AI career guidance and workforce development platform. |
@@ -65,6 +68,7 @@ A company is listed when a source shows who it is, where it works and what it do
 | [Ideogram](https://ideogram.ai/) | Media & Creative | Generative image and video models with editing tools for design work. |
 | [iNAGO](https://www.inago.com/) | LLMs & Agents | AI assistant platform for automotive, mobility and manufacturing applications. |
 | [InStage](https://www.instage.io/) | LLMs & Agents | Voice AI for career coaching and student conversations. |
+| [integrate.ai](https://www.integrate.ai/) | Enterprise AI | Enterprise AI company known for training models on data that stays where it is stored. |
 | [Invision AI](https://invision.ai/) | Computer Vision | Computer vision for traffic, rail and transport safety. |
 | [JALI Research](https://jaliresearch.com/) | Media & Creative | Automatic lip sync and facial animation for game and film characters. |
 | [KeyOps](https://www.keyops.io/) | Healthcare & Bio | AI-assisted platform for gathering insight from physicians. |
@@ -122,6 +126,8 @@ A company is listed when a source shows who it is, where it works and what it do
 | [StackAdapt](https://www.stackadapt.com/) | Enterprise AI | AI advertising platform for planning and measuring campaigns. |
 | [StereoLOGIC](https://stereologic.com/) | Enterprise AI | Discovers how work is really done and where it can be automated. |
 | [Swift Medical](https://swiftmedical.com/) | Healthcare & Bio | AI for wound care, supporting clinical accuracy and workflow efficiency. |
+| [Taalas](https://taalas.com/) | ML Infrastructure | Turns AI models directly into custom chips that run them quickly. |
+| [TealBook](https://thelogic.co/briefing/supplier-data-company-tealbook-raises-us50m-in-series-b-funding/) | Enterprise AI | Uses AI to keep supplier data accurate for procurement teams. |
 | [ThinkingCap](https://www.thinkingcap.com/) | Enterprise AI | Training platform adding an AI learning assistant and automatic skill recognition. |
 | [Transitional Forms](https://www.transforms.ai/) | Media & Creative | Games and interactive stories in which players train AI creatures. |
 | [Translucent Computing](https://search.open.canada.ca/grants/record/nrc-cnrc,172-2023-2024-Q4-1016379,current) | ML Infrastructure | Kubert AI, an assistant for running Kubernetes systems. |
@@ -237,6 +243,7 @@ A company is listed when a source shows who it is, where it works and what it do
 | [BrainBox AI](https://brainboxai.com/en/) | Climate & Energy | AI that controls heating and cooling to cut energy use in buildings. |
 | [C2RO](https://c2ro.com/) | Computer Vision | Privacy-focused AI video analytics for physical spaces. |
 | [CANN Forecast](https://www.cannforecast.com/) | Climate & Energy | AI that helps cities manage water networks and quality. |
+| [Congruence Therapeutics](https://congruencetx.com/) | Healthcare & Bio | Uses AI to design drugs that correct misfolded proteins. |
 | [Driad AI](https://www.driadai.com/) | Computer Vision | Vision AI for sawmills and timber operations. |
 | [Élisa Interactive](https://elisainteractive.com/) | Media & Creative | Tools for building 3D scenes and game worlds. |
 | [Emovi](https://emovi.ca/) | Healthcare & Bio | Measures knee movement and uses AI to support diagnosis. |
@@ -253,6 +260,7 @@ A company is listed when a source shows who it is, where it works and what it do
 | [HumanFirst](https://www.humanfirst.ai/) | LLMs & Agents | Tools for turning customer conversations into usable AI training data. |
 | [Humanitas Solutions](https://www.humanitas.io/) | Robotics | AI, robotics and resilient communications for emergency and defence teams. |
 | [Intelligence Industrielle](https://www.intelligenceindustrielle.com/) | Industrial AI | AI-powered software for monitoring factories. |
+| [IVADO Labs](https://ivadolabs.com/fr/) | Enterprise AI | Builds AI systems for planning and supply chain decisions in large companies. |
 | [Keatext](https://www.keatext.ai/en/) | Enterprise AI | AI text analytics for reviews, surveys and support tickets. |
 | [KEPLR Intelligence](https://keplrintelligence.com/) | Enterprise AI | AI decision support for mission-critical facilities. |
 | [Koïos Intelligence](https://koiosintelligence.ca/) | Fintech | AI agents for insurance submissions, quotes and service. |
@@ -316,6 +324,7 @@ A company is listed when a source shows who it is, where it works and what it do
 | [chata.ai](https://chata.ai/) | Enterprise AI | AI agents that monitor business data and explain what changed. |
 | [Circle Cardiovascular Imaging](https://www.circlecvi.com/) | Healthcare & Bio | AI-assisted software for cardiovascular imaging and diagnosis. |
 | [CropMind](https://cropmind.ca/) | AgTech | AI tools for orchard growers. |
+| [CruxOCM](https://cruxocm.com/) | Industrial AI | AI-powered automation for pipelines and other heavy industry control rooms. |
 | [EHS Analytics](https://www.ehsanalytics.com/) | Industrial AI | Analyzes workplace safety data to predict risk. |
 | [EnviroByte](https://www.envirobyte.com/) | Climate & Energy | AI-assisted greenhouse gas reporting for industry. |
 | [EverythingCloud](https://everythingcloud.com/) | Enterprise AI | Cloud cost management with an AI assistant for service providers. |
@@ -333,6 +342,7 @@ A company is listed when a source shows who it is, where it works and what it do
 | [Okaki](https://okaki.com/) | Healthcare & Bio | Health software company building automated retinal image analysis. |
 | [Ontopical](https://www.sovra.com/suppliers/solutions/ontopical/) | Enterprise AI | Detects and predicts public sector sales opportunities. Now part of Sovra. |
 | [OraQ AI](https://oraq.ai/) | Healthcare & Bio | AI clinical decision support for dentists. |
+| [Orennia](https://orennia.com/) | Climate & Energy | Data and AI for people investing in power, storage and clean fuels. |
 | [PeerX.ai](https://search.open.canada.ca/grants/record/nrc-cnrc,172-2024-2025-Q2-1018240,current) | Healthcare & Bio | Timely, personalized mental health support using AI. |
 | [Possibility Neurotechnologies](https://www.possibilityneurotechnologies.com/) | Healthcare & Bio | Brain-computer interfaces that help people with severe disabilities communicate and play. |
 | [Precision AI](https://www.precision.ai/) | AgTech | AI for agriculture, from crop-level sensing to farm reasoning models. |
@@ -475,6 +485,23 @@ A company is listed when a source shows who it is, where it works and what it do
 | [VegForecast](https://vegforecast.com/) | AgTech | Drone imaging that spots crop disease early and monitors plants one by one. |
 | [Vooban](https://vooban.com/) | Enterprise AI | Builds custom AI, data and software systems for businesses. |
 
+### Waterloo
+
+| Company | Field | What it does |
+|---|---|---|
+| [Applied Brain Research](https://www.appliedbrainresearch.com/) | ML Infrastructure | Efficient state space models for speech and on-device AI. |
+| [Aquanty](https://www.aquanty.com/) | Climate & Energy | Water resource modelling and forecasting. |
+| [Axonify](https://axonify.com/) | Enterprise AI | AI-assisted training and communication for frontline workers. |
+| [eSentire](https://www.esentire.com/) | Cybersecurity | Managed threat detection and response supported by AI. |
+| [GeoMate](https://geomate.ai/) | Geospatial | AI-generated high-definition maps for mobility and smart cities. |
+| [Mappedin](https://www.mappedin.com/) | Geospatial | Indoor maps built with AI from floor plans for large venues. |
+| [P&P Optica](https://ppo.ca/) | Computer Vision | Hyperspectral imaging and AI that find foreign material in food processing. |
+| [Palitronica](https://www.palitronica.com/) | Cybersecurity | Tests electronics for defects and tampering using physics and AI. |
+| [PolyML](https://polyml.com/) | ML Infrastructure | Tools for explainable machine learning models. |
+| [ProNavigator](https://www.pronavigator.ai/) | Fintech | AI assistant that helps insurance staff find answers. |
+| [Scispot](https://www.scispot.com/) | Healthcare & Bio | AI-native operating system for managing biotech lab data. |
+| [Upside Robotics](https://upsiderobotics.com/) | AgTech | Solar-powered field robots that drive between corn rows and apply fertilizer where it is needed. |
+
 ### St. John's
 
 | Company | Field | What it does |
@@ -490,22 +517,6 @@ A company is listed when a source shows who it is, where it works and what it do
 | [SiftMed](https://siftmed.ca/) | Healthcare & Bio | AI review of medical records for insurance claims. |
 | [Telem61](https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html) | Media & Creative | AI-supported coaching and feedback through interactive games. |
 | [Verafin](https://verafin.com/) | Fintech | Fraud and money-laundering detection for banks, owned by Nasdaq. |
-
-### Waterloo
-
-| Company | Field | What it does |
-|---|---|---|
-| [Applied Brain Research](https://www.appliedbrainresearch.com/) | ML Infrastructure | Efficient state space models for speech and on-device AI. |
-| [Aquanty](https://www.aquanty.com/) | Climate & Energy | Water resource modelling and forecasting. |
-| [Axonify](https://axonify.com/) | Enterprise AI | AI-assisted training and communication for frontline workers. |
-| [eSentire](https://www.esentire.com/) | Cybersecurity | Managed threat detection and response supported by AI. |
-| [GeoMate](https://geomate.ai/) | Geospatial | AI-generated high-definition maps for mobility and smart cities. |
-| [Mappedin](https://www.mappedin.com/) | Geospatial | Indoor maps built with AI from floor plans for large venues. |
-| [P&P Optica](https://ppo.ca/) | Computer Vision | Hyperspectral imaging and AI that find foreign material in food processing. |
-| [Palitronica](https://www.palitronica.com/) | Cybersecurity | Tests electronics for defects and tampering using physics and AI. |
-| [PolyML](https://polyml.com/) | ML Infrastructure | Tools for explainable machine learning models. |
-| [Scispot](https://www.scispot.com/) | Healthcare & Bio | AI-native operating system for managing biotech lab data. |
-| [Upside Robotics](https://upsiderobotics.com/) | AgTech | Solar-powered field robots that drive between corn rows and apply fertilizer where it is needed. |
 
 ### Fredericton
 
@@ -667,6 +678,15 @@ A company is listed when a source shows who it is, where it works and what it do
 | [Staccato AI](https://staccato.ai/) | Media & Creative | AI tools for writing music and lyrics. |
 | [Tenomix](https://www.tenomix.com/) | Healthcare & Bio | Automated system that finds lymph nodes in tissue for cancer pathology. |
 
+### North Vancouver
+
+| Company | Field | What it does |
+|---|---|---|
+| [Browse AI](https://www.browse.ai/) | LLMs & Agents | No-code tool that extracts and monitors data from websites. |
+| [ecoation](https://search.open.canada.ca/grants/record/aafc-aac,235-2020-2021-Q4-00034,current) | AgTech | AI platform that helps greenhouse growers manage crops and use fewer pesticides. |
+| [Nexera Robotics](https://search.open.canada.ca/grants/record/nrc-cnrc,172-2025-2026-Q2-1033731,current) | Robotics | Robotic grippers and AI perception for picking varied objects. |
+| [SenseNet](https://sensenet.ai/) | Computer Vision | AI wildfire detection and monitoring using high-resolution cameras. |
+
 ### Regina
 
 | Company | Field | What it does |
@@ -692,9 +712,6 @@ A company is listed when a source shows who it is, where it works and what it do
 | Delta, BC | [InsureQ](https://insureq.ai/) | Fintech | AI system that helps insurance brokers with underwriting decisions. From BlueCouch AI. |
 | Gibsons, BC | [Hyperspectral Intelligence](https://hyperspectral-intelligence.com/) | Geospatial | Software for analysing hyperspectral data in mineral exploration. |
 | Kelowna, BC | [TerraSense Analytics](https://www.terrasense.ca/) | Computer Vision | AI that combines sensor data for defence and security. |
-| North Vancouver, BC | [Browse AI](https://www.browse.ai/) | LLMs & Agents | No-code tool that extracts and monitors data from websites. |
-| North Vancouver, BC | [Nexera Robotics](https://search.open.canada.ca/grants/record/nrc-cnrc,172-2025-2026-Q2-1033731,current) | Robotics | Robotic grippers and AI perception for picking varied objects. |
-| North Vancouver, BC | [SenseNet](https://sensenet.ai/) | Computer Vision | AI wildfire detection and monitoring using high-resolution cameras. |
 | Port Coquitlam, BC | [Skyscouter](https://skyscouter.com/) | Robotics | Autonomous aircraft with onboard AI and data processing. |
 | Port Moody, BC | [Hubbl](https://www.hubbl.com/) | Enterprise AI | Analyzes Salesforce systems and their readiness for AI. |
 | Richmond, BC | [Ma Robot AI](https://marobotai.com/) | Robotics | Perception and decision-making for mobile robots in tight spaces and elevators. |
@@ -728,6 +745,7 @@ A company is listed when a source shows who it is, where it works and what it do
 | Kingston, ON | [MeshAI](https://welcome.meshai.io/) | Healthcare & Bio | AI scheduling for physicians and hospital departments. |
 | Kingston, ON | [OPTT](https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html) | Healthcare & Bio | AI-assisted digital tools for accessible mental health care. |
 | Nepean, ON | [LearnExperts](https://learnexperts.ai/) | Enterprise AI | Turns existing content into training courses and exams. |
+| Oakville, ON | [Blumind](https://blumind.ai/) | ML Infrastructure | Very low-power analog chips for running AI on small devices. |
 | Oakville, ON | [MarkiTech](https://markitech.ca/) | Healthcare & Bio | CliniScripts, an AI tool for writing clinical notes. |
 | Oakville, ON | [Naryant](https://naryant.com/) | Enterprise AI | Connects company data and workflows into operational intelligence systems. |
 | Oshawa, ON | [Korechi](https://korechi.com/) | AgTech | Self-driving robots for farm fields and golf courses. |

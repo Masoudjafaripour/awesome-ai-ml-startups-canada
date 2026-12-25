@@ -3389,6 +3389,53 @@
     "review_note": null
   },
   {
+    "id": "blumind",
+    "name": "Blumind",
+    "legal_name": "Blumind Inc.",
+    "city": "Oakville",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.4501,
+    "lng": -79.6829,
+    "category": "ML Infrastructure",
+    "tags": [
+      "Chips",
+      "Edge AI",
+      "Low power"
+    ],
+    "description": "Very low-power analog chips for running AI on small devices.",
+    "size": null,
+    "website": "https://blumind.ai/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/blumind.png",
+    "evidence": [
+      {
+        "url": "https://blumind.ai/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2023-2024-Q2-1009869,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "Its website lists Greater Toronto Area and Ottawa offices. Placed by its federal grant record."
+  },
+  {
     "id": "bluwave-ai",
     "name": "BluWave-ai",
     "legal_name": null,
@@ -3488,6 +3535,52 @@
     "status": "listed",
     "last_checked": "2026-12-24",
     "review_note": null
+  },
+  {
+    "id": "boosted-ai",
+    "name": "Boosted.ai",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "Fintech",
+    "tags": [
+      "Investing",
+      "Research",
+      "Agents"
+    ],
+    "description": "AI agents that do research for investment managers.",
+    "size": null,
+    "website": "https://www.boosted.ai/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/boosted-ai.png",
+    "evidence": [
+      {
+        "url": "https://www.boosted.ai/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://www.boosted.ai/company",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "Says it is headquartered in both New York and Toronto."
   },
   {
     "id": "botni-vision",
@@ -4844,6 +4937,52 @@
     "review_note": null
   },
   {
+    "id": "class8",
+    "name": "Class8",
+    "legal_name": "FleetRover Inc.",
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "Mobility & Transport",
+    "tags": [
+      "Trucking",
+      "Fleets",
+      "Logistics"
+    ],
+    "description": "Tools for truck drivers and carriers, with AI built into the cab.",
+    "size": null,
+    "website": "https://www.class8.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/class8.png",
+    "evidence": [
+      {
+        "url": "https://www.class8.com/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://www.class8.com/contact-us",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
     "id": "clearline",
     "name": "Clearline",
     "legal_name": null,
@@ -5368,6 +5507,51 @@
     "review_note": null
   },
   {
+    "id": "congruence-therapeutics",
+    "name": "Congruence Therapeutics",
+    "legal_name": null,
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "category": "Healthcare & Bio",
+    "tags": [
+      "Drug discovery",
+      "Proteins"
+    ],
+    "description": "Uses AI to design drugs that correct misfolded proteins.",
+    "size": null,
+    "website": "https://congruencetx.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/congruence-therapeutics.png",
+    "evidence": [
+      {
+        "url": "https://congruencetx.com/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://congruencetx.com/contact-us/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
     "id": "copilot-co",
     "name": "CoPilot Co.",
     "legal_name": "CoPilot Collective Inc.",
@@ -5740,6 +5924,52 @@
       },
       {
         "url": "https://www.crowdmark.com/privacy",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "cruxocm",
+    "name": "CruxOCM",
+    "legal_name": null,
+    "city": "Calgary",
+    "municipality": null,
+    "province": "AB",
+    "country": "CA",
+    "lat": 51.0447,
+    "lng": -114.0719,
+    "category": "Industrial AI",
+    "tags": [
+      "Energy",
+      "Pipelines",
+      "Control rooms"
+    ],
+    "description": "AI-powered automation for pipelines and other heavy industry control rooms.",
+    "size": null,
+    "website": "https://cruxocm.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/cruxocm.png",
+    "evidence": [
+      {
+        "url": "https://cruxocm.com/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://cruxocm.com/contact",
         "type": "official company website",
         "checked_on": "2026-12-24",
         "supports": [
@@ -7075,6 +7305,43 @@
     "status": "listed",
     "last_checked": "2026-12-24",
     "review_note": null
+  },
+  {
+    "id": "ecoation",
+    "name": "ecoation",
+    "legal_name": "Ecoation Innovative Solutions Inc.",
+    "city": "North Vancouver",
+    "municipality": null,
+    "province": "BC",
+    "country": "CA",
+    "lat": 49.32,
+    "lng": -123.0724,
+    "category": "AgTech",
+    "tags": [
+      "Greenhouses",
+      "Pests"
+    ],
+    "description": "AI platform that helps greenhouse growers manage crops and use fewer pesticides.",
+    "size": null,
+    "website": null,
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/aafc-aac,235-2020-2021-Q4-00034,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "Rests on a 2020 federal grant record. Confirm current status. Its website did not load when checked."
   },
   {
     "id": "ecopia-ai",
@@ -8751,6 +9018,52 @@
         "supports": [
           "identity",
           "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "flybits",
+    "name": "Flybits",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "Enterprise AI",
+    "tags": [
+      "Personalization",
+      "Banking",
+      "Digital twins"
+    ],
+    "description": "AI that tailors digital services to each customer, mainly for banks.",
+    "size": null,
+    "website": "https://www.flybits.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/flybits.png",
+    "evidence": [
+      {
+        "url": "https://www.flybits.com/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://www.flybits.com/contact.html",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location"
         ]
       }
     ],
@@ -10913,6 +11226,52 @@
     "review_note": null
   },
   {
+    "id": "integrate-ai",
+    "name": "integrate.ai",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "Enterprise AI",
+    "tags": [
+      "Federated learning",
+      "Agents",
+      "Insurance"
+    ],
+    "description": "Enterprise AI company known for training models on data that stays where it is stored.",
+    "size": null,
+    "website": "https://www.integrate.ai/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/integrate-ai.png",
+    "evidence": [
+      {
+        "url": "https://www.integrate.ai/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://www.integrate.ai/request-a-demo",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "Guidewire acquired its insurance business, technology and team. Confirm current status."
+  },
+  {
     "id": "intelligence-industrielle",
     "name": "Intelligence Industrielle",
     "legal_name": "Intelligence Industrielle inc.",
@@ -11137,6 +11496,52 @@
           "identity",
           "location",
           "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "ivado-labs",
+    "name": "IVADO Labs",
+    "legal_name": null,
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "category": "Enterprise AI",
+    "tags": [
+      "Supply chain",
+      "Forecasting",
+      "Consulting"
+    ],
+    "description": "Builds AI systems for planning and supply chain decisions in large companies.",
+    "size": null,
+    "website": "https://ivadolabs.com/fr/",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://ivadolabs.com/fr/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://ivadolabs.com/fr/politique-de-confidentialite",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location"
         ]
       }
     ],
@@ -17714,6 +18119,52 @@
     "review_note": null
   },
   {
+    "id": "orennia",
+    "name": "Orennia",
+    "legal_name": null,
+    "city": "Calgary",
+    "municipality": null,
+    "province": "AB",
+    "country": "CA",
+    "lat": 51.0447,
+    "lng": -114.0719,
+    "category": "Climate & Energy",
+    "tags": [
+      "Energy",
+      "Analytics",
+      "Investing"
+    ],
+    "description": "Data and AI for people investing in power, storage and clean fuels.",
+    "size": null,
+    "website": "https://orennia.com/",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://orennia.com/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://orennia.com/contact",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
     "id": "originality-ai",
     "name": "Originality.ai",
     "legal_name": "Originality.AI Inc.",
@@ -19665,6 +20116,44 @@
     "status": "listed",
     "last_checked": "2026-12-24",
     "review_note": null
+  },
+  {
+    "id": "pronavigator",
+    "name": "ProNavigator",
+    "legal_name": "Pronav Technologies Ltd.",
+    "city": "Waterloo",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.4643,
+    "lng": -80.5204,
+    "category": "Fintech",
+    "tags": [
+      "Insurance",
+      "Knowledge",
+      "Assistants"
+    ],
+    "description": "AI assistant that helps insurance staff find answers.",
+    "size": null,
+    "website": "https://www.pronavigator.ai/",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2020-2021-Q4-959489,current",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "Placed by a 2020 federal grant record; another directory lists Kitchener. Its website blocked our check."
   },
   {
     "id": "property-vista",
@@ -24844,6 +25333,52 @@
     "review_note": null
   },
   {
+    "id": "taalas",
+    "name": "Taalas",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "ML Infrastructure",
+    "tags": [
+      "Chips",
+      "Inference"
+    ],
+    "description": "Turns AI models directly into custom chips that run them quickly.",
+    "size": null,
+    "website": "https://taalas.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/taalas.png",
+    "evidence": [
+      {
+        "url": "https://taalas.com/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://betakit.com/tenstorrent-founder-reveals-new-ai-chip-startup-taalas-with-50-million-in-funding/",
+        "type": "news report",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
     "id": "tactile-robotics",
     "name": "Tactile Robotics",
     "legal_name": "Tactile Robotics Ltd.",
@@ -25082,6 +25617,44 @@
     "status": "listed",
     "last_checked": "2026-12-24",
     "review_note": null
+  },
+  {
+    "id": "tealbook",
+    "name": "TealBook",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "Enterprise AI",
+    "tags": [
+      "Suppliers",
+      "Procurement",
+      "Data"
+    ],
+    "description": "Uses AI to keep supplier data accurate for procurement teams.",
+    "size": null,
+    "website": null,
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "url": "https://thelogic.co/briefing/supplier-data-company-tealbook-raises-us50m-in-series-b-funding/",
+        "type": "news report",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "Its website did not load when checked."
   },
   {
     "id": "technical-consultants-and-experts-group",
