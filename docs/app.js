@@ -145,6 +145,7 @@ function initMap(){
       layer.bindTooltip(f.properties.name,{sticky:true});
       layer.on('click',()=>setPlace(state.province===f.properties.code?'':f.properties.code,''));
     }}).addTo(state.map);
+    if(state.province||state.city)renderMap(true);
   }).catch(err=>console.warn('Province outlines unavailable:',err.message));
 }
 function regionStyle(f){
@@ -162,11 +163,13 @@ function renderMap(zoom){
   const cities=citiesInView();
   if(zoom){
     // Moving first keeps clusters correct for the new zoom level.
-    const bounds=cities.map(c=>[c.lat,c.lng]);
-    // Without a chosen place, or with nothing to show, always return to the whole country.
-    if(!bounds.length||(!state.province&&!state.city))state.map.fitBounds(MAP_HOME,{animate:false});
-    else if(bounds.length>1)state.map.fitBounds(bounds,{padding:[45,45],maxZoom:7,animate:false});
-    else if(bounds.length===1)state.map.setView(bounds[0],6,{animate:false});
+    // A province shows its whole outline; a city zooms in a little from that.
+    const city=state.city&&state.companies.find(c=>c.city===state.city&&(!state.province||c.province===state.province));
+    const code=state.province||city?.province;
+    const region=code&&state.regions?.getLayers().find(l=>l.feature.properties.code===code);
+    const view=region?region.getBounds():MAP_HOME,padding=region?[20,20]:[0,0];
+    if(city)state.map.setView([city.lat,city.lng],Math.min(state.map.getBoundsZoom(view,false,L.point(padding).multiplyBy(2))+1,10),{animate:false});
+    else state.map.fitBounds(view,{padding,animate:false});
   }
   if(state.regions)state.regions.setStyle(regionStyle);
   state.markers.clearLayers();

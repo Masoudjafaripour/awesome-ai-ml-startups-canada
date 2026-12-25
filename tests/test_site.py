@@ -139,6 +139,30 @@ class Site(unittest.TestCase):
         page.select_option('#sortSelect', 'size')
         self.assertIn('1,000+ people', page.locator('.size').first.inner_text())
 
+    def test_province_is_shown_whole_and_city_zooms_a_little(self):
+        page = self.open()
+        page.wait_for_selector('.leaflet-overlay-pane path')
+        area = '''() => { const p = [...document.querySelectorAll('.leaflet-overlay-pane path')]
+            .find(e => e.getAttribute('fill') === '#f0b98d').getBoundingClientRect();
+            const m = document.querySelector('#map').getBoundingClientRect();
+            return {whole: p.top >= m.top && p.bottom <= m.bottom && p.left >= m.left && p.right <= m.right, width: p.width}; }'''
+        for code in ('AB', 'ON', 'NU', 'PE'):
+            page.select_option('#provinceSelect', code)
+            self.assertTrue(page.evaluate(area)['whole'], code)
+        page.select_option('#provinceSelect', 'AB')
+        zoom = 'state.map.getZoom()'
+        province = page.evaluate(zoom)
+        page.select_option('#citySelect', 'Edmonton')
+        self.assertEqual(page.evaluate(zoom), province + 1)
+        page.select_option('#citySelect', '')
+        self.assertEqual(page.evaluate(zoom), province)
+        page.select_option('#provinceSelect', 'PE')
+        island = page.evaluate(zoom)
+        page.select_option('#citySelect', 'Charlottetown')
+        self.assertGreater(page.evaluate(zoom), island)
+        direct = self.open('?province=AB')
+        direct.wait_for_function(f'{zoom} === {province}')
+
     def test_hidden_keyword_is_searchable(self):
         page = self.open('?q=VLM')
         self.assertIn('OnDeck', page.locator('.company-card').all_inner_texts().__str__())
