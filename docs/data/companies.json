@@ -15,6 +15,9 @@
       "Quality control",
       "Analytics"
     ],
+    "keywords": {
+      "Anomaly detection": "https://acerta.ai/process/"
+    },
     "description": "AI platform that detects manufacturing defects early.",
     "size": {
       "range": "11–50",
@@ -233,6 +236,10 @@
       "Research",
       "NLP"
     ],
+    "keywords": {
+      "RAG": "https://www.alexi.com/about",
+      "Knowledge graphs": "https://www.alexi.com/ai-engine/active-learning"
+    },
     "description": "AI platform for legal research, drafting and analysis at law firms.",
     "size": {
       "range": "51–200",
@@ -314,6 +321,10 @@
       "Agents",
       "Applied AI"
     ],
+    "keywords": {
+      "Predictive maintenance": "https://altaml.com/",
+      "Computer vision": "https://altaml.com/"
+    },
     "description": "Applied AI development and deployment for industry and government.",
     "size": {
       "range": "51–200",
@@ -357,6 +368,10 @@
       "Energy",
       "Automation"
     ],
+    "keywords": {
+      "Anomaly detection": "https://www.ambyint.com/",
+      "Predictive maintenance": "https://www.ambyint.com/"
+    },
     "description": "AI for oil and gas operations, aimed at higher production with lower costs and emissions.",
     "size": {
       "range": "51–200",
@@ -400,6 +415,15 @@
       "Speech",
       "Hardware"
     ],
+    "keywords": {
+      "Speech recognition": "https://www.appliedbrainresearch.com/",
+      "Text to speech": "https://www.appliedbrainresearch.com/",
+      "Edge AI": "https://www.appliedbrainresearch.com/",
+      "Voice AI": "https://www.appliedbrainresearch.com/blog",
+      "Time series": "https://www.appliedbrainresearch.com/technology",
+      "NLP": "https://www.appliedbrainresearch.com/",
+      "Deep learning": "https://www.appliedbrainresearch.com/technology"
+    },
     "description": "Efficient state space models for speech and on-device AI.",
     "size": {
       "range": "11–50",
@@ -486,6 +510,9 @@
       "Analytics",
       "Emissions"
     ],
+    "keywords": {
+      "Time series": "https://www.arolytics.com/about"
+    },
     "description": "Uses data and AI to help energy producers manage methane emissions.",
     "size": {
       "range": "11–50",
@@ -529,6 +556,9 @@
       "Agents",
       "Documents"
     ],
+    "keywords": {
+      "NLP": "https://www.arteria.ai/about"
+    },
     "description": "AI agents and workflow tools for financial services operations.",
     "size": {
       "range": "51–200",
@@ -615,6 +645,12 @@
       "Autonomy",
       "Cleaning"
     ],
+    "keywords": {
+      "LiDAR": "https://avidbots.com/",
+      "SLAM": "https://avidbots.com/platform/avidbots-autonomy/",
+      "Computer vision": "https://avidbots.com/platform/platform-overview/",
+      "Deep learning": "https://avidbots.com/platform/platform-overview/"
+    },
     "description": "Autonomous floor-cleaning robots for commercial spaces.",
     "size": {
       "range": "51–200",
@@ -666,6 +702,10 @@
       "Industry",
       "Deployment"
     ],
+    "keywords": {
+      "OCR": "https://awakedata.com/manufacturing-solution.html",
+      "Fine-tuning": "https://awakedata.com/food-packaging-solution.html"
+    },
     "description": "Platform for building and managing camera-based industrial AI applications.",
     "size": {
       "range": "11–50",
@@ -709,6 +749,11 @@
       "Optimization",
       "Process control"
     ],
+    "keywords": {
+      "Digital twins": "https://www.basetwo.ai/",
+      "Time series": "https://www.basetwo.ai/platform",
+      "Copilot": "https://www.basetwo.ai/resources"
+    },
     "description": "AI-based production optimization for industrial manufacturing.",
     "size": {
       "range": "11–50",
@@ -752,6 +797,9 @@
       "Drug discovery",
       "Research"
     ],
+    "keywords": {
+      "Knowledge graphs": "https://www.benchsci.com/"
+    },
     "description": "AI research environment that helps preclinical scientists reason across published evidence.",
     "size": {
       "range": "51–200",
@@ -803,6 +851,9 @@
       "Legal",
       "Research"
     ],
+    "keywords": {
+      "LLM": "https://www.bluej.com/service"
+    },
     "description": "AI research platform that answers tax questions for professionals.",
     "size": {
       "range": "51–200",
@@ -940,6 +991,10 @@
       "LLM",
       "Customer support"
     ],
+    "keywords": {
+      "MCP": "https://botpress.com/features/viber",
+      "LLM": "https://botpress.com/"
+    },
     "description": "Platform for building AI agents for customer support.",
     "size": {
       "range": "51–200",
@@ -983,6 +1038,10 @@
       "Video",
       "Privacy"
     ],
+    "keywords": {
+      "Fraud detection": "https://c2ro.com/",
+      "Computer vision": "https://c2ro.com/"
+    },
     "description": "Privacy-focused AI video analytics for physical spaces.",
     "size": {
       "range": "11–50",
@@ -1107,6 +1166,9 @@
       "Agents",
       "Monitoring"
     ],
+    "keywords": {
+      "Anomaly detection": "https://chata.ai/"
+    },
     "description": "AI agents that monitor business data and explain what changed.",
     "size": {
       "range": "51–200",
@@ -1158,6 +1220,9 @@
       "Cardiac care",
       "Healthcare"
     ],
+    "keywords": {
+      "Computer vision": "https://www.circlecvi.com/about"
+    },
     "description": "AI-assisted software for cardiovascular imaging and diagnosis.",
     "size": {
       "range": "51–200",
@@ -1201,6 +1266,9 @@
       "Electrical",
       "Mapping"
     ],
+    "keywords": {
+      "Digital twins": "https://www.circuitiq.com/"
+    },
     "description": "AI-supported identification and mapping of electrical circuits.",
     "size": {
       "range": "11–50",
@@ -1330,6 +1398,9 @@
       "Analytics",
       "LLM"
     ],
+    "keywords": {
+      "MCP": "https://www.clir.eco/"
+    },
     "description": "Connects AI assistants to wind, solar and battery storage data.",
     "size": {
       "range": "11–50",
@@ -1381,6 +1452,18 @@
       "Foundation models",
       "RAG"
     ],
+    "keywords": {
+      "VLM": "https://venturebeat.com/ai/new-vision-model-from-cohere-runs-on-two-gpus-beats-top-tier-vlms-on-visual-tasks",
+      "LLM": "https://cohere.com/",
+      "Foundation models": "https://cohere.com/about",
+      "Multimodal": "https://cohere.com/products",
+      "RAG": "https://cohere.com/solutions",
+      "Speech recognition": "https://cohere.com/",
+      "Synthetic data": "https://cohere.com/research/aya",
+      "Reinforcement learning": "https://cohere.com/research",
+      "AI safety": "https://cohere.com/research",
+      "Computer vision": "https://cohere.com/research/papers"
+    },
     "description": "Enterprise foundation models, retrieval and agentic applications.",
     "size": {
       "range": "1,000+",
@@ -1424,6 +1507,9 @@
       "Automation",
       "Supply chain"
     ],
+    "keywords": {
+      "MCP": "https://conexiom.com/platform"
+    },
     "description": "AI automation for sales orders, quotes and invoices.",
     "size": {
       "range": "51–200",
@@ -1467,6 +1553,15 @@
       "Generative AI",
       "Recommendations"
     ],
+    "keywords": {
+      "RAG": "https://www.coveo.com/en",
+      "MCP": "https://www.coveo.com/en",
+      "Semantic search": "https://www.coveo.com/en/platform",
+      "LLM": "https://www.coveo.com/en/platform",
+      "NLP": "https://www.coveo.com/en/ai-search-engine",
+      "Deep learning": "https://www.coveo.com/en/product-discovery",
+      "Recommendation systems": "https://www.coveo.com/en/product-discovery"
+    },
     "description": "AI search and recommendations for commerce, service and workplaces.",
     "size": {
       "range": "501–1,000",
@@ -1510,6 +1605,10 @@
       "Insurance",
       "Optimization"
     ],
+    "keywords": {
+      "Reinforcement learning": "https://daisyintelligence.com/",
+      "Fraud detection": "https://daisyintelligence.com/"
+    },
     "description": "Explainable AI decisions for retail merchandising and insurance risk.",
     "size": {
       "range": "11–50",
@@ -1553,6 +1652,10 @@
       "Foundation models",
       "Genomics"
     ],
+    "keywords": {
+      "Foundation models": "https://www.deepgenomics.com/",
+      "Deep learning": "https://www.deepgenomics.com/"
+    },
     "description": "Uses AI and a biological foundation model to discover genetic medicines.",
     "size": {
       "range": "51–200",
@@ -1596,6 +1699,12 @@
       "Automation",
       "Data"
     ],
+    "keywords": {
+      "OCR": "https://www.deeppixel.ai/",
+      "Object detection": "https://www.deeppixel.ai/about",
+      "Computer vision": "https://www.deeppixel.ai/about",
+      "NLP": "https://www.deeppixel.ai/about"
+    },
     "description": "AI that extracts and checks data from invoices, claims and forms.",
     "size": {
       "range": "1–10",
@@ -1639,6 +1748,9 @@
       "Documents",
       "ML"
     ],
+    "keywords": {
+      "NLP": "https://www.diligen.com/blog/"
+    },
     "description": "Machine learning software for reviewing legal contracts.",
     "size": null,
     "website": "https://www.diligen.com/",
@@ -1796,6 +1908,9 @@
       "Remote sensing",
       "Earth observation"
     ],
+    "keywords": {
+      "Time series": "https://earthdaily.com/products/ti"
+    },
     "description": "Geospatial AI for agriculture, environmental observation and infrastructure.",
     "size": {
       "range": "201–500",
@@ -1839,6 +1954,9 @@
       "Geospatial",
       "3D"
     ],
+    "keywords": {
+      "Digital twins": "https://www.ecopiatech.com/"
+    },
     "description": "AI-generated high-definition 2D and 3D vector maps and elevation products.",
     "size": {
       "range": "11–50",
@@ -1882,6 +2000,9 @@
       "Hardware",
       "Field testing"
     ],
+    "keywords": {
+      "Edge AI": "https://edgeailabs.ca/"
+    },
     "description": "Rugged edge computing and AI for Arctic conditions, with field testing in the North.",
     "size": null,
     "website": "https://edgeailabs.ca/",
@@ -1920,6 +2041,10 @@
       "Multimodal",
       "Metadata"
     ],
+    "keywords": {
+      "Computer vision": "https://www.envision.ai/about-us",
+      "Deep learning": "https://www.envision.ai/about-us"
+    },
     "description": "Multimodal video understanding, indexing and content workflows.",
     "size": {
       "range": "1–10",
@@ -1963,6 +2088,9 @@
       "Monitoring",
       "Threat intelligence"
     ],
+    "keywords": {
+      "MCP": "https://www.esentire.com/what-we-do/security-operations-platform"
+    },
     "description": "Managed threat detection and response supported by AI.",
     "size": {
       "range": "501–1,000",
@@ -2138,6 +2266,9 @@
       "Threat intelligence",
       "Automation"
     ],
+    "keywords": {
+      "LLM": "https://flare.io/cyber-threat-intelligence-platform"
+    },
     "description": "AI-based cyber-threat exposure detection and prioritization.",
     "size": {
       "range": "51–200",
@@ -2181,6 +2312,11 @@
       "Voice",
       "Edge AI"
     ],
+    "keywords": {
+      "Speech recognition": "https://fluent.ai/",
+      "Voice AI": "https://fluent.ai/",
+      "Deep learning": "https://fluent.ai/"
+    },
     "description": "Offline, multilingual speech recognition for voice-controlled devices.",
     "size": {
       "range": "1–10",
@@ -2224,6 +2360,9 @@
       "MRI",
       "Healthcare"
     ],
+    "keywords": {
+      "Deep learning": "https://foqus.ca/technology/"
+    },
     "description": "AI that speeds up MRI scans to make medical imaging more accessible.",
     "size": null,
     "website": "https://foqus.ca/",
@@ -2262,6 +2401,11 @@
       "Geology",
       "Modelling"
     ],
+    "keywords": {
+      "Hyperspectral imaging": "https://www.geologicai.com/",
+      "LiDAR": "https://www.geologicai.com/",
+      "Deep learning": "https://www.geologicai.com/data-products/"
+    },
     "description": "AI tools for logging drill core and modelling mineral resources.",
     "size": {
       "range": "201–500",
@@ -2305,6 +2449,9 @@
       "Sensors",
       "Quality control"
     ],
+    "keywords": {
+      "Anomaly detection": "https://www.giatecscientific.com/solutions/mass-concrete/"
+    },
     "description": "Sensors and AI software for concrete testing and quality control.",
     "size": {
       "range": "51–200",
@@ -2510,6 +2657,14 @@
       "World models",
       "Autonomy"
     ],
+    "keywords": {
+      "Diffusion models": "https://www.inverted.ai/company",
+      "Synthetic data": "https://www.inverted.ai/legal",
+      "Reinforcement learning": "https://www.inverted.ai/company",
+      "Foundation models": "https://www.inverted.ai/company/blog",
+      "Deep learning": "https://www.inverted.ai/company",
+      "Computer vision": "https://www.inverted.ai/company"
+    },
     "description": "Generative simulation of realistic traffic agents for autonomous vehicle development.",
     "size": {
       "range": "11–50",
@@ -2691,6 +2846,18 @@
       "Defence",
       "Consulting"
     ],
+    "keywords": {
+      "Edge AI": "https://www.lemay.ai/",
+      "MLOps": "https://www.lemay.ai/",
+      "LLM": "https://www.lemay.ai/",
+      "Deep learning": "https://www.lemay.ai/",
+      "Computer vision": "https://www.lemay.ai/media.html",
+      "NLP": "https://www.lemay.ai/media.html",
+      "Predictive maintenance": "https://www.lemay.ai/",
+      "Drones": "https://www.lemay.ai/",
+      "Recommendation systems": "https://www.lemay.ai/brochure.html",
+      "Fraud detection": "https://www.lemay.ai/brochure.html"
+    },
     "description": "Builds and deploys AI systems for enterprise, defence and government.",
     "size": {
       "range": "11–50",
@@ -2820,6 +2987,10 @@
       "Audit",
       "Risk"
     ],
+    "keywords": {
+      "Anomaly detection": "https://www.mindbridge.ai/",
+      "Explainable AI": "https://www.mindbridge.ai/"
+    },
     "description": "AI that reviews financial transactions to find risk and errors.",
     "size": {
       "range": "51–200",
@@ -2992,6 +3163,11 @@
       "Data",
       "Consulting"
     ],
+    "keywords": {
+      "Recommendation systems": "https://moov.ai/en/projects",
+      "Predictive maintenance": "https://moov.ai/en",
+      "NLP": "https://moov.ai/en/projects"
+    },
     "description": "Designs, builds and deploys applied AI and data solutions.",
     "size": {
       "range": "51–200",
@@ -3164,6 +3340,9 @@
       "Automation",
       "Manufacturing"
     ],
+    "keywords": {
+      "Computer vision": "https://www.novarctech.com/company/about/"
+    },
     "description": "Robot welding systems augmented by intelligent control.",
     "size": {
       "range": "51–200",
@@ -3207,6 +3386,9 @@
       "Manufacturing",
       "Digital twins"
     ],
+    "keywords": {
+      "Anomaly detection": "https://ntwist.com/solutions/dynamic-production-scheduling"
+    },
     "description": "Digital twins and predictive AI for mining and manufacturing.",
     "size": {
       "range": "51–200",
@@ -3258,6 +3440,9 @@
       "Video",
       "Monitoring"
     ],
+    "keywords": {
+      "Deep learning": "https://nuralogix.ai/technology/"
+    },
     "description": "Estimates health and wellness indicators from short face videos using AI.",
     "size": {
       "range": "11–50",
@@ -3301,6 +3486,10 @@
       "Ocean",
       "Wildlife"
     ],
+    "keywords": {
+      "VLM": "https://ondeckai.com/",
+      "Computer vision": "https://ondeckai.com/thesis"
+    },
     "description": "Video and image analysis for fisheries and marine observation.",
     "size": {
       "range": "1–10",
@@ -3344,6 +3533,11 @@
       "Clinical trials",
       "Pharma"
     ],
+    "keywords": {
+      "Federated learning": "https://onekind.ai/origin/",
+      "MLOps": "https://onekind.ai/origin/",
+      "Computer vision": "https://onekind.ai/about/"
+    },
     "description": "AI platform for monitoring clinical trials in animal pharmaceutical research.",
     "size": {
       "range": "1–10",
@@ -3387,6 +3581,11 @@
       "Autonomy",
       "Edge AI"
     ],
+    "keywords": {
+      "Edge AI": "https://www.openoceanrobotics.com/",
+      "Object detection": "https://www.openoceanrobotics.com/ai-tools",
+      "Computer vision": "https://www.openoceanrobotics.com/ai-tools"
+    },
     "description": "Autonomous ocean monitoring with AI-based detection at the edge.",
     "size": {
       "range": "11–50",
@@ -3468,6 +3667,9 @@
       "Simulation",
       "Spatial computing"
     ],
+    "keywords": {
+      "3D reconstruction": "https://ova.ai/newsroom"
+    },
     "description": "Immersive training with an AI instructor and real-time field guidance.",
     "size": null,
     "website": "https://ova.ai/",
@@ -3514,6 +3716,9 @@
       "Imaging",
       "Quality control"
     ],
+    "keywords": {
+      "Hyperspectral imaging": "https://ppo.ca/"
+    },
     "description": "Hyperspectral imaging and AI that find foreign material in food processing.",
     "size": {
       "range": "11–50",
@@ -3740,6 +3945,9 @@
       "Documents",
       "Risk"
     ],
+    "keywords": {
+      "Copilot": "https://provision.com/news"
+    },
     "description": "AI that checks construction drawings, specs and contracts for risks.",
     "size": {
       "range": "51–200",
@@ -3783,6 +3991,9 @@
       "Risk management",
       "Data monitoring"
     ],
+    "keywords": {
+      "MCP": "https://qohash.com/"
+    },
     "description": "AI risk analyst that continuously monitors organizations' data.",
     "size": {
       "range": "51–200",
@@ -3912,6 +4123,9 @@
       "Optimization",
       "Supply chain"
     ],
+    "keywords": {
+      "LiDAR": "https://remsoft.com/"
+    },
     "description": "Forest planning software using optimization, AI and analytics.",
     "size": {
       "range": "201–500",
@@ -4006,6 +4220,9 @@
       "Risk",
       "Simulation"
     ],
+    "keywords": {
+      "Deep learning": "https://riskfuel.com/"
+    },
     "description": "AI models that speed up derivatives pricing and risk calculations.",
     "size": {
       "range": "1–10",
@@ -4049,6 +4266,9 @@
       "Process control",
       "Optimization"
     ],
+    "keywords": {
+      "Reinforcement learning": "https://rlcore.ai/"
+    },
     "description": "Uses reinforcement learning to tune industrial control systems.",
     "size": {
       "range": "11–50",
@@ -4092,6 +4312,9 @@
       "AI assistants",
       "Sales"
     ],
+    "keywords": {
+      "LLM": "https://www.roofai.com/ai-conversations"
+    },
     "description": "AI assistant that helps real estate websites convert visitors.",
     "size": null,
     "website": "https://www.roofai.com/",
@@ -4130,6 +4353,10 @@
       "Forecasting",
       "Analytics"
     ],
+    "keywords": {
+      "LLM": "https://www.saleschoice.com/ai-policy/",
+      "Explainable AI": "https://www.saleschoice.com/resources/"
+    },
     "description": "AI sales forecasting and analytics for Salesforce users.",
     "size": {
       "range": "11–50",
@@ -4267,6 +4494,9 @@
       "Data",
       "Laboratories"
     ],
+    "keywords": {
+      "MCP": "https://www.scispot.com/"
+    },
     "description": "AI-native operating system for managing biotech lab data.",
     "size": {
       "range": "11–50",
@@ -4310,6 +4540,9 @@
       "Recommendations",
       "Search"
     ],
+    "keywords": {
+      "Computer vision": "https://scopemedia.com/ai-stylist.html"
+    },
     "description": "AI product discovery and browsing tools for online stores.",
     "size": {
       "range": "11–50",
@@ -4361,6 +4594,9 @@
       "Climate",
       "Monitoring"
     ],
+    "keywords": {
+      "Drones": "https://sensenet.ai/aero/"
+    },
     "description": "AI wildfire detection and monitoring using high-resolution cameras.",
     "size": {
       "range": "51–200",
@@ -4447,6 +4683,9 @@
       "AI operations",
       "Clinical workflow"
     ],
+    "keywords": {
+      "Deep learning": "https://signal1.ai/about-us/"
+    },
     "description": "Platform for hospitals to manage AI tools and give clinicians real-time patient insights.",
     "size": {
       "range": "11–50",
@@ -4490,6 +4729,9 @@
       "Video",
       "Security"
     ],
+    "keywords": {
+      "Fraud detection": "https://solink.com/ai-cloud-vms/"
+    },
     "description": "Cloud-based video intelligence connecting cameras and business operations.",
     "size": {
       "range": "201–500",
@@ -4619,6 +4861,12 @@
       "Sports",
       "Video"
     ],
+    "keywords": {
+      "Computer vision": "https://www.sportlogiq.com/",
+      "Deep learning": "https://www.sportlogiq.com/publications/",
+      "Pose estimation": "https://www.sportlogiq.com/publications/",
+      "Reinforcement learning": "https://www.sportlogiq.com/publications/"
+    },
     "description": "Computer vision and machine learning for sports analysis.",
     "size": {
       "range": "51–200",
@@ -4670,6 +4918,9 @@
       "Marketing",
       "Analytics"
     ],
+    "keywords": {
+      "MCP": "https://www.stackadapt.com/"
+    },
     "description": "AI advertising platform for planning and measuring campaigns.",
     "size": {
       "range": "1,000+",
@@ -4713,6 +4964,11 @@
       "Agriculture",
       "Crop insurance"
     ],
+    "keywords": {
+      "LiDAR": "https://sga.ai/about/",
+      "Drones": "https://sga.ai/about/",
+      "Deep learning": "https://sga.ai/about/"
+    },
     "description": "AI-assisted visual crop and agricultural field observations.",
     "size": {
       "range": "11–50",
@@ -4799,6 +5055,9 @@
       "Video",
       "Retail"
     ],
+    "keywords": {
+      "Computer vision": "https://www.taiv.tv/faqs/"
+    },
     "description": "AI platform that manages TV content and advertising in venues.",
     "size": null,
     "website": "https://www.taiv.tv/",
@@ -4837,6 +5096,10 @@
       "Insurance",
       "Forecasting"
     ],
+    "keywords": {
+      "OCR": "https://www.talem.ai/services",
+      "Fraud detection": "https://www.talem.ai/resources"
+    },
     "description": "Predicts crash, injury and cost outcomes from accident images for insurance claims.",
     "size": {
       "range": "1–10",
@@ -4999,6 +5262,9 @@
       "Computer vision",
       "Motion planning"
     ],
+    "keywords": {
+      "Computer vision": "https://www.tetragen.ai/about"
+    },
     "description": "Autonomous robotic welding using 3D vision and AI-driven motion planning.",
     "size": {
       "range": "1–10",
@@ -5093,6 +5359,11 @@
       "Compliance",
       "Automation"
     ],
+    "keywords": {
+      "LLM": "https://triyo.io/features/",
+      "RAG": "https://triyo.io/faqs/",
+      "NLP": "https://triyo.io/features/"
+    },
     "description": "Automates financial-crime and compliance workflows.",
     "size": {
       "range": "11–50",
@@ -5179,6 +5450,10 @@
       "Audio",
       "Newborn care"
     ],
+    "keywords": {
+      "Foundation models": "https://ubenwa.ai/",
+      "Voice AI": "https://ubenwa.ai/"
+    },
     "description": "Analyzes infant cries with AI to help detect health problems early.",
     "size": null,
     "website": "https://ubenwa.ai/",
@@ -5217,6 +5492,9 @@
       "Drug discovery",
       "Biotech"
     ],
+    "keywords": {
+      "Foundation models": "https://variational.ai/our-approach/"
+    },
     "description": "Generative models for small-molecule drug discovery.",
     "size": {
       "range": "11–50",
@@ -5346,6 +5624,11 @@
       "Video",
       "Animation"
     ],
+    "keywords": {
+      "World models": "https://viggle.ai/",
+      "Foundation models": "https://viggle.ai/jst2",
+      "3D reconstruction": "https://viggle.ai/jst2"
+    },
     "description": "Generative AI that puts people and characters into videos.",
     "size": {
       "range": "11–50",
@@ -5389,6 +5672,9 @@
       "Analytics",
       "Governance"
     ],
+    "keywords": {
+      "MCP": "https://www.visier.com/"
+    },
     "description": "People analytics and workforce data platform for enterprise AI.",
     "size": {
       "range": "501–1,000",
@@ -5432,6 +5718,9 @@
       "Data",
       "Consulting"
     ],
+    "keywords": {
+      "Predictive maintenance": "https://vooban.com/en"
+    },
     "description": "Builds custom AI, data and software systems for businesses.",
     "size": {
       "range": "201–500",
@@ -5475,6 +5764,14 @@
       "Simulation",
       "Robotics"
     ],
+    "keywords": {
+      "World models": "https://waabi.ai/research",
+      "Foundation models": "https://waabi.ai/research",
+      "Object detection": "https://waabi.ai/research",
+      "Digital twins": "https://waabi.ai/research",
+      "Diffusion models": "https://waabi.ai/insights/tutorial-cvpr-2026",
+      "LiDAR": "https://waabi.ai/insights/tutorial-cvpr-2026"
+    },
     "description": "End-to-end physical AI technology for autonomous trucking.",
     "size": {
       "range": "201–500",
@@ -5527,6 +5824,12 @@
       "Healthcare",
       "Biomarkers"
     ],
+    "keywords": {
+      "NLP": "https://winterlightlabs.com/science/",
+      "LLM": "https://winterlightlabs.com/science/",
+      "Deep learning": "https://winterlightlabs.com/clinical-research/",
+      "Speech recognition": "https://winterlightlabs.com/clinical-research/"
+    },
     "description": "Measures cognitive health by analyzing short samples of speech with AI.",
     "size": {
       "range": "11–50",
@@ -5613,6 +5916,10 @@
       "Documents",
       "Automation"
     ],
+    "keywords": {
+      "RAG": "https://zetane.com/solutions/zeta-chat/",
+      "Semantic search": "https://zetane.com/solutions/zetane-vs-claude-cowork/"
+    },
     "description": "AI agents that process large documents such as RFPs and contracts.",
     "size": {
       "range": "11–50",

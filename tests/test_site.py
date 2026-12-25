@@ -139,6 +139,11 @@ class Site(unittest.TestCase):
         page.select_option('#sortSelect', 'size')
         self.assertIn('1,000+ people', page.locator('.size').first.inner_text())
 
+    def test_hidden_keyword_is_searchable(self):
+        page = self.open('?q=VLM')
+        self.assertIn('OnDeck', page.locator('.company-card').all_inner_texts().__str__())
+        self.assertEqual(page.locator('[data-topic=VLM]').count(), 0)
+
     def test_estimated_size_is_labelled(self):
         page = self.open('?q=Acerta')
         self.assertEqual(page.locator('.size').first.inner_text(), '11–50 people (est.)')

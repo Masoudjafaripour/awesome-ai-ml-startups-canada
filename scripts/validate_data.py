@@ -16,7 +16,7 @@ SOURCE_TYPES = {'government listing', 'official company website', 'municipal bus
 SUPPORTS = {'identity', 'location', 'ai_activity'}
 REQUIRED = ('id', 'name', 'city', 'province', 'country', 'lat', 'lng', 'category', 'tags',
             'description', 'evidence', 'last_checked')
-OPTIONAL = ('legal_name', 'municipality', 'website', 'careers', 'github', 'logo', 'size', 'status', 'review_note')
+OPTIONAL = ('keywords', 'legal_name', 'municipality', 'website', 'careers', 'github', 'logo', 'size', 'status', 'review_note')
 SIZES = ('1–10', '11–50', '51–200', '201–500', '501–1,000', '1,000+')
 PLACEHOLDER_HOSTS = ('example.com', 'example.org', 'example.net')
 STALE_DAYS = 365
@@ -95,6 +95,9 @@ def check_row(c, today):
     tags = c.get('tags')
     if not isinstance(tags, list) or not all(isinstance(t, str) and t for t in tags):
         problems.append('invalid tags')
+    keywords = c.get('keywords') or {}
+    if not isinstance(keywords, dict) or not all(k and isinstance(u, str) and valid_url(u) for k, u in keywords.items()):
+        problems.append('keywords must map each keyword to a source link')
     if isinstance(c.get('description'), str) and len(c['description']) > 240:
         problems.append('description longer than 240 characters')
     for key in ('website', 'careers', 'github'):

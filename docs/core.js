@@ -1,13 +1,36 @@
 /* Pure helpers shared by the site and tests/core.test.js. No DOM access here. */
 'use strict';
 const AtlasCore = {
+  SYNONYMS: [
+    [/\bvlms\b|\bvision[- ]language( models?)?\b/g, 'vlm'],
+    [/\bllms\b|\blarge language models?\b/g, 'llm'],
+    [/\bretrieval[- ]augmented( generation)?\b/g, 'rag'],
+    [/\bnatural language processing\b/g, 'nlp'],
+    [/\bmodel context protocol\b/g, 'mcp'],
+    [/\boptical character recognition\b/g, 'ocr'],
+    [/\bgen ?ai\b/g, 'generative ai'],
+    [/\bcv\b|\bmachine vision\b/g, 'computer vision'],
+    [/\brl\b/g, 'reinforcement learning'],
+    [/\basr\b|\bspeech[- ]to[- ]text\b/g, 'speech recognition'],
+    [/\btts\b|\btext-to-speech\b/g, 'text to speech'],
+    [/\bneural networks?\b/g, 'deep learning'],
+    [/\bxai\b/g, 'explainable ai'],
+    [/\buavs?\b|\bdrones\b/g, 'drone'],
+    [/\bagentic\b/g, 'agent'],
+  ],
   // Accent- and case-insensitive form, so "montreal" matches "Montréal".
   fold(text) {
     return String(text ?? '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().trim();
   },
-  // Every word must appear somewhere, in any order.
+  // Rewrite other names for a topic to the one used in the data.
+  canonical(foldedQuery) {
+    return AtlasCore.SYNONYMS.reduce((q, [pattern, name]) => q.replace(pattern, name), foldedQuery);
+  },
+  // Every word must appear somewhere, in any order. Short words such as "rag"
+  // must start a word, so they do not match inside "storage".
   matchesQuery(foldedText, query) {
-    return AtlasCore.fold(query).split(/\s+/).every(word => foldedText.includes(word));
+    return AtlasCore.canonical(AtlasCore.fold(query)).split(/\s+/).every(word =>
+      word.length > 3 ? foldedText.includes(word) : ` ${foldedText}`.replace(/[^\p{L}\p{N}]+/gu, ' ').includes(` ${word}`));
   },
   // Quote a CSV cell and stop spreadsheets from running it as a formula.
   csvCell(value) {

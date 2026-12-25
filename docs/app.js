@@ -59,7 +59,7 @@ function start(){
   fetch('./data/companies.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(`HTTP ${r.status}`);return r.json();}).then(data=>{
     if(!Array.isArray(data))throw Error('Invalid company dataset');
     state.companies=data;
-    for(const c of data)c.searchText=AtlasCore.fold([c.name,c.legal_name,c.city,c.municipality,REGIONS[c.province],c.province,c.category,c.description,...(c.tags||[])].join(' '));
+    for(const c of data)c.searchText=AtlasCore.fold([c.name,c.legal_name,c.city,c.municipality,REGIONS[c.province],c.province,c.category,c.description,...(c.tags||[]),...Object.keys(c.keywords||{})].join(' '));
     el('companyStat').textContent=data.length;
     el('cityStat').textContent=new Set(data.map(c=>`${c.city}/${c.province}`)).size;
     const cats=[...new Set(data.map(c=>c.category))].sort((a,b)=>a.localeCompare(b));

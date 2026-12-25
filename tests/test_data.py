@@ -46,6 +46,7 @@ class Validation(unittest.TestCase):
             'invalid last_checked date': {'last_checked': None}, 'last_checked is in the future': {'last_checked': '2027-01-01'},
             'placeholder website': {'website': 'https://example.com'}, 'malformed website': {'website': 'javascript:alert(1)'},
             'size range': {'size': {'range': 'big', 'url': 'https://a.test', 'type': 'x', 'checked_on': '2026-12-01'}},
+            'keywords must': {'keywords': {'VLM': 'not a link'}},
             'size needs': {'size': '11–50'},
             'logo must be': {'logo': 'logos/missing.png'},
             'unknown field': {'websit': 'x'}, 'no evidence': {'evidence': []}, 'id is not a slug': {'id': 'Northern AI'},
