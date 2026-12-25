@@ -15,7 +15,7 @@ import common
 from validate_data import OPTIONAL, REQUIRED, validate
 
 FIELDS = ('id', 'name', 'legal_name', 'city', 'municipality', 'province', 'country', 'lat', 'lng', 'category',
-          'tags', 'description', 'website', 'careers', 'github', 'logo', 'evidence', 'status', 'last_checked', 'review_note')
+          'tags', 'description', 'size', 'website', 'careers', 'github', 'logo', 'evidence', 'status', 'last_checked', 'review_note')
 assert set(FIELDS) == set(REQUIRED + OPTIONAL)
 
 

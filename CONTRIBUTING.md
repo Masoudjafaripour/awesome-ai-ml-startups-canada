@@ -33,6 +33,7 @@ Please don't copy descriptions or import other directories in bulk. Use them onl
 | `municipality` | The larger city for places such as Scarborough or Dartmouth |
 | `website`, `careers`, `github` | Official links only |
 | `logo` | `logos/<id>.png`, stored in `docs/logos/` |
+| `size` | Employee range with its source and check date. Leave it out if unknown |
 | `review_note` | A known doubt, shown on the site |
 
 ## Find new companies

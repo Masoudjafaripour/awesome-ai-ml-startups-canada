@@ -16,6 +16,7 @@
       "Analytics"
     ],
     "description": "AI platform that detects manufacturing defects early.",
+    "size": null,
     "website": "https://acerta.ai/",
     "careers": "https://acerta.ai/careers/",
     "github": null,
@@ -53,6 +54,7 @@
       "Training"
     ],
     "description": "AI agents for pharmaceutical commercial engagement and professional training.",
+    "size": null,
     "website": "https://acto.com/",
     "careers": null,
     "github": null,
@@ -90,6 +92,7 @@
       "Monitoring"
     ],
     "description": "Ambient sensing and AI for smart homes.",
+    "size": null,
     "website": "https://aerial.ai/",
     "careers": "https://aerial.ai/careers",
     "github": null,
@@ -135,6 +138,7 @@
       "Language AI"
     ],
     "description": "Inuit-led language AI for Inuktitut interpretation and translation.",
+    "size": null,
     "website": null,
     "careers": null,
     "github": null,
@@ -172,6 +176,7 @@
       "Forecasting"
     ],
     "description": "Predictive and agentic AI for complex operations.",
+    "size": null,
     "website": "https://airudi.com/",
     "careers": null,
     "github": null,
@@ -209,6 +214,12 @@
       "NLP"
     ],
     "description": "AI platform for legal research, drafting and analysis at law firms.",
+    "size": {
+      "range": "51–200",
+      "url": "https://github.com/gmberton/awesome-machine-learning-startups",
+      "type": "LinkedIn count via a public list",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.alexi.com/",
     "careers": null,
     "github": null,
@@ -246,6 +257,7 @@
       "Construction"
     ],
     "description": "Automates construction-related business workflows using conversational interfaces.",
+    "size": null,
     "website": null,
     "careers": null,
     "github": null,
@@ -283,6 +295,12 @@
       "Applied AI"
     ],
     "description": "Applied AI development and deployment for industry and government.",
+    "size": {
+      "range": "51–200",
+      "url": "https://altaml.com/about",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://altaml.com/",
     "careers": "https://altaml.com/careers",
     "github": null,
@@ -320,6 +338,7 @@
       "Automation"
     ],
     "description": "AI for oil and gas operations, aimed at higher production with lower costs and emissions.",
+    "size": null,
     "website": "https://www.ambyint.com/",
     "careers": null,
     "github": null,
@@ -357,6 +376,12 @@
       "Hardware"
     ],
     "description": "Efficient state space models for speech and on-device AI.",
+    "size": {
+      "range": "11–50",
+      "url": "https://github.com/gmberton/awesome-machine-learning-startups",
+      "type": "LinkedIn count via a public list",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.appliedbrainresearch.com/",
     "careers": "https://www.appliedbrainresearch.com/our-company/careers",
     "github": null,
@@ -394,6 +419,12 @@
       "Governance"
     ],
     "description": "Liability insurance for companies that build and deploy AI.",
+    "size": {
+      "range": "11–50",
+      "url": "https://github.com/gmberton/awesome-machine-learning-startups",
+      "type": "LinkedIn count via a public list",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.armilla.ai/",
     "careers": "https://www.armilla.ai/careers",
     "github": null,
@@ -431,6 +462,7 @@
       "Emissions"
     ],
     "description": "Uses data and AI to help energy producers manage methane emissions.",
+    "size": null,
     "website": "https://www.arolytics.com/",
     "careers": null,
     "github": null,
@@ -468,6 +500,7 @@
       "Documents"
     ],
     "description": "AI agents and workflow tools for financial services operations.",
+    "size": null,
     "website": "https://www.arteria.ai/",
     "careers": "https://www.arteria.ai/careers",
     "github": null,
@@ -505,6 +538,7 @@
       "Testing"
     ],
     "description": "AI agents that test games, play alongside people and coach new players.",
+    "size": null,
     "website": "https://www.artificial.agency/",
     "careers": "https://www.artificial.agency/careers",
     "github": null,
@@ -542,6 +576,12 @@
       "Cleaning"
     ],
     "description": "Autonomous floor-cleaning robots for commercial spaces.",
+    "size": {
+      "range": "51–200",
+      "url": "https://github.com/gmberton/awesome-machine-learning-startups",
+      "type": "LinkedIn count via a public list",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://avidbots.com/",
     "careers": "https://avidbots.com/company/careers/",
     "github": null,
@@ -587,6 +627,7 @@
       "Deployment"
     ],
     "description": "Platform for building and managing camera-based industrial AI applications.",
+    "size": null,
     "website": "https://awakedata.com/",
     "careers": null,
     "github": null,
@@ -624,6 +665,7 @@
       "Process control"
     ],
     "description": "AI-based production optimization for industrial manufacturing.",
+    "size": null,
     "website": "https://www.basetwo.ai/",
     "careers": null,
     "github": null,
@@ -661,6 +703,12 @@
       "Research"
     ],
     "description": "AI research environment that helps preclinical scientists reason across published evidence.",
+    "size": {
+      "range": "51–200",
+      "url": "https://github.com/gmberton/awesome-machine-learning-startups",
+      "type": "LinkedIn count via a public list",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.benchsci.com/",
     "careers": "https://www.benchsci.com/careers",
     "github": null,
@@ -706,6 +754,12 @@
       "Research"
     ],
     "description": "AI research platform that answers tax questions for professionals.",
+    "size": {
+      "range": "51–200",
+      "url": "https://github.com/gmberton/awesome-machine-learning-startups",
+      "type": "LinkedIn count via a public list",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.bluej.com/",
     "careers": "https://www.bluej.com/careers",
     "github": null,
@@ -743,6 +797,12 @@
       "Monitoring"
     ],
     "description": "Combines AI and public-health expertise to track infectious disease threats.",
+    "size": {
+      "range": "51–200",
+      "url": "https://github.com/gmberton/awesome-machine-learning-startups",
+      "type": "LinkedIn count via a public list",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://bluedot.global/",
     "careers": "https://bluedot.global/careers/",
     "github": null,
@@ -780,6 +840,7 @@
       "Grid"
     ],
     "description": "AI that optimizes electricity grids, renewable energy and electric transport.",
+    "size": null,
     "website": "https://www.bluwave-ai.com/",
     "careers": "https://www.bluwave-ai.com/careers",
     "github": null,
@@ -825,6 +886,12 @@
       "Customer support"
     ],
     "description": "Platform for building AI agents for customer support.",
+    "size": {
+      "range": "51–200",
+      "url": "https://github.com/gmberton/awesome-machine-learning-startups",
+      "type": "LinkedIn count via a public list",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://botpress.com/",
     "careers": "https://botpress.com/careers",
     "github": null,
@@ -862,6 +929,7 @@
       "Privacy"
     ],
     "description": "Privacy-focused AI video analytics for physical spaces.",
+    "size": null,
     "website": "https://c2ro.com/",
     "careers": null,
     "github": null,
@@ -899,6 +967,7 @@
       "Carbon credits"
     ],
     "description": "Developing AI that identifies transport modes so people can be paid for emissions reductions.",
+    "size": null,
     "website": null,
     "careers": null,
     "github": null,
@@ -936,6 +1005,7 @@
       "Automation"
     ],
     "description": "AI infrastructure for financial workflows and decisions.",
+    "size": null,
     "website": "https://charliai.com/",
     "careers": null,
     "github": null,
@@ -973,6 +1043,7 @@
       "Monitoring"
     ],
     "description": "AI agents that monitor business data and explain what changed.",
+    "size": null,
     "website": "https://chata.ai/",
     "careers": null,
     "github": null,
@@ -1018,6 +1089,7 @@
       "Healthcare"
     ],
     "description": "AI-assisted software for cardiovascular imaging and diagnosis.",
+    "size": null,
     "website": "https://www.circlecvi.com/",
     "careers": "https://www.circlecvi.com/careers",
     "github": null,
@@ -1055,6 +1127,7 @@
       "Mapping"
     ],
     "description": "AI-supported identification and mapping of electrical circuits.",
+    "size": null,
     "website": "https://www.circuitiq.com/",
     "careers": null,
     "github": null,
@@ -1092,6 +1165,7 @@
       "Data"
     ],
     "description": "AI that finds upcoming public infrastructure projects for suppliers.",
+    "size": null,
     "website": "https://citylitics.com/",
     "careers": "https://citylitics.com/careers/",
     "github": null,
@@ -1129,6 +1203,12 @@
       "CRM"
     ],
     "description": "AI-native customer management software for car dealerships.",
+    "size": {
+      "range": "1–10",
+      "url": "https://github.com/gmberton/awesome-machine-learning-startups",
+      "type": "LinkedIn count via a public list",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.useclearline.com/",
     "careers": "https://www.useclearline.com/careers",
     "github": null,
@@ -1166,6 +1246,12 @@
       "LLM"
     ],
     "description": "Connects AI assistants to wind, solar and battery storage data.",
+    "size": {
+      "range": "11–50",
+      "url": "https://github.com/gmberton/awesome-machine-learning-startups",
+      "type": "LinkedIn count via a public list",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.clir.eco/",
     "careers": "https://www.clir.eco/about/careers",
     "github": null,
@@ -1211,6 +1297,12 @@
       "RAG"
     ],
     "description": "Enterprise foundation models, retrieval and agentic applications.",
+    "size": {
+      "range": "1,000+",
+      "url": "https://github.com/gmberton/awesome-machine-learning-startups",
+      "type": "LinkedIn count via a public list",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://cohere.com/",
     "careers": "https://cohere.com/careers",
     "github": null,
@@ -1248,6 +1340,7 @@
       "Supply chain"
     ],
     "description": "AI automation for sales orders, quotes and invoices.",
+    "size": null,
     "website": "https://conexiom.com/",
     "careers": "https://conexiom.com/careers/",
     "github": null,
@@ -1285,6 +1378,7 @@
       "Recommendations"
     ],
     "description": "AI search and recommendations for commerce, service and workplaces.",
+    "size": null,
     "website": "https://www.coveo.com/en",
     "careers": "https://www.coveo.com/en/company/careers",
     "github": null,
@@ -1322,6 +1416,12 @@
       "Optimization"
     ],
     "description": "Explainable AI decisions for retail merchandising and insurance risk.",
+    "size": {
+      "range": "11–50",
+      "url": "https://github.com/gmberton/awesome-machine-learning-startups",
+      "type": "LinkedIn count via a public list",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://daisyintelligence.com/",
     "careers": null,
     "github": null,
@@ -1359,6 +1459,12 @@
       "Genomics"
     ],
     "description": "Uses AI and a biological foundation model to discover genetic medicines.",
+    "size": {
+      "range": "51–200",
+      "url": "https://www.deepgenomics.com/",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.deepgenomics.com/",
     "careers": "https://www.deepgenomics.com/careers",
     "github": null,
@@ -1396,6 +1502,7 @@
       "Data"
     ],
     "description": "AI that extracts and checks data from invoices, claims and forms.",
+    "size": null,
     "website": "https://www.deeppixel.ai/",
     "careers": null,
     "github": null,
@@ -1433,6 +1540,7 @@
       "ML"
     ],
     "description": "Machine learning software for reviewing legal contracts.",
+    "size": null,
     "website": "https://www.diligen.com/",
     "careers": null,
     "github": null,
@@ -1470,6 +1578,7 @@
       "Automation"
     ],
     "description": "AI vehicle inspections through its PAVE project.",
+    "size": null,
     "website": null,
     "careers": null,
     "github": null,
@@ -1507,6 +1616,12 @@
       "Manufacturing"
     ],
     "description": "Developing a foundation model trained on boundary-representation CAD geometry.",
+    "size": {
+      "range": "11–50",
+      "url": "https://github.com/gmberton/awesome-machine-learning-startups",
+      "type": "LinkedIn count via a public list",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://draftaid.io/",
     "careers": null,
     "github": null,
@@ -1544,6 +1659,7 @@
       "Data processing"
     ],
     "description": "Zinc-based long-duration energy storage, with AI tools to process and explore battery test data.",
+    "size": null,
     "website": null,
     "careers": null,
     "github": null,
@@ -1581,6 +1697,7 @@
       "Earth observation"
     ],
     "description": "Geospatial AI for agriculture, environmental observation and infrastructure.",
+    "size": null,
     "website": "https://earthdaily.com/",
     "careers": null,
     "github": null,
@@ -1618,6 +1735,12 @@
       "3D"
     ],
     "description": "AI-generated high-definition 2D and 3D vector maps and elevation products.",
+    "size": {
+      "range": "11–50",
+      "url": "https://github.com/gmberton/awesome-machine-learning-startups",
+      "type": "LinkedIn count via a public list",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.ecopiatech.com/",
     "careers": null,
     "github": null,
@@ -1655,6 +1778,7 @@
       "Field testing"
     ],
     "description": "Rugged edge computing and AI for Arctic conditions, with field testing in the North.",
+    "size": null,
     "website": "https://edgeailabs.ca/",
     "careers": null,
     "github": null,
@@ -1692,6 +1816,7 @@
       "Metadata"
     ],
     "description": "Multimodal video understanding, indexing and content workflows.",
+    "size": null,
     "website": "https://www.envision.ai/",
     "careers": null,
     "github": null,
@@ -1729,6 +1854,12 @@
       "Threat intelligence"
     ],
     "description": "Managed threat detection and response supported by AI.",
+    "size": {
+      "range": "501–1,000",
+      "url": "https://github.com/gmberton/awesome-machine-learning-startups",
+      "type": "LinkedIn count via a public list",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.esentire.com/",
     "careers": "https://www.esentire.com/company/careers",
     "github": null,
@@ -1766,6 +1897,12 @@
       "Transport"
     ],
     "description": "Predicts worker and driver fatigue using AI and machine learning.",
+    "size": {
+      "range": "11–50",
+      "url": "https://fatiguescience.com/careers",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://fatiguescience.com/",
     "careers": null,
     "github": null,
@@ -1811,6 +1948,7 @@
       "Optimization"
     ],
     "description": "Applies AI to freight inspection and border risk screening.",
+    "size": null,
     "website": "https://www.fiddlehead.com/",
     "careers": null,
     "github": null,
@@ -1848,6 +1986,7 @@
       "Governance"
     ],
     "description": "Governance-first AI infrastructure for sovereignty-sensitive organizations.",
+    "size": null,
     "website": "https://www.fireweedai.ca/",
     "careers": null,
     "github": null,
@@ -1885,6 +2024,7 @@
       "Automation"
     ],
     "description": "AI-based cyber-threat exposure detection and prioritization.",
+    "size": null,
     "website": "https://flare.io/",
     "careers": null,
     "github": null,
@@ -1922,6 +2062,7 @@
       "Edge AI"
     ],
     "description": "Offline, multilingual speech recognition for voice-controlled devices.",
+    "size": null,
     "website": "https://fluent.ai/",
     "careers": "https://fluent.ai/careers/",
     "github": null,
@@ -1959,6 +2100,7 @@
       "Healthcare"
     ],
     "description": "AI that speeds up MRI scans to make medical imaging more accessible.",
+    "size": null,
     "website": "https://foqus.ca/",
     "careers": null,
     "github": null,
@@ -1996,6 +2138,7 @@
       "Modelling"
     ],
     "description": "AI tools for logging drill core and modelling mineral resources.",
+    "size": null,
     "website": "https://www.geologicai.com/",
     "careers": null,
     "github": null,
@@ -2033,6 +2176,7 @@
       "Quality control"
     ],
     "description": "Sensors and AI software for concrete testing and quality control.",
+    "size": null,
     "website": "https://www.giatecscientific.com/",
     "careers": "https://www.giatecscientific.com/careers/",
     "github": null,
@@ -2070,6 +2214,7 @@
       "Predictive analytics"
     ],
     "description": "Clinical safety analytics and hand-hygiene monitoring.",
+    "size": null,
     "website": "https://www.handymetrics.com/",
     "careers": null,
     "github": null,
@@ -2107,6 +2252,12 @@
       "Simulation"
     ],
     "description": "Haptic devices for robotics, simulation and physical AI.",
+    "size": {
+      "range": "51–200",
+      "url": "https://github.com/gmberton/awesome-machine-learning-startups",
+      "type": "LinkedIn count via a public list",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.haply.co/",
     "careers": "https://www.haply.co/careers",
     "github": null,
@@ -2144,6 +2295,7 @@
       "Procurement"
     ],
     "description": "Makes fragmented procurement data easier to search and use.",
+    "size": null,
     "website": null,
     "careers": null,
     "github": null,
@@ -2181,6 +2333,7 @@
       "Manufacturing"
     ],
     "description": "AI assistant platform for automotive, mobility and manufacturing applications.",
+    "size": null,
     "website": "https://www.inago.com/",
     "careers": null,
     "github": null,
@@ -2218,6 +2371,7 @@
       "Autonomy"
     ],
     "description": "Generative simulation of realistic traffic agents for autonomous vehicle development.",
+    "size": null,
     "website": "https://www.inverted.ai/",
     "careers": null,
     "github": "https://github.com/inverted-ai",
@@ -2264,6 +2418,12 @@
       "Customer experience"
     ],
     "description": "AI text analytics for reviews, surveys and support tickets.",
+    "size": {
+      "range": "1–10",
+      "url": "https://github.com/gmberton/awesome-machine-learning-startups",
+      "type": "LinkedIn count via a public list",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.keatext.ai/en/",
     "careers": "https://www.keatext.ai/en/careers/",
     "github": null,
@@ -2301,6 +2461,7 @@
       "Market intelligence"
     ],
     "description": "Competitive intelligence platform with AI agents for sales teams.",
+    "size": null,
     "website": "https://klue.com/",
     "careers": "https://klue.com/careers",
     "github": null,
@@ -2338,6 +2499,7 @@
       "Creative tools"
     ],
     "description": "Music creation platform known for AI audio mastering.",
+    "size": null,
     "website": "https://www.landr.com/",
     "careers": "https://www.landr.com/careers",
     "github": null,
@@ -2375,6 +2537,7 @@
       "Consulting"
     ],
     "description": "Builds and deploys AI systems for enterprise, defence and government.",
+    "size": null,
     "website": "https://www.lemay.ai/",
     "careers": null,
     "github": null,
@@ -2412,6 +2575,7 @@
       "Automation"
     ],
     "description": "AI medical scribe and clinic assistant for charting and booking.",
+    "size": null,
     "website": "https://mikatahealth.com/",
     "careers": "https://mikatahealth.com/careers/",
     "github": null,
@@ -2449,6 +2613,7 @@
       "Agriculture"
     ],
     "description": "Optimizes dairy logistics, scheduling and supply chain decisions.",
+    "size": null,
     "website": "https://milkmoovement.com/",
     "careers": null,
     "github": null,
@@ -2486,6 +2651,12 @@
       "Risk"
     ],
     "description": "AI that reviews financial transactions to find risk and errors.",
+    "size": {
+      "range": "51–200",
+      "url": "https://www.mindbridge.ai/company/",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.mindbridge.ai/",
     "careers": "https://www.mindbridge.ai/careers/",
     "github": null,
@@ -2523,6 +2694,7 @@
       "Analytics"
     ],
     "description": "Data and AI tools that make mining more efficient.",
+    "size": null,
     "website": "https://minesense.com/",
     "careers": null,
     "github": null,
@@ -2560,6 +2732,12 @@
       "Analytics"
     ],
     "description": "Traffic management technology with AI tools for traffic engineers.",
+    "size": {
+      "range": "501–1,000",
+      "url": "https://github.com/gmberton/awesome-machine-learning-startups",
+      "type": "LinkedIn count via a public list",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://miovision.com/",
     "careers": "https://miovision.com/company/careers/",
     "github": null,
@@ -2597,6 +2775,7 @@
       "Creative tools"
     ],
     "description": "Prompt-driven multimedia generation supported by Canadian compute.",
+    "size": null,
     "website": null,
     "careers": null,
     "github": null,
@@ -2634,6 +2813,7 @@
       "Consulting"
     ],
     "description": "Designs, builds and deploys applied AI and data solutions.",
+    "size": null,
     "website": "https://moov.ai/en",
     "careers": "https://moov.ai/en/careers",
     "github": null,
@@ -2671,6 +2851,12 @@
       "Cardiac care"
     ],
     "description": "Wearable technology with an AI model for automated cardiac care.",
+    "size": {
+      "range": "51–200",
+      "url": "https://myantx.com/company/",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://myantx.com/",
     "careers": null,
     "github": null,
@@ -2708,6 +2894,7 @@
       "Risk management"
     ],
     "description": "AI-powered monitoring for cyber risk and compliance.",
+    "size": null,
     "website": "https://www.mycroft.io/",
     "careers": null,
     "github": null,
@@ -2745,6 +2932,7 @@
       "Healthcare"
     ],
     "description": "AI-supported blood testing that assesses the risk of aggressive prostate cancer.",
+    "size": null,
     "website": "https://www.nanosticsdx.com/",
     "careers": null,
     "github": null,
@@ -2782,6 +2970,12 @@
       "Manufacturing"
     ],
     "description": "Robot welding systems augmented by intelligent control.",
+    "size": {
+      "range": "51–200",
+      "url": "https://github.com/gmberton/awesome-machine-learning-startups",
+      "type": "LinkedIn count via a public list",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.novarctech.com/",
     "careers": null,
     "github": null,
@@ -2819,6 +3013,7 @@
       "Digital twins"
     ],
     "description": "Digital twins and predictive AI for mining and manufacturing.",
+    "size": null,
     "website": "https://ntwist.com/",
     "careers": null,
     "github": null,
@@ -2864,6 +3059,12 @@
       "Monitoring"
     ],
     "description": "Estimates health and wellness indicators from short face videos using AI.",
+    "size": {
+      "range": "11–50",
+      "url": "https://github.com/gmberton/awesome-machine-learning-startups",
+      "type": "LinkedIn count via a public list",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://nuralogix.ai/",
     "careers": null,
     "github": null,
@@ -2901,6 +3102,12 @@
       "Wildlife"
     ],
     "description": "Video and image analysis for fisheries and marine observation.",
+    "size": {
+      "range": "1–10",
+      "url": "https://github.com/gmberton/awesome-machine-learning-startups",
+      "type": "LinkedIn count via a public list",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://ondeckai.com/",
     "careers": null,
     "github": null,
@@ -2938,6 +3145,7 @@
       "Pharma"
     ],
     "description": "AI platform for monitoring clinical trials in animal pharmaceutical research.",
+    "size": null,
     "website": "https://onekind.ai/",
     "careers": null,
     "github": null,
@@ -2975,6 +3183,12 @@
       "Edge AI"
     ],
     "description": "Autonomous ocean monitoring with AI-based detection at the edge.",
+    "size": {
+      "range": "11–50",
+      "url": "https://www.openoceanrobotics.com/team",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.openoceanrobotics.com/",
     "careers": "https://www.openoceanrobotics.com/careers",
     "github": null,
@@ -3012,6 +3226,7 @@
       "Digital health"
     ],
     "description": "AI-assisted digital tools for accessible mental health care.",
+    "size": null,
     "website": null,
     "careers": null,
     "github": null,
@@ -3049,6 +3264,7 @@
       "Spatial computing"
     ],
     "description": "Immersive training with an AI instructor and real-time field guidance.",
+    "size": null,
     "website": "https://ova.ai/",
     "careers": null,
     "github": null,
@@ -3094,6 +3310,7 @@
       "Quality control"
     ],
     "description": "Hyperspectral imaging and AI that find foreign material in food processing.",
+    "size": null,
     "website": "https://ppo.ca/",
     "careers": "https://ppo.ca/careers",
     "github": null,
@@ -3131,6 +3348,7 @@
       "Forecasting"
     ],
     "description": "Battery storage systems with AI-based grid forecasting.",
+    "size": null,
     "website": "https://peakpowerenergy.com/",
     "careers": null,
     "github": null,
@@ -3176,6 +3394,7 @@
       "Analytics"
     ],
     "description": "Real-time plant nutrient analysis from leaf scans using pattern-matching AI.",
+    "size": null,
     "website": "https://www.picketa.com/",
     "careers": null,
     "github": null,
@@ -3221,6 +3440,7 @@
       "Automation"
     ],
     "description": "Procurement software with automated purchasing workflows.",
+    "size": null,
     "website": "https://www.procurify.com/",
     "careers": null,
     "github": null,
@@ -3258,6 +3478,12 @@
       "Proteins"
     ],
     "description": "Generative computational design for protein and peptide therapies.",
+    "size": {
+      "range": "11–50",
+      "url": "https://github.com/gmberton/awesome-machine-learning-startups",
+      "type": "LinkedIn count via a public list",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.proteinqure.com/",
     "careers": null,
     "github": null,
@@ -3295,6 +3521,12 @@
       "Risk"
     ],
     "description": "AI that checks construction drawings, specs and contracts for risks.",
+    "size": {
+      "range": "51–200",
+      "url": "https://github.com/gmberton/awesome-machine-learning-startups",
+      "type": "LinkedIn count via a public list",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://provision.com/",
     "careers": "https://provision.com/careers",
     "github": null,
@@ -3332,6 +3564,7 @@
       "Data monitoring"
     ],
     "description": "AI risk analyst that continuously monitors organizations' data.",
+    "size": null,
     "website": "https://qohash.com/",
     "careers": null,
     "github": null,
@@ -3369,6 +3602,12 @@
       "Agents"
     ],
     "description": "AI automation for insurance agencies and brokerages.",
+    "size": {
+      "range": "51–200",
+      "url": "https://www.quandri.io/our-story",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.quandri.io/",
     "careers": null,
     "github": null,
@@ -3406,6 +3645,7 @@
       "Optimization"
     ],
     "description": "AI tools for automating and optimizing land-based fish farming.",
+    "size": null,
     "website": "https://www.reeldata.ai/",
     "careers": null,
     "github": null,
@@ -3443,6 +3683,12 @@
       "Supply chain"
     ],
     "description": "Forest planning software using optimization, AI and analytics.",
+    "size": {
+      "range": "201–500",
+      "url": "https://remsoft.com/company/",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://remsoft.com/",
     "careers": "https://remsoft.com/careers/",
     "github": null,
@@ -3488,6 +3734,12 @@
       "Medical devices"
     ],
     "description": "Surgical robotics platform with AI-supported data analytics.",
+    "size": {
+      "range": "1–10",
+      "url": "https://github.com/gmberton/awesome-machine-learning-startups",
+      "type": "LinkedIn count via a public list",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.revolvesurgical.com/",
     "careers": null,
     "github": null,
@@ -3525,6 +3777,12 @@
       "Simulation"
     ],
     "description": "AI models that speed up derivatives pricing and risk calculations.",
+    "size": {
+      "range": "1–10",
+      "url": "https://github.com/gmberton/awesome-machine-learning-startups",
+      "type": "LinkedIn count via a public list",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://riskfuel.com/",
     "careers": null,
     "github": null,
@@ -3562,6 +3820,7 @@
       "Optimization"
     ],
     "description": "Uses reinforcement learning to tune industrial control systems.",
+    "size": null,
     "website": "https://rlcore.ai/",
     "careers": null,
     "github": null,
@@ -3599,6 +3858,7 @@
       "Sales"
     ],
     "description": "AI assistant that helps real estate websites convert visitors.",
+    "size": null,
     "website": "https://www.roofai.com/",
     "careers": null,
     "github": null,
@@ -3636,6 +3896,7 @@
       "Analytics"
     ],
     "description": "AI sales forecasting and analytics for Salesforce users.",
+    "size": null,
     "website": "https://www.saleschoice.com/",
     "careers": null,
     "github": null,
@@ -3673,6 +3934,7 @@
       "Risk"
     ],
     "description": "Detects and verifies emerging events in real time for security teams.",
+    "size": null,
     "website": "https://www.samdesk.io/",
     "careers": "https://www.samdesk.io/careers",
     "github": null,
@@ -3718,6 +3980,12 @@
       "Computer vision"
     ],
     "description": "Physical AI software and dexterous industrial robotic systems.",
+    "size": {
+      "range": "51–200",
+      "url": "https://github.com/gmberton/awesome-machine-learning-startups",
+      "type": "LinkedIn count via a public list",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://sanctuary.ai/",
     "careers": "https://sanctuary.ai/careers/",
     "github": null,
@@ -3755,6 +4023,12 @@
       "Laboratories"
     ],
     "description": "AI-native operating system for managing biotech lab data.",
+    "size": {
+      "range": "11–50",
+      "url": "https://github.com/gmberton/awesome-machine-learning-startups",
+      "type": "LinkedIn count via a public list",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.scispot.com/",
     "careers": "https://www.scispot.com/careers",
     "github": null,
@@ -3792,6 +4066,7 @@
       "Search"
     ],
     "description": "AI product discovery and browsing tools for online stores.",
+    "size": null,
     "website": "https://scopemedia.com/",
     "careers": null,
     "github": null,
@@ -3837,6 +4112,7 @@
       "Monitoring"
     ],
     "description": "AI wildfire detection and monitoring using high-resolution cameras.",
+    "size": null,
     "website": "https://sensenet.ai/",
     "careers": null,
     "github": null,
@@ -3874,6 +4150,7 @@
       "Documents"
     ],
     "description": "AI review of medical records for insurance claims.",
+    "size": null,
     "website": "https://siftmed.ca/",
     "careers": null,
     "github": null,
@@ -3911,6 +4188,12 @@
       "Clinical workflow"
     ],
     "description": "Platform for hospitals to manage AI tools and give clinicians real-time patient insights.",
+    "size": {
+      "range": "11–50",
+      "url": "https://github.com/gmberton/awesome-machine-learning-startups",
+      "type": "LinkedIn count via a public list",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://signal1.ai/",
     "careers": "https://signal1.ai/careers/",
     "github": null,
@@ -3948,6 +4231,7 @@
       "Security"
     ],
     "description": "Cloud-based video intelligence connecting cameras and business operations.",
+    "size": null,
     "website": "https://solink.com/",
     "careers": "https://solink.com/careers/",
     "github": null,
@@ -3985,6 +4269,7 @@
       "Automation"
     ],
     "description": "AI orchestration platform for health-system scheduling, triage and billing.",
+    "size": null,
     "website": "http://www.petal-health.com/en/",
     "careers": null,
     "github": null,
@@ -4022,6 +4307,7 @@
       "Operations"
     ],
     "description": "AI for public transit agencies, aimed at service efficiency, accessibility and rider experience.",
+    "size": null,
     "website": "https://spare.com/",
     "careers": null,
     "github": null,
@@ -4059,6 +4345,12 @@
       "Video"
     ],
     "description": "Computer vision and machine learning for sports analysis.",
+    "size": {
+      "range": "51–200",
+      "url": "https://www.sportlogiq.com/about-us/",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.sportlogiq.com/",
     "careers": null,
     "github": null,
@@ -4104,6 +4396,12 @@
       "Analytics"
     ],
     "description": "AI advertising platform for planning and measuring campaigns.",
+    "size": {
+      "range": "1,000+",
+      "url": "https://www.stackadapt.com/company",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.stackadapt.com/",
     "careers": "https://www.stackadapt.com/careers",
     "github": null,
@@ -4141,6 +4439,7 @@
       "Crop insurance"
     ],
     "description": "AI-assisted visual crop and agricultural field observations.",
+    "size": null,
     "website": "https://sga.ai/",
     "careers": null,
     "github": null,
@@ -4178,6 +4477,7 @@
       "Clinical workflow"
     ],
     "description": "AI for wound care, supporting clinical accuracy and workflow efficiency.",
+    "size": null,
     "website": "https://swiftmedical.com/",
     "careers": null,
     "github": null,
@@ -4215,6 +4515,7 @@
       "Retail"
     ],
     "description": "AI platform that manages TV content and advertising in venues.",
+    "size": null,
     "website": "https://www.taiv.tv/",
     "careers": "https://www.taiv.tv/careers",
     "github": null,
@@ -4252,6 +4553,7 @@
       "Forecasting"
     ],
     "description": "Predicts crash, injury and cost outcomes from accident images for insurance claims.",
+    "size": null,
     "website": "https://www.talem.ai/",
     "careers": null,
     "github": null,
@@ -4289,6 +4591,7 @@
       "Healthcare"
     ],
     "description": "AI medical interpretation, transcription and reporting tools.",
+    "size": null,
     "website": null,
     "careers": null,
     "github": null,
@@ -4326,6 +4629,7 @@
       "Coaching"
     ],
     "description": "AI-supported coaching and feedback through interactive games.",
+    "size": null,
     "website": null,
     "careers": null,
     "github": null,
@@ -4363,6 +4667,7 @@
       "ML"
     ],
     "description": "Combines green chemistry and machine learning for sustainable agriculture.",
+    "size": null,
     "website": "https://www.terramera.com/",
     "careers": "https://www.terramera.com/careers",
     "github": null,
@@ -4400,6 +4705,7 @@
       "Motion planning"
     ],
     "description": "Autonomous robotic welding using 3D vision and AI-driven motion planning.",
+    "size": null,
     "website": "https://www.tetragen.ai/",
     "careers": null,
     "github": null,
@@ -4437,6 +4743,12 @@
       "Supply chain"
     ],
     "description": "AI-assisted production, inventory and forecasting for food manufacturers.",
+    "size": {
+      "range": "11–50",
+      "url": "https://tracktile.io/about",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://tracktile.io/",
     "careers": "https://tracktile.io/careers",
     "github": "https://github.com/tracktile",
@@ -4482,6 +4794,12 @@
       "Automation"
     ],
     "description": "Automates financial-crime and compliance workflows.",
+    "size": {
+      "range": "11–50",
+      "url": "https://triyo.io/about-us/",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://triyo.io/",
     "careers": null,
     "github": null,
@@ -4519,6 +4837,7 @@
       "Personalization"
     ],
     "description": "Retail software with AI-assisted customer insights and employee workflows.",
+    "size": null,
     "website": "https://www.tulip.com/",
     "careers": null,
     "github": null,
@@ -4556,6 +4875,7 @@
       "Newborn care"
     ],
     "description": "Analyzes infant cries with AI to help detect health problems early.",
+    "size": null,
     "website": "https://ubenwa.ai/",
     "careers": null,
     "github": null,
@@ -4593,6 +4913,12 @@
       "Biotech"
     ],
     "description": "Generative models for small-molecule drug discovery.",
+    "size": {
+      "range": "11–50",
+      "url": "https://github.com/gmberton/awesome-machine-learning-startups",
+      "type": "LinkedIn count via a public list",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://variational.ai/",
     "careers": null,
     "github": null,
@@ -4630,6 +4956,7 @@
       "Automation"
     ],
     "description": "AI assistants for marketing and customer communication workflows.",
+    "size": null,
     "website": "https://www.vendasta.com/",
     "careers": null,
     "github": null,
@@ -4667,6 +4994,7 @@
       "Consulting"
     ],
     "description": "Develops custom AI and data solutions for organizations.",
+    "size": null,
     "website": "https://www.videns.ai/",
     "careers": null,
     "github": null,
@@ -4704,6 +5032,7 @@
       "Animation"
     ],
     "description": "Generative AI that puts people and characters into videos.",
+    "size": null,
     "website": "https://viggle.ai/",
     "careers": null,
     "github": null,
@@ -4741,6 +5070,12 @@
       "Governance"
     ],
     "description": "People analytics and workforce data platform for enterprise AI.",
+    "size": {
+      "range": "501–1,000",
+      "url": "https://github.com/gmberton/awesome-machine-learning-startups",
+      "type": "LinkedIn count via a public list",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.visier.com/",
     "careers": "https://www.visier.com/company/careers/",
     "github": null,
@@ -4778,6 +5113,12 @@
       "Consulting"
     ],
     "description": "Builds custom AI, data and software systems for businesses.",
+    "size": {
+      "range": "201–500",
+      "url": "https://vooban.com/",
+      "type": "company website",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://vooban.com/",
     "careers": null,
     "github": null,
@@ -4815,6 +5156,12 @@
       "Robotics"
     ],
     "description": "End-to-end physical AI technology for autonomous trucking.",
+    "size": {
+      "range": "201–500",
+      "url": "https://github.com/gmberton/awesome-machine-learning-startups",
+      "type": "LinkedIn count via a public list",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://waabi.ai/",
     "careers": "https://waabi.ai/careers",
     "github": null,
@@ -4861,6 +5208,7 @@
       "Biomarkers"
     ],
     "description": "Measures cognitive health by analyzing short samples of speech with AI.",
+    "size": null,
     "website": "https://winterlightlabs.com/",
     "careers": "https://winterlightlabs.com/careers",
     "github": null,
@@ -4898,6 +5246,7 @@
       "Sensors"
     ],
     "description": "AI-powered weapons detection and security screening for venues.",
+    "size": null,
     "website": "https://xtractone.com/",
     "careers": "https://xtractone.com/careers/",
     "github": null,
@@ -4935,6 +5284,7 @@
       "Automation"
     ],
     "description": "AI agents that process large documents such as RFPs and contracts.",
+    "size": null,
     "website": "https://zetane.com/",
     "careers": null,
     "github": null,

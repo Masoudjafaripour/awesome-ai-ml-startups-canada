@@ -209,7 +209,7 @@ python3 -m http.server 8000 -d docs   # then open http://localhost:8000
 ## Sources and credits
 
 - **Companies:** the [Government of Canada AI Compute Access Fund list](https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html), company websites and news reports. Each record in [companies.json](docs/data/companies.json) has its own links.
-- **Leads:** [canadian-ai-companies](https://github.com/xiaoganghan/canadian-ai-companies) and [awesome-machine-learning-startups](https://github.com/gmberton/awesome-machine-learning-startups) suggested company names to look up. None of their code, text or data is used here.
+- **Leads:** [canadian-ai-companies](https://github.com/xiaoganghan/canadian-ai-companies) and [awesome-machine-learning-startups](https://github.com/gmberton/awesome-machine-learning-startups) suggested company names to look up. The second also supplied LinkedIn employee counts for some companies, shown on the site as ranges. None of their code or text is used here.
 - **Photo:** [Moraine Lake sunrise](https://commons.wikimedia.org/wiki/File:Moraine_Lake_sunrise.jpg) by Jakub Fryš, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), resized.
 - **Map:** [Natural Earth](https://www.naturalearthdata.com/) outlines (public domain) and [Leaflet](docs/vendor/leaflet/LICENSE) (BSD-2-Clause).
 - **Logos** belong to their companies and are used only to identify them.

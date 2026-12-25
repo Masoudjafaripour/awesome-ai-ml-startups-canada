@@ -133,6 +133,12 @@ class Site(unittest.TestCase):
         page.click('#searchBtn')
         page.wait_for_function("Math.abs(document.querySelector('#results').getBoundingClientRect().top) < 60")
 
+    def test_size_is_shown_and_sortable(self):
+        page = self.open()
+        self.assertEqual(page.locator('.size').count(), page.locator('.company-card').count())
+        page.select_option('#sortSelect', 'size')
+        self.assertIn('1,000+ people', page.locator('.size').first.inner_text())
+
     def test_marker_filters_to_city(self):
         page = self.open('?province=YT')
         page.select_option('#provinceSelect', '')

@@ -83,7 +83,7 @@ h2{font-size:clamp(34px,4vw,52px)}
 .result-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
 .result-head h3{font-size:32px}
 .result-head>span{color:var(--soft)}
-.toolbar-right{display:flex;align-items:center;gap:12px;font-size:14px}
+.toolbar-right{display:flex;flex-wrap:wrap;align-items:center;gap:12px;font-size:14px}
 .toolbar-right label{white-space:nowrap}
 .toolbar-right select{width:auto;margin:0}
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding-top:24px}
@@ -141,3 +141,4 @@ h2{font-size:clamp(34px,4vw,52px)}
 @media(max-width:360px){.brand{font-size:17px;white-space:normal}.header .btn{padding:6px 9px;font-size:12px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 .field input,.field select{height:46px}
+.card-heading .size{display:block}
