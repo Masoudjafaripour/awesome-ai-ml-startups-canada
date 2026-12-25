@@ -33,13 +33,16 @@ function start(){
     e.preventDefault();resetFilters();state.search=el('heroQuery').value;el('search').value=state.search;update(true);
     el('explore').scrollIntoView();
   });
-  el('search').addEventListener('input',e=>{state.search=e.target.value;state.limit=PAGE;update(false);});
+  el('search').addEventListener('input',e=>{state.search=e.target.value;state.limit=PAGE;update(true);});
   el('provinceSelect').addEventListener('change',e=>{state.province=e.target.value;state.city='';state.limit=PAGE;updateCities();update(true);});
   el('citySelect').addEventListener('change',e=>{state.city=e.target.value;state.limit=PAGE;update(true);});
-  el('categorySelect').addEventListener('change',e=>{state.category=e.target.value;state.limit=PAGE;update(false);});
+  el('categorySelect').addEventListener('change',e=>{state.category=e.target.value;state.limit=PAGE;update(true);});
   el('sortSelect').addEventListener('change',e=>{state.sort=e.target.value;update(false);});
+  const showResults=()=>el('results').scrollIntoView();
+  el('searchBtn').addEventListener('click',showResults);
+  el('search').addEventListener('keydown',e=>{if(e.key==='Enter')showResults();});
   el('resetBtn').addEventListener('click',resetFilters);
-  el('savedBtn').addEventListener('click',()=>{state.savedOnly=!state.savedOnly;state.limit=PAGE;update(false);});
+  el('savedBtn').addEventListener('click',()=>{state.savedOnly=!state.savedOnly;state.limit=PAGE;update(true);});
   el('loadMore').addEventListener('click',()=>{state.limit+=PAGE;renderCards();});
   el('exportBtn').addEventListener('click',exportCSV);
   for(const id of ['suggestBtn','sidebarSuggest','footerSuggest']) el(id).addEventListener('click',()=>el('suggestDialog').showModal());
@@ -49,7 +52,7 @@ function start(){
   for(const dlg of [el('companyDialog'),el('suggestDialog')])dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close();});
   document.addEventListener('keydown',e=>{if(e.key==='/'&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName)&&!e.ctrlKey&&!e.metaKey){e.preventDefault();el('search').focus();}});
   el('topicChips').innerHTML=TOPICS.map(t=>`<button class="topic-chip" data-topic="${html(t)}" type="button">${html(t)}</button>`).join('');
-  el('topicChips').addEventListener('click',e=>{const b=e.target.closest('[data-topic]');if(!b)return;const t=b.dataset.topic;state.topic=state.topic===t?'':t;state.limit=PAGE;update(false);});
+  el('topicChips').addEventListener('click',e=>{const b=e.target.closest('[data-topic]');if(!b)return;const t=b.dataset.topic;state.topic=state.topic===t?'':t;state.limit=PAGE;update(true);});
   fetch('./data/companies.json').then(r=>{if(!r.ok)throw Error(`HTTP ${r.status}`);return r.json();}).then(data=>{
     if(!Array.isArray(data))throw Error('Invalid company dataset');
     state.companies=data;
@@ -82,6 +85,7 @@ function update(zoomMap){
   const comparators={name:(a,b)=>a.name.localeCompare(b.name),city:(a,b)=>a.city.localeCompare(b.city)||a.name.localeCompare(b.name),category:(a,b)=>a.category.localeCompare(b.category)||a.name.localeCompare(b.name)};
   state.filtered.sort(comparators[state.sort]);
   el('resultCount').textContent=state.filtered.length;
+  el('matchCount').textContent=`${state.filtered.length} ${state.filtered.length===1?'company':'companies'} found`;
   const where=[state.city|| (state.province?REGIONS[state.province]:'across Canada')];
   if(state.category)where.push(state.category);
   if(state.topic)where.push(state.topic);
@@ -156,7 +160,8 @@ function renderMap(zoom){
   if(zoom){
     // Moving first keeps clusters correct for the new zoom level.
     const bounds=cities.map(c=>[c.lat,c.lng]);
-    if(!state.province&&!state.city&&cities.length!==1)state.map.fitBounds(MAP_HOME,{animate:false});
+    // Without a chosen place, or with nothing to show, always return to the whole country.
+    if(!bounds.length||(!state.province&&!state.city))state.map.fitBounds(MAP_HOME,{animate:false});
     else if(bounds.length>1)state.map.fitBounds(bounds,{padding:[45,45],maxZoom:7,animate:false});
     else if(bounds.length===1)state.map.setView(bounds[0],6,{animate:false});
   }

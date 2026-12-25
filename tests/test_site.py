@@ -107,6 +107,32 @@ class Site(unittest.TestCase):
         self.assertFalse(page.locator('#loadMore').is_visible())
         self.assertEqual(page.locator('.company-card').count(), self.count(page))
 
+    def map_scale(self, page):
+        """On-screen width of Alberta, which grows as the map zooms in."""
+        page.wait_for_timeout(300)
+        return page.locator('#map path.leaflet-interactive').first.evaluate('e => e.getBBox().width')
+
+    def test_map_returns_to_canada_when_filters_change(self):
+        page = self.open()
+        home = self.map_scale(page)
+        page.click('.leaflet-control-zoom-in')
+        page.wait_for_timeout(400)
+        self.assertNotAlmostEqual(self.map_scale(page), home, delta=1)
+        previous = None
+        for topic in ('LLM', 'Robotics'):
+            page.click(f'[data-topic="{topic}"]')
+            self.assertAlmostEqual(self.map_scale(page), home, delta=1)
+            names = page.locator('.company-card h4').all_inner_texts()
+            self.assertNotEqual(names, previous)
+            self.assertIn(str(self.count(page)), page.inner_text('#matchCount'))
+            previous = names
+
+    def test_search_button_shows_results(self):
+        page = self.open()
+        page.fill('#search', 'robotics')
+        page.click('#searchBtn')
+        page.wait_for_function("Math.abs(document.querySelector('#results').getBoundingClientRect().top) < 60")
+
     def test_marker_filters_to_city(self):
         page = self.open('?province=YT')
         page.select_option('#provinceSelect', '')
