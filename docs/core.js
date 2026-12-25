@@ -65,5 +65,21 @@ const AtlasCore = {
     }
     return clusters;
   },
+  // Push points apart until each pair is `gap` pixels away. Fixed points stay put.
+  spreadPoints(points, gap) {
+    const out = points.map((p, i) => p.fixed ? {...p} : {...p, x: p.x + Math.cos(i * 2.4) * .5, y: p.y + Math.sin(i * 2.4) * .5});
+    for (let round = 0, moved = true; moved && round < 300; round++) {
+      moved = false;
+      for (let i = 0; i < out.length; i++) for (let j = i + 1; j < out.length; j++) {
+        const a = out[i], b = out[j], dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || .01;
+        if (d >= gap - .5 || (a.fixed && b.fixed)) continue;
+        moved = true;
+        const push = (gap - d) / d / (a.fixed || b.fixed ? 1 : 2);
+        if (!a.fixed) { a.x -= dx * push; a.y -= dy * push; }
+        if (!b.fixed) { b.x += dx * push; b.y += dy * push; }
+      }
+    }
+    return out;
+  },
 };
 if (typeof module !== 'undefined') module.exports = AtlasCore;

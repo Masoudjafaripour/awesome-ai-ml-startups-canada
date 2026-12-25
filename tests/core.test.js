@@ -44,3 +44,13 @@ test('finance filters follow what a company does, not stray words', () => {
   assert.deepEqual(filters('Cybersecurity', ['Payments', 'Fraud'], 'Blocks payment fraud.'), ['Fraud detection']);
   assert.deepEqual(filters('Robotics', ['Drones'], 'Inspection robots.'), []);
 });
+
+test('crowded pins are spread apart around their spot', () => {
+  const same = Array.from({length: 12}, () => ({x: 100, y: 100}));
+  const out = core.spreadPoints([{x: 100, y: 100, fixed: true}, ...same], 40);
+  assert.deepEqual([out[0].x, out[0].y], [100, 100]);
+  for (let i = 0; i < out.length; i++) for (let j = i + 1; j < out.length; j++)
+    assert.ok(Math.hypot(out[i].x - out[j].x, out[i].y - out[j].y) > 36);
+  for (const p of out) assert.ok(Math.hypot(p.x - 100, p.y - 100) < 130);
+  assert.deepEqual(core.spreadPoints([{x: 1, y: 1, fixed: true}], 40), [{x: 1, y: 1, fixed: true}]);
+});

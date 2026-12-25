@@ -135,7 +135,7 @@ function showCompany(id){
 function resetFilters(){Object.assign(state,{search:'',province:'',city:'',category:'',topic:'',savedOnly:false,limit:PAGE});el('search').value='';el('provinceSelect').value='';el('categorySelect').value='';updateCities();update(true);}
 const MAP_HOME=[[40,-139],[72,-54]];
 // From this zoom level the map shows streets and one pin per company.
-const STREET_ZOOM=10;
+const STREET_ZOOM=10,PIN_GROUP=12;
 function initMap(){
   if(!window.L){renderSketchMap();return;}
   el('map').innerHTML='';
@@ -179,7 +179,7 @@ function renderMap(zoom){
   const streets=state.map.getZoom()>=STREET_ZOOM;
   const show=(layer,on)=>{if(layer&&state.map.hasLayer(layer)!==on)on?layer.addTo(state.map):layer.remove();};
   show(state.streets,streets);show(state.regions,!streets);
-  el('mapCaption').textContent=streets?'Pins mark each company’s postal code area, not its exact door. Select one for details.':'Select a province or a marker to filter. Select a city for its street map.';
+  el('mapCaption').textContent=streets?'Pins mark each company’s postal code area, not its exact door. Where pins are crowded, a line leads to the real spot. Select one for details.':'Select a province or a marker to filter. Select a city for its street map.';
   const missing=streets&&state.city?state.filtered.filter(c=>!c.location):[];
   if(missing.length)el('mapCaption').insertAdjacentHTML('beforeend',` Not on the map, no address found: ${missing.map(c=>`<button type="button" class="text-button" data-open="${html(c.id)}">${html(c.name)}</button>`).join(', ')}.`);
   state.markers.clearLayers();
@@ -201,9 +201,10 @@ function renderMap(zoom){
   }
 }
 function showCity(city){
-  // Frame the companies near the centre, so one distant suburb does not shrink the map.
-  const here=state.companies.filter(c=>c.city===city.city&&c.province===city.province&&c.location).map(c=>L.latLng(c.location.lat,c.location.lng));
-  const centre=L.latLng(city.lat,city.lng),near=here.filter(p=>p.distanceTo(centre)<15000),points=near.length?near:here;
+  // Filtered: frame every match. Otherwise frame those near the centre, so one distant suburb does not shrink the map.
+  const inCity=list=>list.filter(c=>c.city===city.city&&c.province===city.province&&c.location),matching=inCity(state.filtered),all=inCity(state.companies),filtered=matching.length>0&&matching.length<all.length;
+  const here=(filtered?matching:all).map(c=>L.latLng(c.location.lat,c.location.lng));
+  const centre=L.latLng(city.lat,city.lng),near=here.filter(p=>p.distanceTo(centre)<15000),points=near.length&&!filtered?near:here;
   if(!points.length){state.map.setView(centre,12,{animate:false});return;}
   const bounds=L.latLngBounds(points),zoom=Math.floor(state.map.getBoundsZoom(bounds,false,L.point(80,80)));
   state.map.setView(bounds.getCenter(),Math.max(STREET_ZOOM,Math.min(zoom,14)),{animate:false});
@@ -219,17 +220,26 @@ function renderCompanyPins(){
   };
   const badge=n=>{const size=Math.min(44,28+n);return L.divIcon({className:'',html:`<div class="atlas-pin" style="width:${size}px;height:${size}px">${n}</div>`,iconSize:[size,size]});};
   const located=state.filtered.filter(c=>c.location).map(c=>at(c.location.lat,c.location.lng,{company:c}));
+  // Small groups are spread into separate pins; only crowded spots become a number.
+  const pins=[],crowds=[];
   for(const group of AtlasCore.clusterPoints(located,32)){
-    const companies=group.members.map(m=>m.company),[c]=companies,main=group.members[0];
-    if(companies.length===1){
-      const inner=c.logo?`<img src="./${html(c.logo)}" alt="" />`:html(c.name[0]);
-      add(main,L.divIcon({className:'',html:`<div class="company-pin">${inner}</div>`,iconSize:[36,36]}),c.name,list(companies));
+    if(group.members.length<=PIN_GROUP)pins.push(...group.members);else crowds.push({...group.members[0],fixed:true,members:group.members});
+  }
+  for(const pin of AtlasCore.spreadPoints([...crowds,...pins],40)){
+    if(pin.members){
+      const companies=pin.members.map(m=>m.company),bounds=L.latLngBounds(pin.members.map(m=>[m.lat,m.lng]));
+      const together=bounds.getNorthEast().equals(bounds.getSouthWest())||state.map.getZoom()>=state.map.getMaxZoom();
+      add(pin,badge(companies.length),`${companies.length} companies: ${companies.slice(0,3).map(x=>x.name).join(', ')}…`,
+        together&&list(companies),together?null:()=>state.map.fitBounds(bounds,{padding:[60,60],maxZoom:state.map.getMaxZoom()}));
       continue;
     }
-    const bounds=L.latLngBounds(group.members.map(m=>[m.lat,m.lng]));
-    const together=bounds.getNorthEast().equals(bounds.getSouthWest())||state.map.getZoom()>=state.map.getMaxZoom();
-    add(main,badge(companies.length),`${companies.length} companies: ${companies.slice(0,3).map(x=>x.name).join(', ')}${companies.length>3?'…':''}`,
-      together&&list(companies),together?null:()=>state.map.fitBounds(bounds,{padding:[60,60],maxZoom:state.map.getMaxZoom()}));
+    const c=pin.company,spot=[pin.lat,pin.lng],shown=state.map.layerPointToLatLng([pin.x,pin.y]);
+    if(state.map.latLngToLayerPoint(spot).distanceTo([pin.x,pin.y])>10){
+      L.polyline([spot,shown],{color:'#1d2421',weight:1.5,interactive:false}).addTo(state.markers);
+      L.circleMarker(spot,{radius:3,color:'#1d2421',fillColor:'#1d2421',fillOpacity:1,interactive:false}).addTo(state.markers);
+    }
+    const inner=c.logo?`<img src="./${html(c.logo)}" alt="" />`:html(c.name[0]);
+    add(shown,L.divIcon({className:'',html:`<div class="company-pin">${inner}</div>`,iconSize:[36,36]}),c.name,list([c]));
   }
 }
 function renderSketchMap(){

@@ -188,6 +188,14 @@ class Site(unittest.TestCase):
         page.click('#closeCompany')
         page.select_option('#citySelect', '')
         self.assertFalse(page.evaluate(streets))
+        # Small groups are separate pins, never a number.
+        for query in ('?city=Edmonton&topic=Agents', '?city=Edmonton&topic=Computer%20vision', '?city=Vancouver&topic=Agents'):
+            small = self.open(query)
+            self.assertEqual(small.locator('.atlas-pin').count(), 0, query)
+            self.assertTrue(small.evaluate('''() => { const m = document.querySelector('#map').getBoundingClientRect();
+                return [...document.querySelectorAll('.company-pin')].every(e => { const p = e.getBoundingClientRect();
+                    return p.left >= m.left && p.right <= m.right && p.top >= m.top && p.bottom <= m.bottom; }); }'''), query)
+            self.assertEqual(small.locator('.company-pin').count() + small.locator('#mapCaption button').count(), self.count(small))
         toronto = self.open('?province=ON&city=Toronto')
         self.assertIn('Waabi', toronto.inner_text('#mapCaption'))
         self.assertEqual(self.errors, [])
