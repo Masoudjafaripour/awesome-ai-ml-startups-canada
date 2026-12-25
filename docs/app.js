@@ -12,7 +12,7 @@ const FIELD_COLOURS={'LLMs & Agents':'#5b3fa8','Robotics':'#b3401f','Computer Vi
 const PAGE=24;
 const SIZES=['1–10','11–50','51–200','201–500','501–1,000','1,000+'];
 const sizeRank=c=>c.size?SIZES.indexOf(c.size.range):-1;
-const sizeText=c=>c.size?`${c.size.range} people`:'Size unknown';
+const sizeText=c=>c.size?`${c.size.range} people${c.size.type.startsWith('estimate')?' (est.)':''}`:'Size unknown';
 const SOURCE_LABELS={'government listing':'Gov. sourced','official company website':'Company sourced','municipal business directory':'Municipal sourced','news report':'Media sourced'};
 const SUPPORT_LABELS={identity:'identity',location:'location',ai_activity:'AI activity'};
 const TOPICS=['LLM','Agents','Robotics','Computer vision','Generative AI','Healthcare','Automation','Geospatial'];
@@ -203,8 +203,8 @@ function renderSketchMap(){
   }
 }
 function exportCSV(){
-  const fields=['name','city','province','category','description','company_size','website','source_url','last_checked'];
-  const csv=[fields.join(','),...state.filtered.map(c=>[c.name,c.city,c.province,c.category,c.description,c.size?.range,c.website,c.evidence?.[0]?.url,c.last_checked].map(AtlasCore.csvCell).join(','))].join('\r\n');
+  const fields=['name','city','province','category','description','company_size','company_size_source','website','source_url','last_checked'];
+  const csv=[fields.join(','),...state.filtered.map(c=>[c.name,c.city,c.province,c.category,c.description,c.size?.range,c.size?.type,c.website,c.evidence?.[0]?.url,c.last_checked].map(AtlasCore.csvCell).join(','))].join('\r\n');
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF',csv],{type:'text/csv;charset=utf-8'}));a.download='canadian-ai-atlas-filtered.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
 }
 async function suggest(e){

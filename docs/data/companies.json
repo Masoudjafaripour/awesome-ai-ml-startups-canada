@@ -16,7 +16,12 @@
       "Analytics"
     ],
     "description": "AI platform that detects manufacturing defects early.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://builtin.com/company/acerta",
+      "type": "estimate from Built In",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://acerta.ai/",
     "careers": "https://acerta.ai/careers/",
     "github": null,
@@ -54,7 +59,12 @@
       "Training"
     ],
     "description": "AI agents for pharmaceutical commercial engagement and professional training.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://builtintoronto.com/company/acto",
+      "type": "estimate from Built In",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://acto.com/",
     "careers": null,
     "github": null,
@@ -92,7 +102,12 @@
       "Monitoring"
     ],
     "description": "Ambient sensing and AI for smart homes.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://builtin.com/company/aerial-technologies",
+      "type": "estimate from Built In",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://aerial.ai/",
     "careers": "https://aerial.ai/careers",
     "github": null,
@@ -176,7 +191,12 @@
       "Forecasting"
     ],
     "description": "Predictive and agentic AI for complex operations.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://prospeo.io/c/airudi-email-format",
+      "type": "estimate from Prospeo",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://airudi.com/",
     "careers": null,
     "github": null,
@@ -338,7 +358,12 @@
       "Automation"
     ],
     "description": "AI for oil and gas operations, aimed at higher production with lower costs and emissions.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/ambyint/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.ambyint.com/",
     "careers": null,
     "github": null,
@@ -462,7 +487,12 @@
       "Emissions"
     ],
     "description": "Uses data and AI to help energy producers manage methane emissions.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/arolytics/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.arolytics.com/",
     "careers": null,
     "github": null,
@@ -500,7 +530,12 @@
       "Documents"
     ],
     "description": "AI agents and workflow tools for financial services operations.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/arteria-ai/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.arteria.ai/",
     "careers": "https://www.arteria.ai/careers",
     "github": null,
@@ -538,7 +573,12 @@
       "Testing"
     ],
     "description": "AI agents that test games, play alongside people and coach new players.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://gamesbeat.com/artificial-agency-raises-16m-to-bring-ai-powered-behavior-to-games/",
+      "type": "estimate from GamesBeat, 2024",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.artificial.agency/",
     "careers": "https://www.artificial.agency/careers",
     "github": null,
@@ -627,7 +667,12 @@
       "Deployment"
     ],
     "description": "Platform for building and managing camera-based industrial AI applications.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.zoominfo.com/c/awakedata-labs/464353789",
+      "type": "estimate from ZoomInfo",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://awakedata.com/",
     "careers": null,
     "github": null,
@@ -665,7 +710,12 @@
       "Process control"
     ],
     "description": "AI-based production optimization for industrial manufacturing.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://builtin.com/company/basetwo-ai",
+      "type": "estimate from Built In",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.basetwo.ai/",
     "careers": null,
     "github": null,
@@ -840,7 +890,12 @@
       "Grid"
     ],
     "description": "AI that optimizes electricity grids, renewable energy and electric transport.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://builtin.com/company/bluwave-ai",
+      "type": "estimate from Built In",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.bluwave-ai.com/",
     "careers": "https://www.bluwave-ai.com/careers",
     "github": null,
@@ -929,7 +984,12 @@
       "Privacy"
     ],
     "description": "Privacy-focused AI video analytics for physical spaces.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://builtin.com/company/c2ro",
+      "type": "estimate from Built In",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://c2ro.com/",
     "careers": null,
     "github": null,
@@ -1005,7 +1065,12 @@
       "Automation"
     ],
     "description": "AI infrastructure for financial workflows and decisions.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://builtin.com/company/charli-ai",
+      "type": "estimate from Built In",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://charliai.com/",
     "careers": null,
     "github": null,
@@ -1043,7 +1108,12 @@
       "Monitoring"
     ],
     "description": "AI agents that monitor business data and explain what changed.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/chata/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://chata.ai/",
     "careers": null,
     "github": null,
@@ -1089,7 +1159,12 @@
       "Healthcare"
     ],
     "description": "AI-assisted software for cardiovascular imaging and diagnosis.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://builtin.com/company/circle-cardiovascular-imaging/teams",
+      "type": "estimate from Built In",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.circlecvi.com/",
     "careers": "https://www.circlecvi.com/careers",
     "github": null,
@@ -1127,7 +1202,12 @@
       "Mapping"
     ],
     "description": "AI-supported identification and mapping of electrical circuits.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://prospeo.io/c/circuitiq",
+      "type": "estimate from Prospeo",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.circuitiq.com/",
     "careers": null,
     "github": null,
@@ -1165,7 +1245,12 @@
       "Data"
     ],
     "description": "AI that finds upcoming public infrastructure projects for suppliers.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://builtintoronto.com/company/citylitics",
+      "type": "estimate from Built In",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://citylitics.com/",
     "careers": "https://citylitics.com/careers/",
     "github": null,
@@ -1340,7 +1425,12 @@
       "Supply chain"
     ],
     "description": "AI automation for sales orders, quotes and invoices.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/conexiom/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://conexiom.com/",
     "careers": "https://conexiom.com/careers/",
     "github": null,
@@ -1378,7 +1468,12 @@
       "Recommendations"
     ],
     "description": "AI search and recommendations for commerce, service and workplaces.",
-    "size": null,
+    "size": {
+      "range": "501–1,000",
+      "url": "https://d1io3yog0oux5.cloudfront.net/_d16f6b9af3c7207d855011adaabff88f/coveo/db/1923/18641/file/MSR_FY2026.pdf",
+      "type": "company report",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.coveo.com/en",
     "careers": "https://www.coveo.com/en/company/careers",
     "github": null,
@@ -1502,7 +1597,12 @@
       "Data"
     ],
     "description": "AI that extracts and checks data from invoices, claims and forms.",
-    "size": null,
+    "size": {
+      "range": "1–10",
+      "url": "https://gust.com/companies/deeppixel",
+      "type": "estimate from Gust",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.deeppixel.ai/",
     "careers": null,
     "github": null,
@@ -1697,7 +1797,12 @@
       "Earth observation"
     ],
     "description": "Geospatial AI for agriculture, environmental observation and infrastructure.",
-    "size": null,
+    "size": {
+      "range": "201–500",
+      "url": "https://www.reveliolabs.com/companies/earthdaily-analytics/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://earthdaily.com/",
     "careers": null,
     "github": null,
@@ -1816,7 +1921,12 @@
       "Metadata"
     ],
     "description": "Multimodal video understanding, indexing and content workflows.",
-    "size": null,
+    "size": {
+      "range": "1–10",
+      "url": "https://www.zoominfo.com/c/envision/465952947",
+      "type": "estimate from ZoomInfo",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.envision.ai/",
     "careers": null,
     "github": null,
@@ -1948,7 +2058,12 @@
       "Optimization"
     ],
     "description": "Applies AI to freight inspection and border risk screening.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.leadiq.com/c/fiddlehead-technology/5a1d7d25240000240056d269",
+      "type": "estimate from LeadIQ",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.fiddlehead.com/",
     "careers": null,
     "github": null,
@@ -2024,7 +2139,12 @@
       "Automation"
     ],
     "description": "AI-based cyber-threat exposure detection and prioritization.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://builtin.com/company/flare-1",
+      "type": "estimate from Built In",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://flare.io/",
     "careers": null,
     "github": null,
@@ -2062,7 +2182,12 @@
       "Edge AI"
     ],
     "description": "Offline, multilingual speech recognition for voice-controlled devices.",
-    "size": null,
+    "size": {
+      "range": "1–10",
+      "url": "https://builtin.com/company/fluentai",
+      "type": "estimate from Built In",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://fluent.ai/",
     "careers": "https://fluent.ai/careers/",
     "github": null,
@@ -2138,7 +2263,12 @@
       "Modelling"
     ],
     "description": "AI tools for logging drill core and modelling mineral resources.",
-    "size": null,
+    "size": {
+      "range": "201–500",
+      "url": "https://www.leadiq.com/c/geologicai/64a5bd3e7ac442532091af30",
+      "type": "estimate from LeadIQ",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.geologicai.com/",
     "careers": null,
     "github": null,
@@ -2176,7 +2306,12 @@
       "Quality control"
     ],
     "description": "Sensors and AI software for concrete testing and quality control.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://builtin.com/company/giatec-scientific-inc",
+      "type": "estimate from Built In",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.giatecscientific.com/",
     "careers": "https://www.giatecscientific.com/careers/",
     "github": null,
@@ -2333,7 +2468,12 @@
       "Manufacturing"
     ],
     "description": "AI assistant platform for automotive, mobility and manufacturing applications.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.zoominfo.com/c/inago/354251379",
+      "type": "estimate from ZoomInfo",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.inago.com/",
     "careers": null,
     "github": null,
@@ -2371,7 +2511,12 @@
       "Autonomy"
     ],
     "description": "Generative simulation of realistic traffic agents for autonomous vehicle development.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://builtinvancouver.org/company/inverted-ai",
+      "type": "estimate from Built In",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.inverted.ai/",
     "careers": null,
     "github": "https://github.com/inverted-ai",
@@ -2461,7 +2606,12 @@
       "Market intelligence"
     ],
     "description": "Competitive intelligence platform with AI agents for sales teams.",
-    "size": null,
+    "size": {
+      "range": "201–500",
+      "url": "https://pitchbook.com/profiles/company/114790-51",
+      "type": "estimate from PitchBook",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://klue.com/",
     "careers": "https://klue.com/careers",
     "github": null,
@@ -2499,7 +2649,12 @@
       "Creative tools"
     ],
     "description": "Music creation platform known for AI audio mastering.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://bouncewatch.com/company/landr",
+      "type": "estimate from BounceWatch",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.landr.com/",
     "careers": "https://www.landr.com/careers",
     "github": null,
@@ -2537,7 +2692,12 @@
       "Consulting"
     ],
     "description": "Builds and deploys AI systems for enterprise, defence and government.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.zoominfo.com/c/lemayai/411728244",
+      "type": "estimate from ZoomInfo",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.lemay.ai/",
     "careers": null,
     "github": null,
@@ -2575,7 +2735,12 @@
       "Automation"
     ],
     "description": "AI medical scribe and clinic assistant for charting and booking.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://growjo.com/company/Mikata_Health",
+      "type": "estimate from Growjo",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://mikatahealth.com/",
     "careers": "https://mikatahealth.com/careers/",
     "github": null,
@@ -2613,7 +2778,12 @@
       "Agriculture"
     ],
     "description": "Optimizes dairy logistics, scheduling and supply chain decisions.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/milk-moovement/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://milkmoovement.com/",
     "careers": null,
     "github": null,
@@ -2694,7 +2864,12 @@
       "Analytics"
     ],
     "description": "Data and AI tools that make mining more efficient.",
-    "size": null,
+    "size": {
+      "range": "201–500",
+      "url": "https://builtin.com/company/minesense-technologies-ltd",
+      "type": "estimate from Built In",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://minesense.com/",
     "careers": null,
     "github": null,
@@ -2775,7 +2950,12 @@
       "Creative tools"
     ],
     "description": "Prompt-driven multimedia generation supported by Canadian compute.",
-    "size": null,
+    "size": {
+      "range": "1–10",
+      "url": "https://prospeo.io/c/moonlite-media-revenue",
+      "type": "estimate from Prospeo",
+      "checked_on": "2026-12-24"
+    },
     "website": null,
     "careers": null,
     "github": null,
@@ -2813,7 +2993,12 @@
       "Consulting"
     ],
     "description": "Designs, builds and deploys applied AI and data solutions.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://builtin.com/company/moov-ai",
+      "type": "estimate from Built In",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://moov.ai/en",
     "careers": "https://moov.ai/en/careers",
     "github": null,
@@ -2894,7 +3079,12 @@
       "Risk management"
     ],
     "description": "AI-powered monitoring for cyber risk and compliance.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://pitchbook.com/profiles/company/697234-06",
+      "type": "estimate from PitchBook",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.mycroft.io/",
     "careers": null,
     "github": null,
@@ -2932,7 +3122,12 @@
       "Healthcare"
     ],
     "description": "AI-supported blood testing that assesses the risk of aggressive prostate cancer.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.zoominfo.com/c/nanostics/458777566",
+      "type": "estimate from ZoomInfo",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.nanosticsdx.com/",
     "careers": null,
     "github": null,
@@ -3013,7 +3208,12 @@
       "Digital twins"
     ],
     "description": "Digital twins and predictive AI for mining and manufacturing.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/ntwist/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://ntwist.com/",
     "careers": null,
     "github": null,
@@ -3145,7 +3345,12 @@
       "Pharma"
     ],
     "description": "AI platform for monitoring clinical trials in animal pharmaceutical research.",
-    "size": null,
+    "size": {
+      "range": "1–10",
+      "url": "https://leadiq.com/c/onecup-ai/5ff8a629b31988eee1c4517f",
+      "type": "estimate from LeadIQ",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://onekind.ai/",
     "careers": null,
     "github": null,
@@ -3310,7 +3515,12 @@
       "Quality control"
     ],
     "description": "Hyperspectral imaging and AI that find foreign material in food processing.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.zoominfo.com/c/pp-optica/85377992",
+      "type": "estimate from ZoomInfo",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://ppo.ca/",
     "careers": "https://ppo.ca/careers",
     "github": null,
@@ -3348,7 +3558,12 @@
       "Forecasting"
     ],
     "description": "Battery storage systems with AI-based grid forecasting.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://pitchbook.com/profiles/company/222430-78",
+      "type": "estimate from PitchBook",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://peakpowerenergy.com/",
     "careers": null,
     "github": null,
@@ -3440,7 +3655,12 @@
       "Automation"
     ],
     "description": "Procurement software with automated purchasing workflows.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/procurify/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.procurify.com/",
     "careers": null,
     "github": null,
@@ -3564,7 +3784,12 @@
       "Data monitoring"
     ],
     "description": "AI risk analyst that continuously monitors organizations' data.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.reveliolabs.com/companies/qohash/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://qohash.com/",
     "careers": null,
     "github": null,
@@ -3645,7 +3870,12 @@
       "Optimization"
     ],
     "description": "AI tools for automating and optimizing land-based fish farming.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.zoominfo.com/c/reeldata/469794287",
+      "type": "estimate from ZoomInfo",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.reeldata.ai/",
     "careers": null,
     "github": null,
@@ -3820,7 +4050,12 @@
       "Optimization"
     ],
     "description": "Uses reinforcement learning to tune industrial control systems.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.zoominfo.com/c/rl-core-technologies/1208111849",
+      "type": "estimate from ZoomInfo",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://rlcore.ai/",
     "careers": null,
     "github": null,
@@ -3896,7 +4131,12 @@
       "Analytics"
     ],
     "description": "AI sales forecasting and analytics for Salesforce users.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://leadiq.com/c/saleschoice/5a1da6392300005a00995356",
+      "type": "estimate from LeadIQ",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.saleschoice.com/",
     "careers": null,
     "github": null,
@@ -3934,7 +4174,12 @@
       "Risk"
     ],
     "description": "Detects and verifies emerging events in real time for security teams.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://leadiq.com/c/samdesk/5a1dce7c2300005b00d5c005",
+      "type": "estimate from LeadIQ",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.samdesk.io/",
     "careers": "https://www.samdesk.io/careers",
     "github": null,
@@ -4066,7 +4311,12 @@
       "Search"
     ],
     "description": "AI product discovery and browsing tools for online stores.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://growjo.com/company/ScopeMedia",
+      "type": "estimate from Growjo",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://scopemedia.com/",
     "careers": null,
     "github": null,
@@ -4112,7 +4362,12 @@
       "Monitoring"
     ],
     "description": "AI wildfire detection and monitoring using high-resolution cameras.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://betakit.com/?p=409230",
+      "type": "estimate from BetaKit",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://sensenet.ai/",
     "careers": null,
     "github": null,
@@ -4150,7 +4405,12 @@
       "Documents"
     ],
     "description": "AI review of medical records for insurance claims.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://www.gov.nl.ca/releases/2025/iet-en/0708n01/",
+      "type": "government news release",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://siftmed.ca/",
     "careers": null,
     "github": null,
@@ -4231,7 +4491,12 @@
       "Security"
     ],
     "description": "Cloud-based video intelligence connecting cameras and business operations.",
-    "size": null,
+    "size": {
+      "range": "201–500",
+      "url": "https://www.builtinchicago.org/company/solink",
+      "type": "estimate from Built In",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://solink.com/",
     "careers": "https://solink.com/careers/",
     "github": null,
@@ -4269,7 +4534,12 @@
       "Automation"
     ],
     "description": "AI orchestration platform for health-system scheduling, triage and billing.",
-    "size": null,
+    "size": {
+      "range": "201–500",
+      "url": "https://builtin.com/company/petalmd",
+      "type": "estimate from Built In",
+      "checked_on": "2026-12-24"
+    },
     "website": "http://www.petal-health.com/en/",
     "careers": null,
     "github": null,
@@ -4307,7 +4577,12 @@
       "Operations"
     ],
     "description": "AI for public transit agencies, aimed at service efficiency, accessibility and rider experience.",
-    "size": null,
+    "size": {
+      "range": "201–500",
+      "url": "https://builtin.com/company/spare-0",
+      "type": "estimate from Built In",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://spare.com/",
     "careers": null,
     "github": null,
@@ -4439,7 +4714,12 @@
       "Crop insurance"
     ],
     "description": "AI-assisted visual crop and agricultural field observations.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.zoominfo.com/c/super-geoai-technology/557917153",
+      "type": "estimate from ZoomInfo",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://sga.ai/",
     "careers": null,
     "github": null,
@@ -4477,7 +4757,12 @@
       "Clinical workflow"
     ],
     "description": "AI for wound care, supporting clinical accuracy and workflow efficiency.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://builtin.com/company/swift-medical",
+      "type": "estimate from Built In",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://swiftmedical.com/",
     "careers": null,
     "github": null,
@@ -4553,7 +4838,12 @@
       "Forecasting"
     ],
     "description": "Predicts crash, injury and cost outcomes from accident images for insurance claims.",
-    "size": null,
+    "size": {
+      "range": "1–10",
+      "url": "https://growjo.com/company/Talem_Health_Analytics",
+      "type": "estimate from Growjo",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.talem.ai/",
     "careers": null,
     "github": null,
@@ -4667,7 +4957,12 @@
       "ML"
     ],
     "description": "Combines green chemistry and machine learning for sustainable agriculture.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.reveliolabs.com/companies/terramera/employees",
+      "type": "estimate from Revelio Labs",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.terramera.com/",
     "careers": "https://www.terramera.com/careers",
     "github": null,
@@ -4705,7 +5000,12 @@
       "Motion planning"
     ],
     "description": "Autonomous robotic welding using 3D vision and AI-driven motion planning.",
-    "size": null,
+    "size": {
+      "range": "1–10",
+      "url": "https://app.fundz.net/companies/tetragen-robotics",
+      "type": "estimate from Fundz",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.tetragen.ai/",
     "careers": null,
     "github": null,
@@ -4837,7 +5137,12 @@
       "Personalization"
     ],
     "description": "Retail software with AI-assisted customer insights and employee workflows.",
-    "size": null,
+    "size": {
+      "range": "201–500",
+      "url": "https://app.welcometothejungle.com/jobs/iotvEl-G",
+      "type": "estimate from Welcome to the Jungle",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.tulip.com/",
     "careers": null,
     "github": null,
@@ -4956,7 +5261,12 @@
       "Automation"
     ],
     "description": "AI assistants for marketing and customer communication workflows.",
-    "size": null,
+    "size": {
+      "range": "501–1,000",
+      "url": "https://builtin.com/company/vendasta/teams",
+      "type": "estimate from Built In",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.vendasta.com/",
     "careers": null,
     "github": null,
@@ -4994,7 +5304,12 @@
       "Consulting"
     ],
     "description": "Develops custom AI and data solutions for organizations.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://www.appsruntheworld.com/customers-database/customers/view/videns-analytics-canada",
+      "type": "estimate from Apps Run The World",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://www.videns.ai/",
     "careers": null,
     "github": null,
@@ -5032,7 +5347,12 @@
       "Animation"
     ],
     "description": "Generative AI that puts people and characters into videos.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://builtintoronto.com/company/viggle",
+      "type": "estimate from Built In",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://viggle.ai/",
     "careers": null,
     "github": null,
@@ -5208,7 +5528,12 @@
       "Biomarkers"
     ],
     "description": "Measures cognitive health by analyzing short samples of speech with AI.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://leadiq.com/c/winterlight-labs/5a1dac622300005c00a1a138",
+      "type": "estimate from LeadIQ",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://winterlightlabs.com/",
     "careers": "https://winterlightlabs.com/careers",
     "github": null,
@@ -5246,7 +5571,12 @@
       "Sensors"
     ],
     "description": "AI-powered weapons detection and security screening for venues.",
-    "size": null,
+    "size": {
+      "range": "51–200",
+      "url": "https://stockanalysis.com/quote/tsx/XTRA/employees/",
+      "type": "estimate from StockAnalysis",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://xtractone.com/",
     "careers": "https://xtractone.com/careers/",
     "github": null,
@@ -5284,7 +5614,12 @@
       "Automation"
     ],
     "description": "AI agents that process large documents such as RFPs and contracts.",
-    "size": null,
+    "size": {
+      "range": "11–50",
+      "url": "https://leadiq.com/c/zetane/5dfce18fe9af50bb745afcda",
+      "type": "estimate from LeadIQ",
+      "checked_on": "2026-12-24"
+    },
     "website": "https://zetane.com/",
     "careers": null,
     "github": null,

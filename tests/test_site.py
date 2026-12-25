@@ -139,6 +139,10 @@ class Site(unittest.TestCase):
         page.select_option('#sortSelect', 'size')
         self.assertIn('1,000+ people', page.locator('.size').first.inner_text())
 
+    def test_estimated_size_is_labelled(self):
+        page = self.open('?q=Acerta')
+        self.assertEqual(page.locator('.size').first.inner_text(), '11–50 people (est.)')
+
     def test_marker_filters_to_city(self):
         page = self.open('?province=YT')
         page.select_option('#provinceSelect', '')
