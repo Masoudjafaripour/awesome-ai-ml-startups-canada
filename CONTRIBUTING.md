@@ -1,13 +1,77 @@
-# Contributing companies and corrections
+# Contributing
 
-We include AI-focused companies, teams and startups with demonstrated Canadian operations, including Indigenous-led and Northern initiatives. An office address is not required if a credible source places the company in the Canadian city. **Companies are not required to be venture backed, reach a follower threshold, or be currently hiring.**
+## What belongs here
 
-1. Confirm the company independently; prefer a first-party company page or government source.
-2. Check its Canadian city and province. Do **not** assign office addresses or precise coordinates without explicit evidence. Use approximate city centroids for the map.
-3. Summarize the product/technology in your own words (one sentence). Tag only evidenced AI fields.
-4. Open every source yourself. For each one, set `supports` to only what the page actually states: `identity`, `location`, `ai_activity`. All three must be covered. Leave unknown links unset.
-5. Check for renamed, acquired, or duplicate companies. The automated validation cannot discover corporate ownership changes.
-6. Add via `python3 scripts/add_company.py data/your_company.json`, then run `python3 scripts/validate_data.py`.
-7. Open a pull request or issue explaining any uncertain information. For corrections or removals, cite the current source and update the record.
+Companies and teams that work in Canada and clearly build or apply AI. They don't need venture funding, a minimum size or open jobs.
 
-**Data-usage boundaries:** Do not bulk-import proprietary directory records, ignore robots/terms of service, or copy third-party descriptions verbatim. Search results are *candidates*, not validated facts.
+## Add a company
+
+1. Copy `data/reviewed_example.json` and fill it in from pages you have opened yourself.
+2. For each source, set `supports` to only what that page states: `identity`, `location`, `ai_activity`. All three must be covered.
+3. Write one sentence in your own words. Use city-centre coordinates, not an office address.
+4. Check, publish and update the README:
+
+```bash
+python3 scripts/add_company.py data/your_company.json --dry-run
+python3 scripts/add_company.py data/your_company.json
+python3 scripts/build_readme.py
+```
+
+5. Open a pull request and mention anything you are unsure about.
+
+For a correction, edit `docs/data/companies.json`, cite the source, and run `build_readme.py`. To ask for a company or logo to be removed, open an issue.
+
+Please don't copy descriptions or import other directories in bulk. Use them only for names to look up.
+
+## Data format
+
+`docs/data/companies.json` is the source of truth. `validate_data.py` lists the allowed categories and source types. Optional fields:
+
+| Field | Use |
+|---|---|
+| `legal_name` | The name as written in the source |
+| `municipality` | The larger city for places such as Scarborough or Dartmouth |
+| `website`, `careers`, `github` | Official links only |
+| `logo` | `logos/<id>.png`, stored in `docs/logos/` |
+| `review_note` | A known doubt, shown on the site |
+
+## Find new companies
+
+`discover.py` plans searches for Canadian places using [GeoNames](https://www.geonames.org/) (CC BY 4.0), largest first, with every region taking a turn. Without `--live` it only writes a plan.
+
+```bash
+python3 scripts/discover.py --all-cities --max-queries 40
+
+export BRAVE_SEARCH_API_KEY='YOUR_KEY'   # billed by your Brave plan
+python3 scripts/discover.py --all-cities --max-queries 40 --live
+```
+
+- Repeat the same command to continue where it stopped.
+- `--max-queries` caps searches per run. A search can use up to three requests if the service is failing.
+- `--province QC` limits the region; `--min-population 0` includes every place.
+- Results go to `data/candidates.jsonl`. They are leads to check, not facts.
+
+## Run the tests
+
+```bash
+python3 scripts/validate_data.py
+python3 scripts/build_readme.py --check
+python3 -m unittest tests.test_data tests.test_discover
+node --test tests/core.test.js
+
+pip install playwright && playwright install chromium
+python3 -m unittest tests.test_site
+
+python3 scripts/check_links.py   # needs internet
+```
+
+## Layout
+
+| Path | Contents |
+|---|---|
+| `docs/` | The website, published with GitHub Pages |
+| `docs/data/` | Companies and province outlines |
+| `scripts/` | Data, discovery and README tools |
+| `tests/` | Python, JavaScript and browser tests |
+
+`scripts/seed_data.py` is a record of the first import and never changes published data.

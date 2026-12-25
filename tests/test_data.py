@@ -9,6 +9,7 @@ from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import add_company
+import build_readme
 import common
 from validate_data import validate, warnings
 
@@ -76,6 +77,24 @@ class Identity(unittest.TestCase):
 
     def test_canonical_url(self):
         self.assertEqual(common.canonical_url('https://www.a.ca/x/?utm_source=q&b=1#top'), 'a.ca/x?b=1')
+
+
+class Readme(unittest.TestCase):
+    def test_anchor_matches_github(self):
+        self.assertEqual(build_readme.anchor("St. John's"), 'st-johns')
+        self.assertEqual(build_readme.anchor('Québec City'), 'québec-city')
+
+    def test_lists_every_company_once(self):
+        rows = common.load_companies()
+        text = build_readme.render(rows)
+        for c in rows:
+            self.assertEqual(text.count(f'| {build_readme.link(c)} |'), 1, c['name'])
+
+    def test_rebuilding_is_stable(self):
+        text = f'a\n{build_readme.START}\nold\n{build_readme.END}\nb'
+        once = build_readme.build(text, [record()])
+        self.assertEqual(build_readme.build(once, [record()]), once)
+        self.assertNotIn('old', once)
 
 
 class AddCompany(unittest.TestCase):

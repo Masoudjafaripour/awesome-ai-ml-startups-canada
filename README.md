@@ -1,131 +1,217 @@
-# Canadian AI Atlas 🇨🇦
+# Canadian AI Atlas
 
-**An independent, source-backed explorer of AI companies across Canada.**
+AI and machine learning companies across Canada, each linked to a source.
 
-> **Status (December 24, 2026):** functional MVP with **130 sourced organizations in 30 cities and communities across all 13 Canadian provinces and territories**. This is a *starter dataset*, not an exhaustive census of the Canadian AI industry. Entries include startups, scaleups, and AI-focused teams; inclusion is not an endorsement or a claim that an employer is hiring.
+**[Explore them on the map](https://masoudjafaripour.github.io/awesome-ai-ml-startups-canada/)**
 
-### Features
+[![Moraine Lake at sunrise, Alberta](docs/images/moraine-lake-1100.jpg)](https://masoudjafaripour.github.io/awesome-ai-ml-startups-canada/)
 
-- Responsive directory with search, province/territory + city + AI specialization filters
-- Interactive map (Leaflet + Natural Earth province outlines, both served from this repository); click a province or marker to filter. Counts are per city, not exact offices
-- Company detail panels showing each source, its check date, and whether it supports identity, location or AI activity
-- Accent-insensitive search, and shareable links for filters and companies (`?province=QC`, `?company=waabi`)
-- Saved favorites in your own browser; CSV export of filtered results
-- Structured suggestion form that produces reviewable JSON, with no backend or silent publishing
-- Reproducible geography / web-discovery pipeline using GeoNames + optional Brave Search API
-- Python validation and manual-review-only publishing; no dependency or build step for the site
-- GitHub Pages ready
+A company is listed when a source shows who it is, where it works and what it does with AI. The list is still growing, and being absent says nothing about a company. Details can go out of date, so [corrections and additions](CONTRIBUTING.md) are welcome.
 
-## Run locally
+## Companies by city
+
+<!-- companies:start -->
+**130 companies in 30 cities and communities, across 13 provinces and territories.**
+
+[Toronto](#toronto) (36) · [Vancouver](#vancouver) (18) · [Montréal](#montréal) (16) · [Calgary](#calgary) (7) · [Edmonton](#edmonton) (6) · [Kitchener](#kitchener) (5) · [Ottawa](#ottawa) (5) · [Québec City](#québec-city) (5) · [Waterloo](#waterloo) (4) · [More communities](#more-communities) (28)
+
+### Toronto
+
+| Company | Field | What it does |
+|---|---|---|
+| [ACTO](https://acto.com/) | Healthcare & Bio | AI agents for pharmaceutical commercial engagement and professional training. |
+| [Alexi](https://www.alexi.com/) | Enterprise AI | AI platform for legal research, drafting and analysis at law firms. |
+| [Alpine Pacific Trading](https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html) | Enterprise AI | Automates construction-related business workflows using conversational interfaces. |
+| [Armilla AI](https://www.armilla.ai/) | Fintech | Liability insurance for companies that build and deploy AI. |
+| [Arteria AI](https://www.arteria.ai/) | Fintech | AI agents and workflow tools for financial services operations. |
+| [BenchSci](https://www.benchsci.com/) | Healthcare & Bio | AI research environment that helps preclinical scientists reason across published evidence. |
+| [Blue J](https://www.bluej.com/) | Enterprise AI | AI research platform that answers tax questions for professionals. |
+| [BlueDot](https://bluedot.global/) | Healthcare & Bio | Combines AI and public-health expertise to track infectious disease threats. |
+| [Citylitics](https://citylitics.com/) | Enterprise AI | AI that finds upcoming public infrastructure projects for suppliers. |
+| [Clearline](https://www.useclearline.com/) | Enterprise AI | AI-native customer management software for car dealerships. |
+| [Cohere](https://cohere.com/) | LLMs & Agents | Enterprise foundation models, retrieval and agentic applications. |
+| [Daisy Intelligence](https://daisyintelligence.com/) | Enterprise AI | Explainable AI decisions for retail merchandising and insurance risk. |
+| [Deep Genomics](https://www.deepgenomics.com/) | Healthcare & Bio | Uses AI and a biological foundation model to discover genetic medicines. |
+| [DeepPixel](https://www.deeppixel.ai/) | Enterprise AI | AI that extracts and checks data from invoices, claims and forms. |
+| [Diligen](https://www.diligen.com/) | Enterprise AI | Machine learning software for reviewing legal contracts. |
+| [Discovery Loft](https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html) | Mobility & Transport | AI vehicle inspections through its PAVE project. |
+| [Ecopia AI](https://www.ecopiatech.com/) | Geospatial | AI-generated high-definition 2D and 3D vector maps and elevation products. |
+| [HandyMetrics](https://www.handymetrics.com/) | Healthcare & Bio | Clinical safety analytics and hand-hygiene monitoring. |
+| [iNAGO](https://www.inago.com/) | LLMs & Agents | AI assistant platform for automotive, mobility and manufacturing applications. |
+| [Mycroft Technologies](https://www.mycroft.io/) | Cybersecurity | AI-powered monitoring for cyber risk and compliance. |
+| [NuraLogix](https://nuralogix.ai/) | Healthcare & Bio | Estimates health and wellness indicators from short face videos using AI. |
+| [OneCup AI](https://onekind.ai/) | Healthcare & Bio | AI platform for monitoring clinical trials in animal pharmaceutical research. |
+| [Peak Power](https://peakpowerenergy.com/) | Climate & Energy | Battery storage systems with AI-based grid forecasting. |
+| [ProteinQure](https://www.proteinqure.com/) | Healthcare & Bio | Generative computational design for protein and peptide therapies. |
+| [Provision](https://provision.com/) | Enterprise AI | AI that checks construction drawings, specs and contracts for risks. |
+| [Revolve Surgical](https://www.revolvesurgical.com/) | Healthcare & Bio | Surgical robotics platform with AI-supported data analytics. |
+| [Riskfuel](https://riskfuel.com/) | Fintech | AI models that speed up derivatives pricing and risk calculations. |
+| [SalesChoice](https://www.saleschoice.com/) | Enterprise AI | AI sales forecasting and analytics for Salesforce users. |
+| [Signal 1](https://signal1.ai/) | Healthcare & Bio | Platform for hospitals to manage AI tools and give clinicians real-time patient insights. |
+| [StackAdapt](https://www.stackadapt.com/) | Enterprise AI | AI advertising platform for planning and measuring campaigns. |
+| [Swift Medical](https://swiftmedical.com/) | Healthcare & Bio | AI for wound care, supporting clinical accuracy and workflow efficiency. |
+| [TRIYO](https://triyo.io/) | Fintech | Automates financial-crime and compliance workflows. |
+| [Viggle](https://viggle.ai/) | Media & Creative | Generative AI that puts people and characters into videos. |
+| [Waabi](https://waabi.ai/) | Mobility & Transport | End-to-end physical AI technology for autonomous trucking. |
+| [Winterlight Labs](https://winterlightlabs.com/) | Healthcare & Bio | Measures cognitive health by analyzing short samples of speech with AI. |
+| [Xtract One](https://xtractone.com/) | Computer Vision | AI-powered weapons detection and security screening for venues. |
+
+### Vancouver
+
+| Company | Field | What it does |
+|---|---|---|
+| [Awakedata Labs](https://awakedata.com/) | Industrial AI | Platform for building and managing camera-based industrial AI applications. |
+| [CharliAI](https://charliai.com/) | Fintech | AI infrastructure for financial workflows and decisions. |
+| [Clir Renewables](https://www.clir.eco/) | Climate & Energy | Connects AI assistants to wind, solar and battery storage data. |
+| [Conexiom](https://conexiom.com/) | Enterprise AI | AI automation for sales orders, quotes and invoices. |
+| [EarthDaily Analytics](https://earthdaily.com/) | Geospatial | Geospatial AI for agriculture, environmental observation and infrastructure. |
+| [Fatigue Science](https://fatiguescience.com/) | Mobility & Transport | Predicts worker and driver fatigue using AI and machine learning. |
+| [Inverted AI](https://www.inverted.ai/) | Mobility & Transport | Generative simulation of realistic traffic agents for autonomous vehicle development. |
+| [Klue](https://klue.com/) | Enterprise AI | Competitive intelligence platform with AI agents for sales teams. |
+| [MineSense](https://minesense.com/) | Industrial AI | Data and AI tools that make mining more efficient. |
+| [OnDeck Fisheries AI](https://ondeckai.com/) | Computer Vision | Video and image analysis for fisheries and marine observation. |
+| [Procurify](https://www.procurify.com/) | Enterprise AI | Procurement software with automated purchasing workflows. |
+| [Quandri](https://www.quandri.io/) | Fintech | AI automation for insurance agencies and brokerages. |
+| [Sanctuary AI](https://sanctuary.ai/) | Robotics | Physical AI software and dexterous industrial robotic systems. |
+| [ScopeMedia](https://scopemedia.com/) | Enterprise AI | AI product discovery and browsing tools for online stores. |
+| [Spare Labs](https://spare.com/) | Mobility & Transport | AI for public transit agencies, aimed at service efficiency, accessibility and rider experience. |
+| [Terramera](https://www.terramera.com/) | AgTech | Combines green chemistry and machine learning for sustainable agriculture. |
+| [Variational AI](https://variational.ai/) | Healthcare & Bio | Generative models for small-molecule drug discovery. |
+| [Visier](https://www.visier.com/) | Enterprise AI | People analytics and workforce data platform for enterprise AI. |
+
+### Montréal
+
+| Company | Field | What it does |
+|---|---|---|
+| [Aerial](https://aerial.ai/) | Enterprise AI | Ambient sensing and AI for smart homes. |
+| [Airudi](https://airudi.com/) | Enterprise AI | Predictive and agentic AI for complex operations. |
+| [Botpress](https://botpress.com/) | LLMs & Agents | Platform for building AI agents for customer support. |
+| [C2RO](https://c2ro.com/) | Computer Vision | Privacy-focused AI video analytics for physical spaces. |
+| [Envision AI](https://www.envision.ai/) | Computer Vision | Multimodal video understanding, indexing and content workflows. |
+| [Flare](https://flare.io/) | Cybersecurity | AI-based cyber-threat exposure detection and prioritization. |
+| [Fluent.ai](https://fluent.ai/) | LLMs & Agents | Offline, multilingual speech recognition for voice-controlled devices. |
+| [Haply Robotics](https://www.haply.co/) | Robotics | Haptic devices for robotics, simulation and physical AI. |
+| [Keatext](https://www.keatext.ai/en/) | Enterprise AI | AI text analytics for reviews, surveys and support tickets. |
+| [LANDR](https://www.landr.com/) | Media & Creative | Music creation platform known for AI audio mastering. |
+| [Moov AI](https://moov.ai/en) | Enterprise AI | Designs, builds and deploys applied AI and data solutions. |
+| [Roof AI](https://www.roofai.com/) | LLMs & Agents | AI assistant that helps real estate websites convert visitors. |
+| [Sportlogiq](https://www.sportlogiq.com/) | Computer Vision | Computer vision and machine learning for sports analysis. |
+| [Ubenwa](https://ubenwa.ai/) | Healthcare & Bio | Analyzes infant cries with AI to help detect health problems early. |
+| [Videns](https://www.videns.ai/) | Enterprise AI | Develops custom AI and data solutions for organizations. |
+| [Zetane](https://zetane.com/) | LLMs & Agents | AI agents that process large documents such as RFPs and contracts. |
+
+### Calgary
+
+| Company | Field | What it does |
+|---|---|---|
+| [Ambyint](https://www.ambyint.com/) | Climate & Energy | AI for oil and gas operations, aimed at higher production with lower costs and emissions. |
+| [Arolytics](https://www.arolytics.com/) | Climate & Energy | Uses data and AI to help energy producers manage methane emissions. |
+| [Carbon Chit](https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html) | Climate & Energy | Developing AI that identifies transport modes so people can be paid for emissions reductions. |
+| [chata.ai](https://chata.ai/) | Enterprise AI | AI agents that monitor business data and explain what changed. |
+| [Circle Cardiovascular Imaging](https://www.circlecvi.com/) | Healthcare & Bio | AI-assisted software for cardiovascular imaging and diagnosis. |
+| [GeologicAI](https://www.geologicai.com/) | Industrial AI | AI tools for logging drill core and modelling mineral resources. |
+| [Mikata Health](https://mikatahealth.com/) | Healthcare & Bio | AI medical scribe and clinic assistant for charting and booking. |
+
+### Edmonton
+
+| Company | Field | What it does |
+|---|---|---|
+| [AltaML](https://altaml.com/) | Enterprise AI | Applied AI development and deployment for industry and government. |
+| [Artificial Agency](https://www.artificial.agency/) | Media & Creative | AI agents that test games, play alongside people and coach new players. |
+| [Nanostics](https://www.nanosticsdx.com/) | Healthcare & Bio | AI-supported blood testing that assesses the risk of aggressive prostate cancer. |
+| [NTWIST](https://ntwist.com/) | Industrial AI | Digital twins and predictive AI for mining and manufacturing. |
+| [RL Core Technologies](https://rlcore.ai/) | Industrial AI | Uses reinforcement learning to tune industrial control systems. |
+| [samdesk](https://www.samdesk.io/) | Enterprise AI | Detects and verifies emerging events in real time for security teams. |
+
+### Kitchener
+
+| Company | Field | What it does |
+|---|---|---|
+| [Acerta](https://acerta.ai/) | Industrial AI | AI platform that detects manufacturing defects early. |
+| [Avidbots](https://avidbots.com/) | Robotics | Autonomous floor-cleaning robots for commercial spaces. |
+| [Foqus Technologies](https://foqus.ca/) | Healthcare & Bio | AI that speeds up MRI scans to make medical imaging more accessible. |
+| [Miovision](https://miovision.com/) | Mobility & Transport | Traffic management technology with AI tools for traffic engineers. |
+| [Tulip](https://www.tulip.com/) | Enterprise AI | Retail software with AI-assisted customer insights and employee workflows. |
+
+### Ottawa
+
+| Company | Field | What it does |
+|---|---|---|
+| [BluWave-ai](https://www.bluwave-ai.com/) | Climate & Energy | AI that optimizes electricity grids, renewable energy and electric transport. |
+| [Giatec](https://www.giatecscientific.com/) | Industrial AI | Sensors and AI software for concrete testing and quality control. |
+| [Lemay.ai](https://www.lemay.ai/) | Enterprise AI | Builds and deploys AI systems for enterprise, defence and government. |
+| [MindBridge](https://www.mindbridge.ai/) | Fintech | AI that reviews financial transactions to find risk and errors. |
+| [Solink](https://solink.com/) | Computer Vision | Cloud-based video intelligence connecting cameras and business operations. |
+
+### Québec City
+
+| Company | Field | What it does |
+|---|---|---|
+| [Coveo](https://www.coveo.com/en) | Enterprise AI | AI search and recommendations for commerce, service and workplaces. |
+| [OVA](https://ova.ai/) | Enterprise AI | Immersive training with an AI instructor and real-time field guidance. |
+| [Qohash](https://qohash.com/) | Cybersecurity | AI risk analyst that continuously monitors organizations' data. |
+| [Solutions Petal](http://www.petal-health.com/en/) | Healthcare & Bio | AI orchestration platform for health-system scheduling, triage and billing. |
+| [Vooban](https://vooban.com/) | Enterprise AI | Builds custom AI, data and software systems for businesses. |
+
+### Waterloo
+
+| Company | Field | What it does |
+|---|---|---|
+| [Applied Brain Research](https://www.appliedbrainresearch.com/) | ML Infrastructure | Efficient state space models for speech and on-device AI. |
+| [eSentire](https://www.esentire.com/) | Cybersecurity | Managed threat detection and response supported by AI. |
+| [P&P Optica](https://ppo.ca/) | Computer Vision | Hyperspectral imaging and AI that find foreign material in food processing. |
+| [Scispot](https://www.scispot.com/) | Healthcare & Bio | AI-native operating system for managing biotech lab data. |
+
+### More communities
+
+| City | Company | Field | What it does |
+|---|---|---|---|
+| Burnaby, BC | [Novarc Technologies](https://www.novarctech.com/) | Robotics | Robot welding systems augmented by intelligent control. |
+| North Vancouver, BC | [SenseNet](https://sensenet.ai/) | Computer Vision | AI wildfire detection and monitoring using high-resolution cameras. |
+| Victoria, BC | [Open Ocean Robotics](https://www.openoceanrobotics.com/) | Robotics | Autonomous ocean monitoring with AI-based detection at the edge. |
+| Winnipeg, MB | [Moonlite Media](https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html) | Media & Creative | Prompt-driven multimedia generation supported by Canadian compute. |
+| Winnipeg, MB | [Taiv](https://www.taiv.tv/) | Media & Creative | AI platform that manages TV content and advertising in venues. |
+| Winnipeg, MB | [TetraGen Robotics](https://www.tetragen.ai/) | Robotics | Autonomous robotic welding using 3D vision and AI-driven motion planning. |
+| Fredericton, NB | [Picketa Systems](https://www.picketa.com/) | AgTech | Real-time plant nutrient analysis from leaf scans using pattern-matching AI. |
+| Fredericton, NB | [Remsoft](https://remsoft.com/) | Enterprise AI | Forest planning software using optimization, AI and analytics. |
+| Moncton, NB | [Fiddlehead Technology](https://www.fiddlehead.com/) | Mobility & Transport | Applies AI to freight inspection and border risk screening. |
+| St. John's, NL | [SiftMed](https://siftmed.ca/) | Healthcare & Bio | AI review of medical records for insurance claims. |
+| St. John's, NL | [Telem61](https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html) | Media & Creative | AI-supported coaching and feedback through interactive games. |
+| Dartmouth, NS | [ReelData](https://www.reeldata.ai/) | AgTech | AI tools for automating and optimizing land-based fish farming. |
+| Halifax, NS | [Milk Moovement](https://milkmoovement.com/) | AgTech | Optimizes dairy logistics, scheduling and supply chain decisions. |
+| Sydney, NS | [Talem AI](https://www.talem.ai/) | Fintech | Predicts crash, injury and cost outcomes from accident images for insurance claims. |
+| Inuvik, NT | [EdgeAI Labs](https://edgeailabs.ca/) | ML Infrastructure | Rugged edge computing and AI for Arctic conditions, with field testing in the North. |
+| Iqaluit, NU | [AingA.I. Indigenous Languages Labs](https://www.cbc.ca/news/canada/north/inuit-innovators-ai-inuktitut-1.7618536) | LLMs & Agents | Inuit-led language AI for Inuktitut interpretation and translation. |
+| Ancaster, ON | [Draftaid](https://draftaid.io/) | Industrial AI | Developing a foundation model trained on boundary-representation CAD geometry. |
+| Kingston, ON | [OPTT](https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html) | Healthcare & Bio | AI-assisted digital tools for accessible mental health care. |
+| Mississauga, ON | [Basetwo](https://www.basetwo.ai/) | Industrial AI | AI-based production optimization for industrial manufacturing. |
+| Mississauga, ON | [e-Zinc](https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html) | Climate & Energy | Zinc-based long-duration energy storage, with AI tools to process and explore battery test data. |
+| Mississauga, ON | [MyantX](https://myantx.com/) | Healthcare & Bio | Wearable technology with an AI model for automated cardiac care. |
+| North York, ON | [Technical Consultants and Experts Group](https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html) | Healthcare & Bio | AI medical interpretation, transcription and reporting tools. |
+| Scarborough, ON | [iicontent](https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html) | Enterprise AI | Makes fragmented procurement data easier to search and use. |
+| Sudbury, ON | [CircuitIQ](https://www.circuitiq.com/) | Industrial AI | AI-supported identification and mapping of electrical circuits. |
+| Charlottetown, PE | [Tracktile](https://tracktile.io/) | Industrial AI | AI-assisted production, inventory and forecasting for food manufacturers. |
+| Saskatoon, SK | [Super GeoAI](https://sga.ai/) | AgTech | AI-assisted visual crop and agricultural field observations. |
+| Saskatoon, SK | [Vendasta](https://www.vendasta.com/) | Enterprise AI | AI assistants for marketing and customer communication workflows. |
+| Whitehorse, YT | [Fireweed AI](https://www.fireweedai.ca/) | ML Infrastructure | Governance-first AI infrastructure for sovereignty-sensitive organizations. |
+<!-- companies:end -->
+
+## Contributing
+
+[Open an issue](https://github.com/Masoudjafaripour/awesome-ai-ml-startups-canada/issues/new) with the company's name, city and website, or see [CONTRIBUTING.md](CONTRIBUTING.md) to add it yourself. The tables above are generated, so please don't edit them by hand.
+
+To run the site locally:
 
 ```bash
-# From the repository root:
-python3 -m http.server 8000 -d docs
-# Open http://localhost:8000/
+python3 -m http.server 8000 -d docs   # then open http://localhost:8000
 ```
 
-Requires only a modern browser. No map tiles, API key or CDN scripts are used; only the web fonts load from Google, with system fonts as the fallback. **Do not double-click `index.html`** because browsers restrict `fetch()` on `file://` URLs.
+## Sources and credits
 
-## Deploy to GitHub Pages
+- **Companies:** the [Government of Canada AI Compute Access Fund list](https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html), company websites and news reports. Each record in [companies.json](docs/data/companies.json) has its own links.
+- **Leads:** [canadian-ai-companies](https://github.com/xiaoganghan/canadian-ai-companies) and [awesome-machine-learning-startups](https://github.com/gmberton/awesome-machine-learning-startups) suggested company names to look up. None of their code, text or data is used here.
+- **Photo:** [Moraine Lake sunrise](https://commons.wikimedia.org/wiki/File:Moraine_Lake_sunrise.jpg) by Jakub Fryš, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), resized.
+- **Map:** [Natural Earth](https://www.naturalearthdata.com/) outlines (public domain) and [Leaflet](docs/vendor/leaflet/LICENSE) (BSD-2-Clause).
+- **Logos** belong to their companies and are used only to identify them.
 
-1. Push this repository to GitHub.
-2. Go to **Settings → Pages → Build and deployment → Deploy from a branch**.
-3. Choose **main**, **/docs**, and **Save**.
-4. GitHub will publish the site at `https://YOUR-USERNAME.github.io/awesome-ai-ml-startups-canada/`.
-
-No bundler, build, paid hosting, API key, or backend is needed for the static website.
-
-## Discover candidates from *all* Canadian cities and settlements
-
-The map only shows companies supported by sources. The discovery pipeline can search **every populated place in GeoNames' Canada gazetteer**, not a fixed list of major tech hubs. This does **not** mean every town already has a verified organization. The GeoNames gazetteer (CC BY 4.0; [source](https://www.geonames.org/export/)) is downloaded on request and cached as `data/canadian_places.csv` (not shipped in this starter archive).
-
-```bash
-# Plan searches for cities already in the dataset (offline)
-python3 scripts/discover.py
-
-# Plan nationwide searches: places with 1,000+ people, largest first, all regions interleaved (offline)
-python3 scripts/discover.py --all-cities --max-queries 100
-
-# Run them with Brave Search (optional, billed by your API plan)
-export BRAVE_SEARCH_API_KEY='YOUR_KEY'
-python3 scripts/discover.py --all-cities --max-queries 40 --live
-```
-
-- **Resumable:** completed searches are saved in `data/discovery_state.json`. Repeat the same command to continue; failed searches are tried again.
-- **Bounded:** `--max-queries` caps searches per run. A search can use up to three API requests if the service is rate limiting or failing.
-- **Scope:** as of December 2026, GeoNames gives about 3,050 places with 1,000+ people, which makes about 13,700 searches. `--min-population 0` includes all 21,000+ places; most have no recorded population. `--province QC` limits a run to one region.
-- **Bilingual:** Quebec and New Brunswick also get French searches.
-- **Triage:** results go to `data/candidates.jsonl`, deduplicated by URL and marked `new`, `aggregator` (LinkedIn, Crunchbase and similar) or `already_listed`. **These are leads for human review, not facts.**
-
-**Add a reviewed organization:** copy `data/reviewed_example.json`, fill it in from sources you have opened, then run:
-
-```bash
-python3 scripts/add_company.py data/your_company.json --dry-run
-python3 scripts/add_company.py data/your_company.json
-```
-
-Nothing is written unless the whole dataset still validates. Duplicates are detected by name, legal name and website.
-
-## Tests
-
-```bash
-python3 scripts/validate_data.py                           # published data; also lists records needing another look
-python3 -m unittest tests.test_data tests.test_discover    # no dependencies
-node --test tests/core.test.js                             # search, CSV and map grouping
-pip install playwright && playwright install chromium
-python3 -m unittest tests.test_site                        # real browser
-python3 scripts/check_links.py                             # needs internet
-```
-
-## Dataset schema
-
-`docs/data/companies.json` is the source of truth. Each record has a name, stable slug ID, province, city, approximate city-centre coordinates, category, tags, a one-sentence description and `evidence: [{url, type, checked_on, supports}]`.
-
-- `supports` lists what that page shows: `identity`, `location`, `ai_activity`. Every record needs all three covered.
-- Optional: `legal_name` (as written in the source), `municipality` (for communities such as Scarborough or Dartmouth), `website`, `careers`, `github`, and `review_note` for known uncertainty.
-
-**Evidence does not prove that a company is still hiring, still independent, or headquartered at its previously reported location.** Some initial websites are omitted because the exact URL was not verified; the source link is always available. Category/tag labels are editorial classifications, not official company statements.
-
-### Sources
-
-- Company websites: 74 organizations were added after their own site was checked for both a Canadian location and AI work. The links are in each record.
-- [canadian-ai-companies](https://github.com/xiaoganghan/canadian-ai-companies) and [awesome-machine-learning-startups](https://github.com/gmberton/awesome-machine-learning-startups) were read for company names to look up. Their descriptions, figures, logos and code were not used.
-
-- [Government of Canada — AI Compute Access Fund 44 SME recipients (Nov 26, 2026)](https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html) — 44 sourced company descriptions/cities, independently rephrased for this project. It gives the recipient's location, which is not proof of a headquarters.
-- [AltaML](https://altaml.com/about), [Cohere](https://cohere.com/about), [Sanctuary AI](https://sanctuary.ai/about-us/), [Inverted AI](https://www.inverted.ai/company), [Waabi](https://waabi.ai/), [TetraGen Robotics](https://www.tetragen.ai/contact), [Picketa](https://www.picketa.com/contact-us), [Solink](https://solink.com/resources/solink-strengthens-ai-leadership-with-ottawa-expansion/) — official organization pages. Waabi, Inverted AI and Picketa also cite news coverage for facts their own pages do not state.
-- [Tracktile](https://tracktile.io/blog/tracktile-seed-funding) and [BetaKit](https://betakit.com/tracktile-banks-on-maritime-hospitality-to-scale-its-operations-software-for-messy-manufacturing/) (PEI), [Fireweed AI](https://www.fireweedai.ca/about) (YT), [Town of Inuvik](https://www.inuvik.ca/business-directory/) (NT), [CBC North](https://www.cbc.ca/news/canada/north/inuit-innovators-ai-inuktitut-1.7618536) (NU) — focused northern and PEI coverage.
-
-## Responsible use
-
-- Avoid scraping prohibited sites and bulk-copying proprietary directories. Use company-owned sources, government listings, licensed datasets, search APIs, or explicit permission.
-- Maintain provenance and checked dates. Prefer an official page for HQ, product, and careers links. Mark uncertainty rather than hallucinating details.
-- Review every candidate for duplicate names, acquisitions, relocations, and AI specificity.
-- Job openings, valuation, employee count, funding and GitHub stars are **not** currently included, because they have not been systematically verified.
-- Coordinate and map-marker locations are approximate city centres, not company office addresses.
-- For a public launch, consider a documented correction/removal policy and time-boxed refresh workflow.
-
-## Layout
-
-```text
-docs/                    GitHub Pages static site
-  app.js                 Filtering, map, bookmarks, export, suggestions
-  core.js                Pure helpers shared with the tests
-  data/companies.json    Published dataset (source of truth)
-  data/canada.geojson    Province outlines from Natural Earth 1:50m
-  vendor/leaflet/        Leaflet 1.9.4
-scripts/
-  validate_data.py       Schema, evidence, geography and duplicate checks
-  add_company.py         Publish one reviewed company
-  discover.py            GeoNames + optional Brave Search candidates
-  check_links.py         Find broken links
-  common.py              Shared normalization and file helpers
-  seed_data.py           Historical first import; never touches published data
-tests/                   Python, JavaScript and browser tests
-.github/workflows/       Tests on each push; monthly link check
-```
-
-## License & attribution
-
-Code and original presentation: [MIT License](LICENSE). Public directory records contain original short summaries and factual fields alongside their evidence URLs; follow original sources' rights and restrictions if using source contents independently. Optional [GeoNames data](https://www.geonames.org/) is CC BY 4.0 and must be attributed. Province outlines are from [Natural Earth](https://www.naturalearthdata.com/) (public domain). The header photo is [Moraine Lake sunrise](https://commons.wikimedia.org/wiki/File:Moraine_Lake_sunrise.jpg) by Jakub Fryš, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), resized; it keeps that licence and is not covered by MIT. Company logos in `docs/logos/` come from each company's own website, identify that company only, and belong to their owners. Leaflet is [BSD-2-Clause](docs/vendor/leaflet/LICENSE).
-
-Contributions welcome: correct outdated data or submit an organization with a verifiable Canadian location and demonstrated AI activity. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Code is under the [MIT License](LICENSE). The photo and logos are not.

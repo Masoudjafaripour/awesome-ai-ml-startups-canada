@@ -17,6 +17,7 @@ jobs:
         with:
           node-version: '22'
       - run: python3 scripts/validate_data.py
+      - run: python3 scripts/build_readme.py --check
       - run: python3 -m unittest tests.test_data tests.test_discover
       - run: node --check docs/app.js && node --test tests/core.test.js
   browser:
