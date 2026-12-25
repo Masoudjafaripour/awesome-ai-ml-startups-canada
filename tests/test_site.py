@@ -281,6 +281,18 @@ class Site(unittest.TestCase):
         page.evaluate("showCompany('waabi')")
         self.assertIn('Not found', page.inner_text('.detail-people'))
 
+    def test_details_show_longer_text_and_all_topics(self):
+        page = self.open('?company=daisy-intelligence')
+        self.assertIn('What they do', page.inner_text('#companyDetail'))
+        self.assertGreater(len(page.inner_text('.detail-about')), 100)
+        missing, many = page.evaluate('''() => [state.companies.find(c => !c.about).id,
+            state.companies.find(c => AtlasCore.topics(c).length > TOPICS_SHOWN).id]''')
+        page.evaluate('id => showCompany(id)', missing)
+        self.assertEqual(page.locator('.detail-about').count(), 0)
+        page.evaluate('id => showCompany(id)', many)
+        self.assertEqual(page.locator('#companyDetail .detail-chips span').count(),
+                         page.evaluate('id => AtlasCore.topics(state.companies.find(c => c.id === id)).length', many))
+
     def test_city_view_keeps_suburban_pins_in_view(self):
         for query in ('?province=BC&city=Surrey', '?province=ON&city=Ottawa'):
             page = self.open(query)

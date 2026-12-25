@@ -66,6 +66,11 @@ test('crowded pins are spread apart around their spot', () => {
   assert.deepEqual(core.spreadPoints([{x: 1, y: 1, fixed: true}], 40), [{x: 1, y: 1, fixed: true}]);
 });
 
+test('topics join tags and search terms without repeats', () => {
+  assert.deepEqual(core.topics({tags: ['Robotics', 'LLM'], keywords: {llm: 'u', RAG: 'u'}}), ['Robotics', 'LLM', 'RAG']);
+  assert.deepEqual(core.topics({}), []);
+});
+
 test('map labels never overlap markers or each other', () => {
   const label = (name, x, y) => ({name, x, y, w: 40, h: 14, gap: 6});
   const out = core.placeLabels([label('A', 100, 100), label('B', 104, 100), {...label('C', 50, 50), centred: true}], [[30, 40, 70, 60]]);

@@ -133,6 +133,14 @@ const AtlasCore = {
     }
     return placed;
   },
+  // Everything a company works on: its tags, then its technical search terms, without repeats.
+  topics(c) {
+    const seen = new Set();
+    return [...(c.tags || []), ...Object.keys(c.keywords || {})].filter(t => {
+      const key = this.fold(t);
+      return !seen.has(key) && seen.add(key);
+    });
+  },
   // Push points apart until each pair is `gap` pixels away. Fixed points stay put.
   spreadPoints(points, gap) {
     const out = points.map((p, i) => p.fixed ? {...p} : {...p, x: p.x + Math.cos(i * 2.4) * .5, y: p.y + Math.sin(i * 2.4) * .5});

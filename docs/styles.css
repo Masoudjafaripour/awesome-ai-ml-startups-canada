@@ -144,6 +144,12 @@ h2{font-size:clamp(34px,4vw,52px)}
 .detail-type,.detail-place,.detail-legal{color:var(--soft);font-size:15px}
 .detail-chips{display:flex;flex-wrap:wrap;gap:6px}
 .detail-chips span{border:1px solid var(--line);border-radius:99px;padding:3px 11px;font-size:14px}
+.detail-short{font-size:18px;font-weight:500}
+#companyDetail h3{margin:20px 0 6px;font-size:16px}
+.detail-about{margin:0;line-height:1.6}
+.detail-more{margin-top:10px}
+.detail-more summary{cursor:pointer;font-size:14px;font-weight:500}
+.detail-more .detail-chips{margin-top:10px}
 .detail-people{display:flex;flex-wrap:wrap;gap:12px 36px;margin:18px 0 0}
 .detail-people dt{color:var(--soft);font-size:14px}
 .detail-people dd{margin:0;font-weight:500}

@@ -48,6 +48,7 @@ class Validation(unittest.TestCase):
             'size range': {'size': {'range': 'big', 'url': 'https://a.test', 'type': 'x', 'checked_on': '2026-12-01'}},
             'keywords must': {'keywords': {'VLM': 'not a link'}},
             'size needs': {'size': '11–50'},
+            'about longer': {'about': 'a' * 601},
             'ai_team needs': {'ai_team': '13'},
             'ai_team count': {'ai_team': {'count': 'many', 'role': 'AI researchers', 'url': 'https://a.test', 'checked_on': '2026-12-01'}},
             'more than 30 km': {'location': {'lat': 60.0, 'lng': -114.37, 'precision': 'area', 'url': 'https://a.test'}},
