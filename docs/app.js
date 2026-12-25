@@ -129,24 +129,28 @@ function showCompany(id){
   const c=state.companies.find(x=>x.id===id);if(!c)return;
   const official=safeUrl(c.website),careers=safeUrl(c.careers),github=safeUrl(c.github);
   const links=[[official,'Visit website'],[careers,'Careers'],[github,'GitHub']].filter(([u])=>u);
-  el('companyDetail').innerHTML=`<div class="detail-type">${html(c.category)}</div><h2>${html(c.name)}</h2><p class="detail-place">${html(place(c))}, Canada${c.municipality?` · part of ${html(c.municipality)}`:''}</p>${c.legal_name&&c.legal_name!==c.name?`<p class="detail-legal">Listed in the source as ${html(c.legal_name)}</p>`:''}<p>${html(c.description)}</p><div class="detail-chips">${(c.tags||[]).map(t=>`<span>${html(t)}</span>`).join('')}</div><div class="detail-links">${links.map(([u,t])=>`<a href="${html(u)}" target="_blank" rel="noopener noreferrer">${t}</a>`).join('')}</div><div class="evidence-box"><h3>Sources</h3>${(c.evidence||[]).map(e=>`<p>${html(e.type)} · checked ${html(e.checked_on)}${e.supports?` · supports ${html(e.supports.map(s=>SUPPORT_LABELS[s]||s).join(', '))}`:''}<br/><a href="${html(safeUrl(e.url)||'#')}" target="_blank" rel="noopener noreferrer">${html(e.url)}</a></p>`).join('')}${c.review_note?`<p class="review-note"><strong>Needs another look:</strong> ${html(c.review_note)}</p>`:''}${c.size?`<p>Company size: ${html(c.size.range)} people. ${html(c.size.type)}, checked ${html(c.size.checked_on)}.<br/><a href="${html(safeUrl(c.size.url)||'#')}" target="_blank" rel="noopener noreferrer">${html(c.size.url)}</a></p>`:''}<p>Location marker represents the city centre, not a street-level office. Startup status, hiring and company ownership may have changed.</p></div>`;
+  el('companyDetail').innerHTML=`<div class="detail-type">${html(c.category)}</div><h2>${html(c.name)}</h2><p class="detail-place">${html(place(c))}, Canada${c.municipality?` · part of ${html(c.municipality)}`:''}</p>${c.legal_name&&c.legal_name!==c.name?`<p class="detail-legal">Listed in the source as ${html(c.legal_name)}</p>`:''}<p>${html(c.description)}</p><div class="detail-chips">${(c.tags||[]).map(t=>`<span>${html(t)}</span>`).join('')}</div><div class="detail-links">${links.map(([u,t])=>`<a href="${html(u)}" target="_blank" rel="noopener noreferrer">${t}</a>`).join('')}</div><div class="evidence-box"><h3>Sources</h3>${(c.evidence||[]).map(e=>`<p>${html(e.type)} · checked ${html(e.checked_on)}${e.supports?` · supports ${html(e.supports.map(s=>SUPPORT_LABELS[s]||s).join(', '))}`:''}<br/><a href="${html(safeUrl(e.url)||'#')}" target="_blank" rel="noopener noreferrer">${html(e.url)}</a></p>`).join('')}${c.review_note?`<p class="review-note"><strong>Needs another look:</strong> ${html(c.review_note)}</p>`:''}${c.size?`<p>Company size: ${html(c.size.range)} people. ${html(c.size.type)}, checked ${html(c.size.checked_on)}.<br/><a href="${html(safeUrl(c.size.url)||'#')}" target="_blank" rel="noopener noreferrer">${html(c.size.url)}</a></p>`:''}<p>${c.location?`Map position: ${c.location.precision==='area'?'approximate area':'postal code'}, from <a href="${html(safeUrl(c.location.url)||'#')}" target="_blank" rel="noopener noreferrer">this source</a>.`:'No address found, so it has no pin on the city map.'} Startup status, hiring and company ownership may have changed.</p></div>`;
   el('companyDialog').showModal();
 }
 function resetFilters(){Object.assign(state,{search:'',province:'',city:'',category:'',topic:'',savedOnly:false,limit:PAGE});el('search').value='';el('provinceSelect').value='';el('categorySelect').value='';updateCities();update(true);}
 const MAP_HOME=[[40,-139],[72,-54]];
+// From this zoom level the map shows streets and one pin per company.
+const STREET_ZOOM=10;
 function initMap(){
   if(!window.L){renderSketchMap();return;}
   el('map').innerHTML='';
-  state.map=L.map('map',{scrollWheelZoom:false,minZoom:2,maxZoom:10,zoomSnap:.25,maxBounds:[[30,-175],[86,-20]]}).fitBounds(MAP_HOME);
+  state.map=L.map('map',{scrollWheelZoom:false,minZoom:2,maxZoom:18,zoomSnap:.25,maxBounds:[[30,-175],[86,-20]]}).fitBounds(MAP_HOME);
   state.map.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
   state.markers=L.layerGroup().addTo(state.map);
+  state.streets=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,className:'street-tiles',attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'});
+  for(const id of ['map','mapCaption'])el(id).addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b)showCompany(b.dataset.open);});
   state.map.on('zoomend',()=>renderMap(false));
   fetch('./data/canada.geojson').then(r=>{if(!r.ok)throw Error(`HTTP ${r.status}`);return r.json();}).then(data=>{
     state.regions=L.geoJSON(data,{attribution:'Natural Earth',style:regionStyle,onEachFeature:(f,layer)=>{
       layer.bindTooltip(f.properties.name,{sticky:true});
       layer.on('click',()=>setPlace(state.province===f.properties.code?'':f.properties.code,''));
-    }}).addTo(state.map);
-    if(state.province||state.city)renderMap(true);
+    }});
+    renderMap(Boolean(state.province||state.city));
   }).catch(err=>console.warn('Province outlines unavailable:',err.message));
 }
 function regionStyle(f){
@@ -169,11 +173,18 @@ function renderMap(zoom){
     const code=state.province||city?.province;
     const region=code&&state.regions?.getLayers().find(l=>l.feature.properties.code===code);
     const view=region?region.getBounds():MAP_HOME,padding=region?[20,20]:[0,0];
-    if(city)state.map.setView([city.lat,city.lng],Math.min(state.map.getBoundsZoom(view,false,L.point(padding).multiplyBy(2))+1,10),{animate:false});
+    if(city)showCity(city);
     else state.map.fitBounds(view,{padding,animate:false});
   }
-  if(state.regions)state.regions.setStyle(regionStyle);
+  const streets=state.map.getZoom()>=STREET_ZOOM;
+  const show=(layer,on)=>{if(layer&&state.map.hasLayer(layer)!==on)on?layer.addTo(state.map):layer.remove();};
+  show(state.streets,streets);show(state.regions,!streets);
+  el('mapCaption').textContent=streets?'Pins mark each company’s postal code area, not its exact door. Select one for details.':'Select a province or a marker to filter. Select a city for its street map.';
+  const missing=streets&&state.city?state.filtered.filter(c=>!c.location):[];
+  if(missing.length)el('mapCaption').insertAdjacentHTML('beforeend',` Not on the map, no address found: ${missing.map(c=>`<button type="button" class="text-button" data-open="${html(c.id)}">${html(c.name)}</button>`).join(', ')}.`);
   state.markers.clearLayers();
+  if(streets){renderCompanyPins();return;}
+  if(state.regions)state.regions.setStyle(regionStyle);
   const points=cities.map(c=>({...c,...(({x,y})=>({x,y}))(state.map.latLngToLayerPoint([c.lat,c.lng]))}));
   for(const group of AtlasCore.clusterPoints(points,30)){
     const n=group.count,main=group.members[0],size=Math.min(44,26+n);
@@ -183,10 +194,42 @@ function renderMap(zoom){
     const marker=L.marker([main.lat,main.lng],{icon,riseOnHover:true}).bindTooltip(html(label)).on('click keypress',e=>{
       if(e.type==='keypress'&&e.originalEvent.key!=='Enter')return;
       if(single)setPlace(main.province,main.city);
-      else state.map.fitBounds(group.members.map(m=>[m.lat,m.lng]),{padding:[60,60],maxZoom:10});
+      else state.map.fitBounds(group.members.map(m=>[m.lat,m.lng]),{padding:[60,60],maxZoom:STREET_ZOOM-1});
     }).addTo(state.markers);
     // Leaflet only applies `alt` to image icons, so name these buttons explicitly.
     marker.getElement()?.setAttribute('aria-label',label);
+  }
+}
+function showCity(city){
+  // Frame the companies near the centre, so one distant suburb does not shrink the map.
+  const here=state.companies.filter(c=>c.city===city.city&&c.province===city.province&&c.location).map(c=>L.latLng(c.location.lat,c.location.lng));
+  const centre=L.latLng(city.lat,city.lng),near=here.filter(p=>p.distanceTo(centre)<15000),points=near.length?near:here;
+  if(!points.length){state.map.setView(centre,12,{animate:false});return;}
+  const bounds=L.latLngBounds(points),zoom=Math.floor(state.map.getBoundsZoom(bounds,false,L.point(80,80)));
+  state.map.setView(bounds.getCenter(),Math.max(STREET_ZOOM,Math.min(zoom,14)),{animate:false});
+}
+function renderCompanyPins(){
+  const at=(lat,lng,rest)=>({lat,lng,count:1,...rest,...(({x,y})=>({x,y}))(state.map.latLngToLayerPoint([lat,lng]))});
+  const list=companies=>`<ul class="pin-list">${companies.map(c=>`<li><button type="button" class="text-button" data-open="${html(c.id)}">${html(c.name)}</button><span>${html(c.category)}</span></li>`).join('')}</ul>`;
+  const add=(point,icon,label,popup,click)=>{
+    const marker=L.marker([point.lat,point.lng],{icon,riseOnHover:true}).bindTooltip(html(label)).addTo(state.markers);
+    if(popup)marker.bindPopup(popup,{maxHeight:240});
+    if(click)marker.on('click keypress',e=>{if(e.type!=='keypress'||e.originalEvent.key==='Enter')click();});
+    marker.getElement()?.setAttribute('aria-label',label);
+  };
+  const badge=n=>{const size=Math.min(44,28+n);return L.divIcon({className:'',html:`<div class="atlas-pin" style="width:${size}px;height:${size}px">${n}</div>`,iconSize:[size,size]});};
+  const located=state.filtered.filter(c=>c.location).map(c=>at(c.location.lat,c.location.lng,{company:c}));
+  for(const group of AtlasCore.clusterPoints(located,32)){
+    const companies=group.members.map(m=>m.company),[c]=companies,main=group.members[0];
+    if(companies.length===1){
+      const inner=c.logo?`<img src="./${html(c.logo)}" alt="" />`:html(c.name[0]);
+      add(main,L.divIcon({className:'',html:`<div class="company-pin">${inner}</div>`,iconSize:[36,36]}),c.name,list(companies));
+      continue;
+    }
+    const bounds=L.latLngBounds(group.members.map(m=>[m.lat,m.lng]));
+    const together=bounds.getNorthEast().equals(bounds.getSouthWest())||state.map.getZoom()>=state.map.getMaxZoom();
+    add(main,badge(companies.length),`${companies.length} companies: ${companies.slice(0,3).map(x=>x.name).join(', ')}${companies.length>3?'…':''}`,
+      together&&list(companies),together?null:()=>state.map.fitBounds(bounds,{padding:[60,60],maxZoom:state.map.getMaxZoom()}));
   }
 }
 function renderSketchMap(){

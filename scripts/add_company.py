@@ -14,7 +14,7 @@ from pathlib import Path
 import common
 from validate_data import OPTIONAL, REQUIRED, validate
 
-FIELDS = ('id', 'name', 'legal_name', 'city', 'municipality', 'province', 'country', 'lat', 'lng', 'category',
+FIELDS = ('id', 'name', 'legal_name', 'city', 'municipality', 'province', 'country', 'lat', 'lng', 'location', 'category',
           'tags', 'keywords', 'description', 'size', 'website', 'careers', 'github', 'logo', 'evidence', 'status', 'last_checked', 'review_note')
 assert set(FIELDS) == set(REQUIRED + OPTIONAL)
 

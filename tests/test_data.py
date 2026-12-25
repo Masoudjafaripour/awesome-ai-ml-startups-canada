@@ -48,6 +48,8 @@ class Validation(unittest.TestCase):
             'size range': {'size': {'range': 'big', 'url': 'https://a.test', 'type': 'x', 'checked_on': '2026-12-01'}},
             'keywords must': {'keywords': {'VLM': 'not a link'}},
             'size needs': {'size': '11–50'},
+            'more than 30 km': {'location': {'lat': 60.0, 'lng': -114.37, 'precision': 'area', 'url': 'https://a.test'}},
+            'location needs': {'location': 'downtown'},
             'logo must be': {'logo': 'logos/missing.png'},
             'unknown field': {'websit': 'x'}, 'no evidence': {'evidence': []}, 'id is not a slug': {'id': 'Northern AI'},
         }

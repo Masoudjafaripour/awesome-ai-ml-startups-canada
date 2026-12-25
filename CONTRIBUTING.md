@@ -8,7 +8,7 @@ Companies and teams that work in Canada and clearly build or apply AI. They don'
 
 1. Copy `data/reviewed_example.json` and fill it in from pages you have opened yourself.
 2. For each source, set `supports` to only what that page states: `identity`, `location`, `ai_activity`. All three must be covered.
-3. Write one sentence in your own words. Use city-centre coordinates, not an office address.
+3. Write one sentence in your own words. Use city-centre coordinates for `lat` and `lng`. If the company publishes its address, you can add a `location` (postal code position, `precision` of `postal code` or `area`, and the page's `url`) for the city map.
 4. Check, publish and update the README:
 
 ```bash

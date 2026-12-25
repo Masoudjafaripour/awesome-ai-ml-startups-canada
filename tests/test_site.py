@@ -54,7 +54,8 @@ class Site(unittest.TestCase):
         page.route('**/*', lambda r: r.continue_() if r.request.url.startswith(self.base) else r.abort())
         page.goto(self.base + query)
         page.wait_for_selector('.company-card')
-        page.wait_for_selector('#map path.leaflet-interactive', state='attached')
+        # Outlines are hidden on city street maps, so wait for the data, not the shapes.
+        page.wait_for_function('state.regions')
         return page
 
     def count(self, page):
@@ -153,7 +154,7 @@ class Site(unittest.TestCase):
         zoom = 'state.map.getZoom()'
         province = page.evaluate(zoom)
         page.select_option('#citySelect', 'Edmonton')
-        self.assertEqual(page.evaluate(zoom), province + 1)
+        self.assertGreaterEqual(page.evaluate(zoom), 10)
         page.select_option('#citySelect', '')
         self.assertEqual(page.evaluate(zoom), province)
         page.select_option('#provinceSelect', 'PE')
@@ -167,6 +168,29 @@ class Site(unittest.TestCase):
         page = self.open('?q=VLM')
         self.assertIn('OnDeck', page.locator('.company-card').all_inner_texts().__str__())
         self.assertEqual(page.locator('[data-topic=VLM]').count(), 0)
+
+    def test_city_shows_streets_and_a_pin_per_company(self):
+        page = self.open()
+        streets = 'state.map.hasLayer(state.streets)'
+        self.assertFalse(page.evaluate(streets))
+        page.select_option('#provinceSelect', 'NL')
+        page.select_option('#citySelect', "St. John's")
+        self.assertTrue(page.evaluate(streets))
+        self.assertIn('OpenStreetMap', page.inner_text('.leaflet-control-attribution'))
+        # Every company in the city is on the map: alone, in a group, or named below it.
+        shown = page.evaluate('''() => [...document.querySelectorAll('.leaflet-marker-icon')]
+            .reduce((n, e) => n + (e.querySelector('.company-pin') ? 1 : Number(e.textContent)), 0)''')
+        self.assertEqual(shown + page.locator('#mapCaption button').count(), self.count(page))
+        page.locator('.leaflet-marker-icon:has(.company-pin)').first.evaluate('e => e.click()')
+        name = page.locator('.pin-list button').first.inner_text()
+        page.locator('.pin-list button').first.click()
+        self.assertEqual(page.inner_text('#companyDetail h2'), name)
+        page.click('#closeCompany')
+        page.select_option('#citySelect', '')
+        self.assertFalse(page.evaluate(streets))
+        toronto = self.open('?province=ON&city=Toronto')
+        self.assertIn('Waabi', toronto.inner_text('#mapCaption'))
+        self.assertEqual(self.errors, [])
 
     def test_finance_filters(self):
         page = self.open()
