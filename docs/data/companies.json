@@ -1,0 +1,2052 @@
+[
+  {
+    "id": "acto",
+    "name": "ACTO",
+    "legal_name": "ACTO Technologies Inc.",
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "Healthcare & Bio",
+    "tags": [
+      "Agents",
+      "Pharma",
+      "Training"
+    ],
+    "description": "AI agents for pharmaceutical commercial engagement and professional training.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "ainga-i-indigenous-languages-labs",
+    "name": "AingA.I. Indigenous Languages Labs",
+    "legal_name": null,
+    "city": "Iqaluit",
+    "municipality": null,
+    "province": "NU",
+    "country": "CA",
+    "lat": 63.7467,
+    "lng": -68.517,
+    "category": "LLMs & Agents",
+    "tags": [
+      "Speech",
+      "Translation",
+      "Language AI"
+    ],
+    "description": "Inuit-led language AI for Inuktitut interpretation and translation.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.cbc.ca/news/canada/north/inuit-innovators-ai-inuktitut-1.7618536",
+        "type": "news report",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "Based on August 2025 reporting. Confirm current product status."
+  },
+  {
+    "id": "alpine-pacific-trading",
+    "name": "Alpine Pacific Trading",
+    "legal_name": "Alpine Pacific Trading Inc.",
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "Enterprise AI",
+    "tags": [
+      "Automation",
+      "NLP",
+      "Construction"
+    ],
+    "description": "Automates construction-related business workflows using conversational interfaces.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "altaml",
+    "name": "AltaML",
+    "legal_name": null,
+    "city": "Edmonton",
+    "municipality": null,
+    "province": "AB",
+    "country": "CA",
+    "lat": 53.5461,
+    "lng": -113.4938,
+    "category": "Enterprise AI",
+    "tags": [
+      "ML engineering",
+      "Agents",
+      "Applied AI"
+    ],
+    "description": "Applied AI development and deployment for industry and government.",
+    "website": "https://altaml.com/",
+    "careers": "https://altaml.com/careers",
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://altaml.com/about",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "ambyint",
+    "name": "Ambyint",
+    "legal_name": "Ambyint Inc.",
+    "city": "Calgary",
+    "municipality": null,
+    "province": "AB",
+    "country": "CA",
+    "lat": 51.0447,
+    "lng": -114.0719,
+    "category": "Climate & Energy",
+    "tags": [
+      "Optimization",
+      "Energy",
+      "Automation"
+    ],
+    "description": "AI for oil and gas operations, aimed at higher production with lower costs and emissions.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "arolytics",
+    "name": "Arolytics",
+    "legal_name": "Arolytics Inc.",
+    "city": "Calgary",
+    "municipality": null,
+    "province": "AB",
+    "country": "CA",
+    "lat": 51.0447,
+    "lng": -114.0719,
+    "category": "Climate & Energy",
+    "tags": [
+      "Energy",
+      "Analytics",
+      "Emissions"
+    ],
+    "description": "Uses data and AI to help energy producers manage methane emissions.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "basetwo",
+    "name": "Basetwo",
+    "legal_name": "Basetwo Artificial Intelligence Inc.",
+    "city": "Mississauga",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.589,
+    "lng": -79.6441,
+    "category": "Industrial AI",
+    "tags": [
+      "Manufacturing",
+      "Optimization",
+      "Process control"
+    ],
+    "description": "AI-based production optimization for industrial manufacturing.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "carbon-chit",
+    "name": "Carbon Chit",
+    "legal_name": "Carbon Chit Inc.",
+    "city": "Calgary",
+    "municipality": null,
+    "province": "AB",
+    "country": "CA",
+    "lat": 51.0447,
+    "lng": -114.0719,
+    "category": "Climate & Energy",
+    "tags": [
+      "Climate",
+      "Transport",
+      "Carbon credits"
+    ],
+    "description": "Developing AI that identifies transport modes so people can be paid for emissions reductions.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "charliai",
+    "name": "CharliAI",
+    "legal_name": "CharliAI Inc.",
+    "city": "Vancouver",
+    "municipality": null,
+    "province": "BC",
+    "country": "CA",
+    "lat": 49.2827,
+    "lng": -123.1207,
+    "category": "Fintech",
+    "tags": [
+      "Finance",
+      "Capital markets",
+      "Automation"
+    ],
+    "description": "AI infrastructure for financial workflows and decisions.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "circuitiq",
+    "name": "CircuitIQ",
+    "legal_name": "CircuitIQ Inc.",
+    "city": "Sudbury",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 46.4917,
+    "lng": -80.993,
+    "category": "Industrial AI",
+    "tags": [
+      "Construction",
+      "Electrical",
+      "Mapping"
+    ],
+    "description": "AI-supported identification and mapping of electrical circuits.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "cohere",
+    "name": "Cohere",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "LLMs & Agents",
+    "tags": [
+      "LLM",
+      "Foundation models",
+      "RAG"
+    ],
+    "description": "Enterprise foundation models, retrieval and agentic applications.",
+    "website": "https://cohere.com/",
+    "careers": "https://cohere.com/careers",
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://cohere.com/about",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "discovery-loft",
+    "name": "Discovery Loft",
+    "legal_name": "Discovery Loft Inc.",
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "Mobility & Transport",
+    "tags": [
+      "Automotive",
+      "Inspection",
+      "Automation"
+    ],
+    "description": "AI vehicle inspections through its PAVE project.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "draftaid",
+    "name": "Draftaid",
+    "legal_name": "Draftaid Inc.",
+    "city": "Ancaster",
+    "municipality": "Hamilton",
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.2183,
+    "lng": -79.9873,
+    "category": "Industrial AI",
+    "tags": [
+      "CAD",
+      "Foundation models",
+      "Manufacturing"
+    ],
+    "description": "Developing a foundation model trained on boundary-representation CAD geometry.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "e-zinc",
+    "name": "e-Zinc",
+    "legal_name": "e-Zinc Inc.",
+    "city": "Mississauga",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.589,
+    "lng": -79.6441,
+    "category": "Climate & Energy",
+    "tags": [
+      "Energy",
+      "Batteries",
+      "Data processing"
+    ],
+    "description": "Zinc-based long-duration energy storage, with AI tools to process and explore battery test data.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "earthdaily-analytics",
+    "name": "EarthDaily Analytics",
+    "legal_name": "EarthDaily Analytics Corp.",
+    "city": "Vancouver",
+    "municipality": null,
+    "province": "BC",
+    "country": "CA",
+    "lat": 49.2827,
+    "lng": -123.1207,
+    "category": "Geospatial",
+    "tags": [
+      "Satellite",
+      "Remote sensing",
+      "Earth observation"
+    ],
+    "description": "Geospatial AI for agriculture, environmental observation and infrastructure.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "ecopia-ai",
+    "name": "Ecopia AI",
+    "legal_name": "Ecopia Tech Corporation",
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "Geospatial",
+    "tags": [
+      "Mapping",
+      "Geospatial",
+      "3D"
+    ],
+    "description": "AI-generated high-definition 2D and 3D vector maps and elevation products.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "edgeai-labs",
+    "name": "EdgeAI Labs",
+    "legal_name": null,
+    "city": "Inuvik",
+    "municipality": null,
+    "province": "NT",
+    "country": "CA",
+    "lat": 68.3607,
+    "lng": -133.723,
+    "category": "ML Infrastructure",
+    "tags": [
+      "Edge AI",
+      "Hardware",
+      "Field testing"
+    ],
+    "description": "Rugged edge computing and AI for Arctic conditions, with field testing in the North.",
+    "website": "https://edgeailabs.ca/",
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.inuvik.ca/business-directory/business-directory-details-page/?directoryId=TNT-TOI-00000219-6212EBD8-6F03-4A8E-B877-F33B8FC61ECA",
+        "type": "municipal business directory",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "A division of Inuvik Web Services. Its own site emphasizes Arctic technology testing; the AI focus comes from the municipal directory. Confirm that it meets the inclusion criteria."
+  },
+  {
+    "id": "envision-ai",
+    "name": "Envision AI",
+    "legal_name": "MoreIdeas Inc.",
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "category": "Computer Vision",
+    "tags": [
+      "Video",
+      "Multimodal",
+      "Metadata"
+    ],
+    "description": "Multimodal video understanding, indexing and content workflows.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "fiddlehead-technology",
+    "name": "Fiddlehead Technology",
+    "legal_name": "Fiddlehead Technology Inc.",
+    "city": "Moncton",
+    "municipality": null,
+    "province": "NB",
+    "country": "CA",
+    "lat": 46.0878,
+    "lng": -64.7782,
+    "category": "Mobility & Transport",
+    "tags": [
+      "Logistics",
+      "Risk",
+      "Optimization"
+    ],
+    "description": "Applies AI to freight inspection and border risk screening.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "fireweed-ai",
+    "name": "Fireweed AI",
+    "legal_name": null,
+    "city": "Whitehorse",
+    "municipality": null,
+    "province": "YT",
+    "country": "CA",
+    "lat": 60.7212,
+    "lng": -135.0568,
+    "category": "ML Infrastructure",
+    "tags": [
+      "Data sovereignty",
+      "Infrastructure",
+      "Governance"
+    ],
+    "description": "Governance-first AI infrastructure for sovereignty-sensitive organizations.",
+    "website": "https://www.fireweedai.ca/",
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.fireweedai.ca/about",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "flare",
+    "name": "Flare",
+    "legal_name": "Flare Systems Inc.",
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "category": "Cybersecurity",
+    "tags": [
+      "Security",
+      "Threat intelligence",
+      "Automation"
+    ],
+    "description": "AI-based cyber-threat exposure detection and prioritization.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "foqus-technologies",
+    "name": "Foqus Technologies",
+    "legal_name": "Foqus Technologies Inc.",
+    "city": "Kitchener",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.4516,
+    "lng": -80.4925,
+    "category": "Healthcare & Bio",
+    "tags": [
+      "Medical imaging",
+      "MRI",
+      "Healthcare"
+    ],
+    "description": "AI that speeds up MRI scans to make medical imaging more accessible.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "handymetrics",
+    "name": "HandyMetrics",
+    "legal_name": "HandyMetrics Corporation",
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "Healthcare & Bio",
+    "tags": [
+      "Healthcare",
+      "Monitoring",
+      "Predictive analytics"
+    ],
+    "description": "Clinical safety analytics and hand-hygiene monitoring.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "iicontent",
+    "name": "iicontent",
+    "legal_name": "iicontent Inc.",
+    "city": "Scarborough",
+    "municipality": "Toronto",
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.7764,
+    "lng": -79.2318,
+    "category": "Enterprise AI",
+    "tags": [
+      "Search",
+      "Data processing",
+      "Procurement"
+    ],
+    "description": "Makes fragmented procurement data easier to search and use.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "inago",
+    "name": "iNAGO",
+    "legal_name": "iNAGO Corporation",
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "LLMs & Agents",
+    "tags": [
+      "AI assistants",
+      "Automotive",
+      "Manufacturing"
+    ],
+    "description": "AI assistant platform for automotive, mobility and manufacturing applications.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "inverted-ai",
+    "name": "Inverted AI",
+    "legal_name": null,
+    "city": "Vancouver",
+    "municipality": null,
+    "province": "BC",
+    "country": "CA",
+    "lat": 49.2827,
+    "lng": -123.1207,
+    "category": "Mobility & Transport",
+    "tags": [
+      "Simulation",
+      "World models",
+      "Autonomy"
+    ],
+    "description": "Generative simulation of realistic traffic agents for autonomous vehicle development.",
+    "website": "https://www.inverted.ai/",
+    "careers": null,
+    "github": "https://github.com/inverted-ai",
+    "evidence": [
+      {
+        "url": "https://www.inverted.ai/company",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://techcouver.com/2023/12/19/inverted-ai-capital-power-gen-simulation-tech/",
+        "type": "news report",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": "The Vancouver location rests on a 2023 news report. Confirm the current office."
+  },
+  {
+    "id": "milk-moovement",
+    "name": "Milk Moovement",
+    "legal_name": "Milk Moovement Inc.",
+    "city": "Halifax",
+    "municipality": null,
+    "province": "NS",
+    "country": "CA",
+    "lat": 44.6488,
+    "lng": -63.5752,
+    "category": "AgTech",
+    "tags": [
+      "Optimization",
+      "Logistics",
+      "Agriculture"
+    ],
+    "description": "Optimizes dairy logistics, scheduling and supply chain decisions.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "moonlite-media",
+    "name": "Moonlite Media",
+    "legal_name": "Moonlite Media Inc.",
+    "city": "Winnipeg",
+    "municipality": null,
+    "province": "MB",
+    "country": "CA",
+    "lat": 49.8951,
+    "lng": -97.1384,
+    "category": "Media & Creative",
+    "tags": [
+      "Generative AI",
+      "Media",
+      "Creative tools"
+    ],
+    "description": "Prompt-driven multimedia generation supported by Canadian compute.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "myantx",
+    "name": "MyantX",
+    "legal_name": "MyantX Inc.",
+    "city": "Mississauga",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.589,
+    "lng": -79.6441,
+    "category": "Healthcare & Bio",
+    "tags": [
+      "Wearables",
+      "Healthcare",
+      "Cardiac care"
+    ],
+    "description": "Wearable technology with an AI model for automated cardiac care.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "mycroft-technologies",
+    "name": "Mycroft Technologies",
+    "legal_name": "Mycroft Technologies Inc.",
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "Cybersecurity",
+    "tags": [
+      "Security",
+      "Compliance",
+      "Risk management"
+    ],
+    "description": "AI-powered monitoring for cyber risk and compliance.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "novarc-technologies",
+    "name": "Novarc Technologies",
+    "legal_name": "Novarc Technologies Inc.",
+    "city": "Burnaby",
+    "municipality": null,
+    "province": "BC",
+    "country": "CA",
+    "lat": 49.2488,
+    "lng": -122.9805,
+    "category": "Robotics",
+    "tags": [
+      "Robotics",
+      "Automation",
+      "Manufacturing"
+    ],
+    "description": "Robot welding systems augmented by intelligent control.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "ondeck-fisheries-ai",
+    "name": "OnDeck Fisheries AI",
+    "legal_name": "OnDeck Fisheries AI",
+    "city": "Vancouver",
+    "municipality": null,
+    "province": "BC",
+    "country": "CA",
+    "lat": 49.2827,
+    "lng": -123.1207,
+    "category": "Computer Vision",
+    "tags": [
+      "Computer vision",
+      "Ocean",
+      "Wildlife"
+    ],
+    "description": "Video and image analysis for fisheries and marine observation.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "onecup-ai",
+    "name": "OneCup AI",
+    "legal_name": "One Cup Productions Ltd.",
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "Healthcare & Bio",
+    "tags": [
+      "Animal health",
+      "Clinical trials",
+      "Pharma"
+    ],
+    "description": "AI platform for monitoring clinical trials in animal pharmaceutical research.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "optt",
+    "name": "OPTT",
+    "legal_name": "OPTT Inc.",
+    "city": "Kingston",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 44.2312,
+    "lng": -76.486,
+    "category": "Healthcare & Bio",
+    "tags": [
+      "Healthcare",
+      "Mental health",
+      "Digital health"
+    ],
+    "description": "AI-assisted digital tools for accessible mental health care.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "picketa-systems",
+    "name": "Picketa Systems",
+    "legal_name": null,
+    "city": "Fredericton",
+    "municipality": null,
+    "province": "NB",
+    "country": "CA",
+    "lat": 45.9636,
+    "lng": -66.6431,
+    "category": "AgTech",
+    "tags": [
+      "Agriculture",
+      "Diagnostics",
+      "Analytics"
+    ],
+    "description": "Real-time plant nutrient analysis from leaf scans using pattern-matching AI.",
+    "website": "https://www.picketa.com/",
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.picketa.com/contact-us",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      },
+      {
+        "url": "https://entrevestor.com/home/entry/picketa-adds-canola-to-its-lens-platform",
+        "type": "news report",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "procurify",
+    "name": "Procurify",
+    "legal_name": "Procurify Technologies Inc.",
+    "city": "Vancouver",
+    "municipality": null,
+    "province": "BC",
+    "country": "CA",
+    "lat": 49.2827,
+    "lng": -123.1207,
+    "category": "Enterprise AI",
+    "tags": [
+      "Agents",
+      "Procurement",
+      "Automation"
+    ],
+    "description": "Procurement software with automated purchasing workflows.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "proteinqure",
+    "name": "ProteinQure",
+    "legal_name": "ProteinQure Inc.",
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "Healthcare & Bio",
+    "tags": [
+      "Drug discovery",
+      "Generative AI",
+      "Proteins"
+    ],
+    "description": "Generative computational design for protein and peptide therapies.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "qohash",
+    "name": "Qohash",
+    "legal_name": "Qohash Inc.",
+    "city": "Québec City",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 46.8139,
+    "lng": -71.2082,
+    "category": "Cybersecurity",
+    "tags": [
+      "Security",
+      "Risk management",
+      "Data monitoring"
+    ],
+    "description": "AI risk analyst that continuously monitors organizations' data.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "reeldata",
+    "name": "ReelData",
+    "legal_name": "ReelData Inc.",
+    "city": "Dartmouth",
+    "municipality": "Halifax",
+    "province": "NS",
+    "country": "CA",
+    "lat": 44.6661,
+    "lng": -63.5677,
+    "category": "AgTech",
+    "tags": [
+      "Aquaculture",
+      "Automation",
+      "Optimization"
+    ],
+    "description": "AI tools for automating and optimizing land-based fish farming.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "sanctuary-ai",
+    "name": "Sanctuary AI",
+    "legal_name": null,
+    "city": "Vancouver",
+    "municipality": null,
+    "province": "BC",
+    "country": "CA",
+    "lat": 49.2827,
+    "lng": -123.1207,
+    "category": "Robotics",
+    "tags": [
+      "Robotics",
+      "Embodied AI",
+      "Computer vision"
+    ],
+    "description": "Physical AI software and dexterous industrial robotic systems.",
+    "website": "https://sanctuary.ai/",
+    "careers": "https://sanctuary.ai/careers/",
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://sanctuary.ai/about-us/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "sensenet",
+    "name": "SenseNet",
+    "legal_name": "SenseNet Inc.",
+    "city": "North Vancouver",
+    "municipality": null,
+    "province": "BC",
+    "country": "CA",
+    "lat": 49.32,
+    "lng": -123.0724,
+    "category": "Computer Vision",
+    "tags": [
+      "Computer vision",
+      "Climate",
+      "Monitoring"
+    ],
+    "description": "AI wildfire detection and monitoring using high-resolution cameras.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "solink",
+    "name": "Solink",
+    "legal_name": null,
+    "city": "Ottawa",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 45.4215,
+    "lng": -75.6972,
+    "category": "Computer Vision",
+    "tags": [
+      "Computer vision",
+      "Video",
+      "Security"
+    ],
+    "description": "Cloud-based video intelligence connecting cameras and business operations.",
+    "website": "https://solink.com/",
+    "careers": "https://solink.com/careers/",
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://solink.com/resources/solink-strengthens-ai-leadership-with-ottawa-expansion/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "solutions-petal",
+    "name": "Solutions Petal",
+    "legal_name": "Solutions Petal Inc.",
+    "city": "Québec City",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 46.8139,
+    "lng": -71.2082,
+    "category": "Healthcare & Bio",
+    "tags": [
+      "Healthcare",
+      "Scheduling",
+      "Automation"
+    ],
+    "description": "AI orchestration platform for health-system scheduling, triage and billing.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "spare-labs",
+    "name": "Spare Labs",
+    "legal_name": "Spare Labs Inc.",
+    "city": "Vancouver",
+    "municipality": null,
+    "province": "BC",
+    "country": "CA",
+    "lat": 49.2827,
+    "lng": -123.1207,
+    "category": "Mobility & Transport",
+    "tags": [
+      "Transit",
+      "Accessibility",
+      "Operations"
+    ],
+    "description": "AI for public transit agencies, aimed at service efficiency, accessibility and rider experience.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "super-geoai",
+    "name": "Super GeoAI",
+    "legal_name": "Super GeoAI Technology Inc.",
+    "city": "Saskatoon",
+    "municipality": null,
+    "province": "SK",
+    "country": "CA",
+    "lat": 52.1332,
+    "lng": -106.67,
+    "category": "AgTech",
+    "tags": [
+      "Computer vision",
+      "Agriculture",
+      "Crop insurance"
+    ],
+    "description": "AI-assisted visual crop and agricultural field observations.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "swift-medical",
+    "name": "Swift Medical",
+    "legal_name": "Swift Medical Inc.",
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "Healthcare & Bio",
+    "tags": [
+      "Healthcare",
+      "Wound care",
+      "Clinical workflow"
+    ],
+    "description": "AI for wound care, supporting clinical accuracy and workflow efficiency.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "talem-ai",
+    "name": "Talem AI",
+    "legal_name": "Talem Health Analytics Inc.",
+    "city": "Sydney",
+    "municipality": "Cape Breton",
+    "province": "NS",
+    "country": "CA",
+    "lat": 46.1368,
+    "lng": -60.1942,
+    "category": "Fintech",
+    "tags": [
+      "Computer vision",
+      "Insurance",
+      "Forecasting"
+    ],
+    "description": "Predicts crash, injury and cost outcomes from accident images for insurance claims.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "technical-consultants-and-experts-group",
+    "name": "Technical Consultants and Experts Group",
+    "legal_name": "Technical Consultants and Experts Group Inc.",
+    "city": "North York",
+    "municipality": "Toronto",
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.7615,
+    "lng": -79.4111,
+    "category": "Healthcare & Bio",
+    "tags": [
+      "Speech",
+      "NLP",
+      "Healthcare"
+    ],
+    "description": "AI medical interpretation, transcription and reporting tools.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "telem61",
+    "name": "Telem61",
+    "legal_name": "Telem61 Software Inc.",
+    "city": "St. John's",
+    "municipality": null,
+    "province": "NL",
+    "country": "CA",
+    "lat": 47.5615,
+    "lng": -52.7126,
+    "category": "Media & Creative",
+    "tags": [
+      "Gaming",
+      "Training",
+      "Coaching"
+    ],
+    "description": "AI-supported coaching and feedback through interactive games.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "tetragen-robotics",
+    "name": "TetraGen Robotics",
+    "legal_name": null,
+    "city": "Winnipeg",
+    "municipality": null,
+    "province": "MB",
+    "country": "CA",
+    "lat": 49.8951,
+    "lng": -97.1384,
+    "category": "Robotics",
+    "tags": [
+      "Robotics",
+      "Computer vision",
+      "Motion planning"
+    ],
+    "description": "Autonomous robotic welding using 3D vision and AI-driven motion planning.",
+    "website": "https://www.tetragen.ai/",
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.tetragen.ai/contact",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "tracktile",
+    "name": "Tracktile",
+    "legal_name": null,
+    "city": "Charlottetown",
+    "municipality": null,
+    "province": "PE",
+    "country": "CA",
+    "lat": 46.2382,
+    "lng": -63.1311,
+    "category": "Industrial AI",
+    "tags": [
+      "Manufacturing",
+      "Forecasting",
+      "Supply chain"
+    ],
+    "description": "AI-assisted production, inventory and forecasting for food manufacturers.",
+    "website": "https://tracktile.io/",
+    "careers": "https://tracktile.io/careers",
+    "github": "https://github.com/tracktile",
+    "evidence": [
+      {
+        "url": "https://tracktile.io/blog/tracktile-seed-funding",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://betakit.com/tracktile-banks-on-maritime-hospitality-to-scale-its-operations-software-for-messy-manufacturing/",
+        "type": "news report",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "triyo",
+    "name": "TRIYO",
+    "legal_name": "TS Analytics Canada Ltd.",
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "Fintech",
+    "tags": [
+      "Finance",
+      "Compliance",
+      "Automation"
+    ],
+    "description": "Automates financial-crime and compliance workflows.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "tulip",
+    "name": "Tulip",
+    "legal_name": "Tulip.io Inc.",
+    "city": "Kitchener",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.4516,
+    "lng": -80.4925,
+    "category": "Enterprise AI",
+    "tags": [
+      "Retail",
+      "Automation",
+      "Personalization"
+    ],
+    "description": "Retail software with AI-assisted customer insights and employee workflows.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "variational-ai",
+    "name": "Variational AI",
+    "legal_name": "Variational AI Inc.",
+    "city": "Vancouver",
+    "municipality": null,
+    "province": "BC",
+    "country": "CA",
+    "lat": 49.2827,
+    "lng": -123.1207,
+    "category": "Healthcare & Bio",
+    "tags": [
+      "Generative AI",
+      "Drug discovery",
+      "Biotech"
+    ],
+    "description": "Generative models for small-molecule drug discovery.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "vendasta",
+    "name": "Vendasta",
+    "legal_name": "Vendasta Technologies Inc.",
+    "city": "Saskatoon",
+    "municipality": null,
+    "province": "SK",
+    "country": "CA",
+    "lat": 52.1332,
+    "lng": -106.67,
+    "category": "Enterprise AI",
+    "tags": [
+      "Agents",
+      "Marketing",
+      "Automation"
+    ],
+    "description": "AI assistants for marketing and customer communication workflows.",
+    "website": null,
+    "careers": null,
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+        "type": "government listing",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "waabi",
+    "name": "Waabi",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "category": "Mobility & Transport",
+    "tags": [
+      "Autonomy",
+      "Simulation",
+      "Robotics"
+    ],
+    "description": "End-to-end physical AI technology for autonomous trucking.",
+    "website": "https://waabi.ai/",
+    "careers": "https://waabi.ai/careers",
+    "github": null,
+    "evidence": [
+      {
+        "url": "https://waabi.ai/",
+        "type": "official company website",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://www.freightwaves.com/news/waabi-750m-series-c-unicorn",
+        "type": "news report",
+        "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-24",
+    "review_note": null
+  }
+]

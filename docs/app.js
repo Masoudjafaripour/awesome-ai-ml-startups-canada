@@ -1,0 +1,200 @@
+/* Independent vanilla-JS explorer. No code from the inspiration directory. */
+'use strict';
+
+const REGIONS = {
+  AB:'Alberta', BC:'British Columbia', MB:'Manitoba', NB:'New Brunswick', NL:'Newfoundland and Labrador',
+  NT:'Northwest Territories', NS:'Nova Scotia', NU:'Nunavut', ON:'Ontario', PE:'Prince Edward Island',
+  QC:'Québec', SK:'Saskatchewan', YT:'Yukon'
+};
+const REPO='https://github.com/Masoudjafaripour/awesome-ai-ml-startups-canada';
+const SOURCE_LABELS={'government listing':'Gov. sourced','official company website':'Company sourced','municipal business directory':'Municipal sourced','news report':'Media sourced'};
+const SUPPORT_LABELS={identity:'identity',location:'location',ai_activity:'AI activity'};
+const TOPICS=['LLM','Agents','Robotics','Computer vision','Generative AI','Healthcare','Automation','Geospatial'];
+const el=(id)=>document.getElementById(id);
+const html=(s)=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=(s)=>{try{const u=new URL(s);return ['https:','http:'].includes(u.protocol)?u.href:null;}catch{return null;}};
+const place=(c)=>`${c.city}, ${c.province}`;
+const params=new URLSearchParams(location.search);
+const state={companies:[],filtered:[],province:params.get('province')||'',city:params.get('city')||'',category:params.get('category')||'',search:params.get('q')||'',topic:params.get('topic')||'',sort:'name',limit:12,savedOnly:false,saved:new Set(),map:null,markers:null,regions:null};
+if(!REGIONS[state.province])state.province='';
+try{const initial=JSON.parse(localStorage.getItem('caai-saved')||'[]');state.saved=new Set(Array.isArray(initial)?initial:[]);}catch{}
+
+function start(){
+  for(const [code,name] of Object.entries(REGIONS)){
+    el('provinceSelect').add(new Option(`${name} (${code})`,code));
+    el('suggestProvince').add(new Option(`${name} (${code})`,code));
+  }
+  el('search').value=state.search;
+  el('provinceSelect').value=state.province;
+  el('search').addEventListener('input',e=>{state.search=e.target.value;state.limit=12;update(false);});
+  el('provinceSelect').addEventListener('change',e=>{state.province=e.target.value;state.city='';state.limit=12;updateCities();update(true);});
+  el('citySelect').addEventListener('change',e=>{state.city=e.target.value;state.limit=12;update(true);});
+  el('categorySelect').addEventListener('change',e=>{state.category=e.target.value;state.limit=12;update(false);});
+  el('sortSelect').addEventListener('change',e=>{state.sort=e.target.value;update(false);});
+  el('resetBtn').addEventListener('click',resetFilters);
+  el('savedBtn').addEventListener('click',()=>{state.savedOnly=!state.savedOnly;state.limit=12;update(false);});
+  el('loadMore').addEventListener('click',()=>{state.limit+=12;renderCards();});
+  el('exportBtn').addEventListener('click',exportCSV);
+  for(const id of ['suggestBtn','sidebarSuggest','footerSuggest']) el(id).addEventListener('click',()=>el('suggestDialog').showModal());
+  el('closeSuggest').addEventListener('click',()=>el('suggestDialog').close());
+  el('closeCompany').addEventListener('click',()=>el('companyDialog').close());
+  el('suggestForm').addEventListener('submit',suggest);
+  for(const dlg of [el('companyDialog'),el('suggestDialog')])dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close();});
+  document.addEventListener('keydown',e=>{if(e.key==='/'&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName)&&!e.ctrlKey&&!e.metaKey){e.preventDefault();el('search').focus();}});
+  el('topicChips').innerHTML=TOPICS.map(t=>`<button class="topic-chip" data-topic="${html(t)}" type="button">${html(t)}</button>`).join('');
+  el('topicChips').addEventListener('click',e=>{const b=e.target.closest('[data-topic]');if(!b)return;const t=b.dataset.topic;state.topic=state.topic===t?'':t;state.limit=12;update(false);});
+  fetch('./data/companies.json').then(r=>{if(!r.ok)throw Error(`HTTP ${r.status}`);return r.json();}).then(data=>{
+    if(!Array.isArray(data))throw Error('Invalid company dataset');
+    state.companies=data;
+    for(const c of data)c.searchText=AtlasCore.fold([c.name,c.legal_name,c.city,c.municipality,REGIONS[c.province],c.province,c.category,c.description,...(c.tags||[])].join(' '));
+    el('companyStat').textContent=data.length;
+    el('cityStat').textContent=new Set(data.map(c=>`${c.city}/${c.province}`)).size;
+    const cats=[...new Set(data.map(c=>c.category))].sort((a,b)=>a.localeCompare(b));
+    cats.forEach(x=>el('categorySelect').add(new Option(x,x)));
+    if(!cats.includes(state.category))state.category='';
+    el('categorySelect').value=state.category;
+    updateCities();initMap();update(true);
+    if(params.get('company'))showCompany(params.get('company'));
+  }).catch(err=>{el('cards').innerHTML=`<div class="empty"><strong>Could not load the directory.</strong>Run <code>python3 -m http.server 8000 -d docs</code>, then open <code>http://localhost:8000</code>.<br/>${html(err.message)}</div>`;});
+}
+function updateCities(){
+  const names=[...new Set(state.companies.filter(c=>!state.province||c.province===state.province).map(c=>c.city))].sort((a,b)=>a.localeCompare(b));
+  const sel=el('citySelect');sel.replaceChildren(new Option('All cities',''));
+  names.forEach(n=>sel.add(new Option(n,n)));
+  if(!names.includes(state.city))state.city='';sel.value=state.city;
+}
+function filterCompany(c){
+  if(state.province&&c.province!==state.province)return false;
+  if(state.city&&c.city!==state.city)return false;
+  if(state.category&&c.category!==state.category)return false;
+  if(state.savedOnly&&!state.saved.has(c.id))return false;
+  return AtlasCore.matchesQuery(c.searchText,state.search)&&AtlasCore.matchesQuery(c.searchText,state.topic);
+}
+function update(zoomMap){
+  state.filtered=state.companies.filter(filterCompany);
+  const comparators={name:(a,b)=>a.name.localeCompare(b.name),city:(a,b)=>a.city.localeCompare(b.city)||a.name.localeCompare(b.name),category:(a,b)=>a.category.localeCompare(b.category)||a.name.localeCompare(b.name)};
+  state.filtered.sort(comparators[state.sort]);
+  el('resultCount').textContent=state.filtered.length;
+  const where=[state.city|| (state.province?REGIONS[state.province]:'across Canada')];
+  if(state.category)where.push(state.category);
+  if(state.topic)where.push(state.topic);
+  if(state.savedOnly)where.push('saved');
+  el('filterSummary').textContent=where.join(' · ');
+  el('savedBtn').setAttribute('aria-pressed',String(state.savedOnly));
+  el('savedBtn').innerHTML=`${state.savedOnly?'★':'☆'} Saved <span id="savedCount">${state.saved.size}</span>`;
+  for(const b of el('topicChips').querySelectorAll('[data-topic]')){b.classList.toggle('selected',b.dataset.topic===state.topic);b.setAttribute('aria-pressed',String(b.dataset.topic===state.topic));}
+  const q=new URLSearchParams();for(const k of ['province','city','category'])if(state[k])q.set(k,state[k]);
+  if(state.search.trim())q.set('q',state.search.trim());if(state.topic)q.set('topic',state.topic);
+  try{history.replaceState(null,'',location.pathname+(q.toString()?'?'+q.toString():'')+location.hash);}catch{}
+  renderCards();renderMap(zoomMap);
+}
+function card(c){
+  const kind=c.evidence?.[0]?.type||'supporting source';
+  return `<article class="company-card" data-id="${html(c.id)}">
+  <div class="card-top"><div class="card-heading"><h4>${html(c.name)}</h4><span>${html(place(c))}</span></div><button class="favorite ${state.saved.has(c.id)?'active':''}" data-fave="${html(c.id)}" aria-label="${state.saved.has(c.id)?'Remove':'Save'} ${html(c.name)}" title="Save company">${state.saved.has(c.id)?'★':'☆'}</button></div>
+  <p>${html(c.description)}</p><div class="card-tags">${html([c.category,...(c.tags||[]).slice(0,2)].join(", "))}</div>
+  <div class="card-footer"><span class="source-type">${html(SOURCE_LABELS[kind]||'Sourced')}</span><div class="card-actions">${safeUrl(c.website)?`<a href="${html(safeUrl(c.website))}" target="_blank" rel="noopener noreferrer">Website</a>`:''}<button type="button" data-details="${html(c.id)}">Details</button></div></div></article>`;
+}
+function renderCards(){
+  const root=el('cards');
+  root.innerHTML=state.filtered.length?state.filtered.slice(0,state.limit).map(card).join(''):'<div class="empty"><strong>No matches found.</strong>Try another city or category, or suggest a missing company.</div>';
+  el('loadMore').hidden=state.filtered.length<=state.limit;
+  root.querySelectorAll('[data-fave]').forEach(b=>b.addEventListener('click',()=>toggleFavorite(b.dataset.fave)));
+  root.querySelectorAll('[data-details]').forEach(b=>b.addEventListener('click',()=>showCompany(b.dataset.details)));
+}
+function toggleFavorite(id){if(state.saved.has(id))state.saved.delete(id);else state.saved.add(id);try{localStorage.setItem('caai-saved',JSON.stringify([...state.saved]));}catch{}
+  update(false);
+  // Cards are re-rendered, so return keyboard focus to the same button.
+  (document.querySelector(`[data-fave="${CSS.escape(id)}"]`)||el('savedBtn')).focus({preventScroll:true});
+}
+function showCompany(id){
+  const c=state.companies.find(x=>x.id===id);if(!c)return;
+  const official=safeUrl(c.website),careers=safeUrl(c.careers),github=safeUrl(c.github);
+  const links=[[official,'Visit website'],[careers,'Careers'],[github,'GitHub']].filter(([u])=>u);
+  el('companyDetail').innerHTML=`<div class="detail-type">${html(c.category)}</div><h2>${html(c.name)}</h2><p class="detail-place">${html(place(c))}, Canada${c.municipality?` · part of ${html(c.municipality)}`:''}</p>${c.legal_name&&c.legal_name!==c.name?`<p class="detail-legal">Listed in the source as ${html(c.legal_name)}</p>`:''}<p>${html(c.description)}</p><div class="detail-chips">${(c.tags||[]).map(t=>`<span>${html(t)}</span>`).join('')}</div><div class="detail-links">${links.map(([u,t])=>`<a href="${html(u)}" target="_blank" rel="noopener noreferrer">${t}</a>`).join('')}</div><div class="evidence-box"><h3>Sources</h3>${(c.evidence||[]).map(e=>`<p>${html(e.type)} · checked ${html(e.checked_on)}${e.supports?` · supports ${html(e.supports.map(s=>SUPPORT_LABELS[s]||s).join(', '))}`:''}<br/><a href="${html(safeUrl(e.url)||'#')}" target="_blank" rel="noopener noreferrer">${html(e.url)}</a></p>`).join('')}${c.review_note?`<p class="review-note"><strong>Needs another look:</strong> ${html(c.review_note)}</p>`:''}<p>Location marker represents the city centre, not a street-level office. Startup status, hiring and company ownership may have changed.</p></div>`;
+  el('companyDialog').showModal();
+}
+function resetFilters(){Object.assign(state,{search:'',province:'',city:'',category:'',topic:'',savedOnly:false,limit:12});el('search').value='';el('provinceSelect').value='';el('categorySelect').value='';updateCities();update(true);}
+const MAP_HOME=[[40,-139],[72,-54]];
+function initMap(){
+  if(!window.L){renderSketchMap();return;}
+  el('map').innerHTML='';
+  state.map=L.map('map',{scrollWheelZoom:false,minZoom:2,maxZoom:10,zoomSnap:.25,maxBounds:[[30,-175],[86,-20]]}).fitBounds(MAP_HOME);
+  state.map.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
+  state.markers=L.layerGroup().addTo(state.map);
+  state.map.on('zoomend',()=>renderMap(false));
+  fetch('./data/canada.geojson').then(r=>{if(!r.ok)throw Error(`HTTP ${r.status}`);return r.json();}).then(data=>{
+    state.regions=L.geoJSON(data,{attribution:'Natural Earth',style:regionStyle,onEachFeature:(f,layer)=>{
+      layer.bindTooltip(f.properties.name,{sticky:true});
+      layer.on('click',()=>setPlace(state.province===f.properties.code?'':f.properties.code,''));
+    }}).addTo(state.map);
+  }).catch(err=>console.warn('Province outlines unavailable:',err.message));
+}
+function regionStyle(f){
+  const on=f.properties.code===state.province;
+  return {color:'#1d2421',weight:on?2:.9,fillColor:on?'#f0b98d':'#fbf6ec',fillOpacity:1};
+}
+function setPlace(province,city){state.province=province;state.city=city;state.limit=12;el('provinceSelect').value=province;updateCities();update(true);}
+function citiesInView(){
+  const byCity=new Map();
+  for(const c of state.filtered){const key=`${c.province}:${c.city}`;if(!byCity.has(key))byCity.set(key,{province:c.province,city:c.city,lat:c.lat,lng:c.lng,count:0});byCity.get(key).count++;}
+  return [...byCity.values()];
+}
+function renderMap(zoom){
+  if(!state.map){renderSketchMap();return;}
+  const cities=citiesInView();
+  if(zoom){
+    // Moving first keeps clusters correct for the new zoom level.
+    const bounds=cities.map(c=>[c.lat,c.lng]);
+    if(!state.province&&!state.city&&cities.length!==1)state.map.fitBounds(MAP_HOME,{animate:false});
+    else if(bounds.length>1)state.map.fitBounds(bounds,{padding:[45,45],maxZoom:7,animate:false});
+    else if(bounds.length===1)state.map.setView(bounds[0],6,{animate:false});
+  }
+  if(state.regions)state.regions.setStyle(regionStyle);
+  state.markers.clearLayers();
+  const points=cities.map(c=>({...c,...(({x,y})=>({x,y}))(state.map.latLngToLayerPoint([c.lat,c.lng]))}));
+  for(const group of AtlasCore.clusterPoints(points,30)){
+    const n=group.count,main=group.members[0],size=Math.min(44,26+n);
+    const single=group.members.length===1;
+    const label=`${single?place(main):`${place(main)} and ${group.members.length-1} nearby`}: ${n} organization${n===1?'':'s'}`;
+    const icon=L.divIcon({className:'',html:`<div class="atlas-pin" style="width:${size}px;height:${size}px">${n}</div>`,iconSize:[size,size]});
+    const marker=L.marker([main.lat,main.lng],{icon,riseOnHover:true}).bindTooltip(html(label)).on('click keypress',e=>{
+      if(e.type==='keypress'&&e.originalEvent.key!=='Enter')return;
+      if(single)setPlace(main.province,main.city);
+      else state.map.fitBounds(group.members.map(m=>[m.lat,m.lng]),{padding:[60,60],maxZoom:10});
+    }).addTo(state.markers);
+    // Leaflet only applies `alt` to image icons, so name these buttons explicitly.
+    marker.getElement()?.setAttribute('aria-label',label);
+  }
+}
+function renderSketchMap(){
+  // Offline fallback: longitude/latitude scatter plot, not a street map or provincial boundaries.
+  // The same click-to-filter interaction works without tile/JavaScript CDNs.
+  const w=920,h=300,px=55,py=28;
+  const x=lng=>px+(lng+142)/93*(w-px*2);
+  const y=lat=>py+(80-lat)/42*(h-py*2);
+  const grid=[-135,-120,-105,-90,-75,-60].map(n=>`<line x1="${x(n)}" y1="0" x2="${x(n)}" y2="${h}" stroke="#9db9b6" stroke-width="0.8" stroke-dasharray="2 7"/>`).join('')+
+      [45,55,65,75].map(n=>`<line y1="${y(n)}" x1="0" y2="${y(n)}" x2="${w}" stroke="#9db9b6" stroke-width="0.8" stroke-dasharray="2 7"/>`).join('');
+  const cities=new Map();for(const c of state.filtered){const k=`${c.province}:${c.city}`;if(!cities.has(k))cities.set(k,{...c,count:0});cities.get(k).count++;}
+  const dots=[...cities.values()].map(c=>`<g data-place="${html(c.province+':'+c.city)}" tabindex="0" role="button" aria-label="Filter ${html(place(c))} (${c.count} organizations)"><circle cx="${x(c.lng)}" cy="${y(c.lat)}" r="${Math.min(14,6+c.count/2)}" fill="#c23b22" fill-opacity=".24" stroke="#c23b22" stroke-width="1.5"/><circle cx="${x(c.lng)}" cy="${y(c.lat)}" r="2" fill="#c23b22"/><title>${html(place(c))}: ${c.count} organization(s)</title></g>`).join('');
+  el('map').innerHTML=`<svg class="sketch-map" viewBox="0 0 ${w} ${h}" role="img" aria-label="Longitude and latitude plot of Canadian AI organizations"><defs><radialGradient id="sketchGrad"><stop offset="0" stop-color="#cfe3df"/><stop offset="1" stop-color="#cfe3df"/></radialGradient></defs><rect width="${w}" height="${h}" fill="url(#sketchGrad)"/>${grid}<text x="25" y="38" fill="#4b5b57" font-size="11" letter-spacing="2">PACIFIC</text><text x="725" y="42" fill="#4b5b57" font-size="11" letter-spacing="2">ARCTIC</text><text x="778" y="268" fill="#4b5b57" font-size="11" letter-spacing="2">ATLANTIC</text>${dots}<text x="28" y="${h-21}" fill="#4b5b57" font-size="11">CITY DISTRIBUTION · LONGITUDE / LATITUDE</text></svg>`;
+  for(const node of el('map').querySelectorAll('[data-place]')){
+    const choose=()=>{const [province,...part]=node.getAttribute('data-place').split(':');state.province=province;state.city=part.join(':');state.limit=12;el('provinceSelect').value=province;updateCities();update(false);};
+    node.addEventListener('click',choose);
+    node.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();choose();}});
+  }
+}
+function exportCSV(){
+  const fields=['name','city','province','category','description','website','source_url','last_checked'];
+  const csv=[fields.join(','),...state.filtered.map(c=>[c.name,c.city,c.province,c.category,c.description,c.website,c.evidence?.[0]?.url,c.last_checked].map(AtlasCore.csvCell).join(','))].join('\r\n');
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF',csv],{type:'text/csv;charset=utf-8'}));a.download='canadian-ai-atlas-filtered.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+}
+async function suggest(e){
+  e.preventDefault();const form=new FormData(e.target);const data={name:String(form.get('name')||'').trim(),city:String(form.get('city')||'').trim(),province:form.get('province'),category:'Needs review',description:String(form.get('description')||'').trim(),source_url:String(form.get('source')||'').trim(),review_status:'candidate'};
+  const content=JSON.stringify(data,null,2);
+  el('suggestOutput').value=content;el('suggestOutput').hidden=false;
+  el('suggestIssue').href=`${REPO}/issues/new?${new URLSearchParams({title:`Add company: ${data.name}`,body:'```json\n'+content+'\n```'})}`;el('suggestIssue').hidden=false;
+  try{await navigator.clipboard.writeText(content);el('suggestMessage').textContent='Copied! Paste this into a repository issue or pull request for review.';}
+  catch{el('suggestMessage').textContent='Copy the JSON above and submit it through a repository issue or pull request.';}
+}
+document.addEventListener('DOMContentLoaded',start);

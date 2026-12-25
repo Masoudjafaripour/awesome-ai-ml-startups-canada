@@ -1,0 +1,121 @@
+"""Browser tests. Skipped unless Playwright is installed (pip install playwright).
+
+Set ATLAS_BROWSER_CHANNEL=chrome to use an installed Chrome.
+"""
+import functools
+import http.server
+import os
+import threading
+import unittest
+from pathlib import Path
+
+try:
+    from playwright.sync_api import sync_playwright
+except ImportError:
+    sync_playwright = None
+
+DOCS = Path(__file__).resolve().parents[1] / 'docs'
+
+
+class Quiet(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, *args):
+        pass
+
+
+@unittest.skipUnless(sync_playwright, 'Playwright is not installed')
+class Site(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.server = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(Quiet, directory=str(DOCS)))
+        threading.Thread(target=cls.server.serve_forever, daemon=True).start()
+        cls.base = f'http://127.0.0.1:{cls.server.server_port}/'
+        cls.playwright = sync_playwright().start()
+        cls.browser = cls.playwright.chromium.launch(channel=os.getenv('ATLAS_BROWSER_CHANNEL') or None)
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.browser.close()
+        cls.playwright.stop()
+        cls.server.shutdown()
+        cls.server.server_close()
+
+    def open(self, query='', width=1280):
+        page = self.browser.new_page(viewport={'width': width, 'height': 850})
+        page.set_default_timeout(8000)
+        self.addCleanup(page.close)
+        self.errors = []
+        page.on('pageerror', lambda e: self.errors.append(str(e)))
+        # External fonts are optional; block them so tests do not depend on the network.
+        page.route('**/*', lambda r: r.continue_() if r.request.url.startswith(self.base) else r.abort())
+        page.goto(self.base + query)
+        page.wait_for_selector('.company-card')
+        page.wait_for_selector('#map path.leaflet-interactive', state='attached')
+        return page
+
+    def count(self, page):
+        return int(page.inner_text('#resultCount'))
+
+    def test_loads_and_map_totals_match(self):
+        page = self.open()
+        pins = [int(t) for t in page.locator('.atlas-pin').all_inner_texts()]
+        self.assertEqual(sum(pins), self.count(page))
+        self.assertEqual(page.locator('#map path.leaflet-interactive').count(), 13)
+        self.assertEqual(page.evaluate("getComputedStyle(document.querySelector('#map')).overflow"), 'hidden')
+        self.assertEqual(self.errors, [])
+
+    def test_no_sideways_scroll_on_phones(self):
+        for width in (320, 375, 768):
+            with self.subTest(width):
+                page = self.open(width=width)
+                self.assertLessEqual(page.evaluate('document.documentElement.scrollWidth - innerWidth'), 0)
+                button = page.locator('#suggestBtn').bounding_box()
+                self.assertLessEqual(button['x'] + button['width'], width)
+
+    def test_search_filters_and_reset(self):
+        page = self.open()
+        total = self.count(page)
+        page.fill('#search', 'montreal')
+        self.assertGreater(self.count(page), 0)
+        page.fill('#search', 'zzzz')
+        self.assertIn('No matches', page.inner_text('#cards'))
+        page.click('#resetBtn')
+        self.assertEqual(self.count(page), total)
+        page.select_option('#provinceSelect', 'NU')
+        self.assertEqual(self.count(page), 1)
+        self.assertIn('province=NU', page.url)
+
+    def test_marker_filters_to_city(self):
+        page = self.open('?province=YT')
+        page.select_option('#provinceSelect', '')
+        page.locator('.leaflet-marker-icon[aria-label^="Whitehorse"]').click()
+        self.assertEqual(page.input_value('#citySelect'), 'Whitehorse')
+
+    def test_unknown_url_filters_are_ignored(self):
+        self.assertEqual(self.count(self.open('?province=ZZ&category=Nope')), self.count(self.open()))
+
+    def test_saving_keeps_focus_and_persists(self):
+        page = self.open()
+        page.locator('[data-fave]').first.focus()
+        page.keyboard.press('Enter')
+        self.assertTrue(page.evaluate("document.activeElement.matches('[data-fave].active')"))
+        page.click('#savedBtn')
+        self.assertEqual(self.count(page), 1)
+        page.reload()
+        page.wait_for_selector('.favorite.active')
+
+    def test_details_link_and_suggestion(self):
+        page = self.open('?company=waabi')
+        self.assertIn('supports', page.inner_text('#companyDetail'))
+        page.click('#closeCompany')
+        page.click('#suggestBtn')
+        page.fill('#suggestForm [name=name]', 'Test & Co')
+        page.fill('#suggestForm [name=city]', 'Regina')
+        page.fill('#suggestForm [name=source]', 'https://a.test')
+        page.fill('#suggestForm [name=description]', 'ML')
+        page.click('#suggestForm [type=submit]')
+        page.wait_for_selector('#suggestIssue', state='visible')
+        self.assertIn('Test+%26+Co', page.get_attribute('#suggestIssue', 'href'))
+
+
+if __name__ == '__main__':
+    unittest.main()

@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Canadian AI Atlas: generated or local-only discovery files
+.DS_Store
+.env.*
+data/canadian_places.csv
+data/candidates.jsonl
+data/discovery_state.json
+data/search_plan.csv
+data/seed_snapshot.json

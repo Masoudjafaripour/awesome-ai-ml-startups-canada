@@ -1,0 +1,19 @@
+{
+  "name": "Example Canadian AI Company",
+  "legal_name": null,
+  "city": "Kelowna",
+  "province": "BC",
+  "category": "Computer Vision",
+  "description": "One-sentence original, source-backed description of the company.",
+  "tags": ["Computer vision", "Industry"],
+  "website": "https://example.com",
+  "lat": 49.8880,
+  "lng": -119.4960,
+  "evidence": [
+    {
+      "url": "https://example.com/about",
+      "type": "official company website",
+      "supports": ["identity", "location", "ai_activity"]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="A source-backed explorer of Canadian AI companies, from major hubs to northern communities. Filter by city, province and technology." />
+  <meta name="theme-color" content="#fbf6ec" />
+  <title>Canadian AI Atlas: AI companies across Canada</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Condensed:wght@400;500;600&family=Libre+Franklin:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./vendor/leaflet/leaflet.css" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script defer src="./vendor/leaflet/leaflet.js"></script>
+  <script defer src="./core.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#explore">Skip to the directory</a>
+  <section class="hero">
+    <header class="header wrap">
+      <a href="./" class="brand"><svg viewBox="0 0 44 30" aria-hidden="true"><path d="M2 28 16 6l7 11 5-7 14 18Z" /><path d="m11 14 5 4 4-5" /></svg><span>Canadian AI Atlas</span></a>
+      <nav class="nav"><a href="#explore">Map and directory</a><a href="#method">How we check</a></nav>
+      <button class="btn btn-primary" id="suggestBtn">Suggest a company</button>
+    </header>
+    <div class="hero-copy wrap">
+      <h1>Canada builds AI in more places than you think.</h1>
+      <p><span id="companyStat">56</span> companies in <span id="cityStat">28</span> communities, from Vancouver to Iqaluit. Every one is linked to its source.</p>
+      <a href="#explore" class="btn btn-primary">Find them on the map</a>
+    </div>
+    <picture class="hero-photo"><source media="(max-width: 720px)" srcset="./images/moraine-lake-1100.jpg" /><img src="./images/moraine-lake-2400.jpg" width="2400" height="1590" alt="Sunrise on the peaks above Moraine Lake in the Canadian Rockies, Alberta" fetchpriority="high" /></picture>
+    <a class="photo-credit" href="https://commons.wikimedia.org/wiki/File:Moraine_Lake_sunrise.jpg" target="_blank" rel="noopener noreferrer">Moraine Lake, Alberta. Photo: Jakub Fryš, CC BY-SA 4.0</a>
+  </section>
+
+  <main>
+    <section class="explore wrap" id="explore">
+      <div class="section-intro"><h2>Who is building, and where</h2><button class="btn" id="exportBtn" title="Export visible results as CSV">Export CSV</button></div>
+      <div class="filters" role="search" aria-label="Search and filters">
+        <label class="field field-search">Search<input id="search" type="search" placeholder="Name, topic or city" autocomplete="off" /></label>
+        <label class="field">Province or territory<select id="provinceSelect"><option value="">All of Canada</option></select></label>
+        <label class="field">City<select id="citySelect"><option value="">All cities</option></select></label>
+        <label class="field">Specialization<select id="categorySelect"><option value="">All specializations</option></select></label>
+        <div id="topicChips" class="topic-chips" role="group" aria-label="Popular topics"></div>
+        <button id="resetBtn" class="text-button">Clear filters</button>
+      </div>
+      <div class="map-panel"><div id="map" role="region" aria-label="Map of source-backed Canadian AI companies"><div class="map-fallback">Loading map…</div></div></div>
+      <p class="map-caption">Select a province or a marker to filter. Markers show city centres, not office addresses.</p>
+      <div class="results-toolbar"><div class="result-head" role="status"><h3><span id="resultCount">0</span> organizations</h3><span id="filterSummary">across Canada</span></div><div class="toolbar-right"><label for="sortSelect">Sort by</label><select id="sortSelect"><option value="name">Name</option><option value="city">City</option><option value="category">Field</option></select><button id="savedBtn" class="btn" aria-pressed="false">☆ Saved <span id="savedCount">0</span></button></div></div>
+          <div class="cards" id="cards"><div class="loading">Loading source-backed company records…</div></div>
+          <div class="load-more-wrap"><button id="loadMore" class="btn" hidden>Show more companies</button></div>
+      <p class="missing">Know one we missed? Any Canadian community counts. <button id="sidebarSuggest" class="text-button">Suggest a company</button></p>
+    </section>
+
+    <section id="method" class="method"><div class="wrap method-inner"><h2>How we check</h2><div class="method-content"><p>This is a directory, not a ranking. A company is listed when a source we can point to shows who it is, where it works and what it does with AI.</p><dl><div><dt>Sources are attached</dt><dd>Open any company to see its government listing, own website or news coverage, and the date it was checked.</dd></div><div><dt>Doubts are shown</dt><dd>Each source says what it supports. If something needs another look, the company page says so.</dd></div><div><dt>Nothing publishes itself</dt><dd>Automated search only finds leads. They are reviewed before they are added.</dd></div></dl><div class="source-note">Sources include <a href="https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html" target="_blank" rel="noopener noreferrer">ISED Canada's 2026 company list</a>, official company sites, and independently attributed local reporting. Province outlines come from <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer">Natural Earth</a> (public domain). Geographic discovery can use <a href="https://www.geonames.org/" target="_blank" rel="noopener noreferrer">GeoNames (CC BY 4.0)</a>. </div></div></div></section>
+  </main>
+
+  <footer class="footer wrap"><p><strong>Canadian AI Atlas</strong><br />Independent, and not affiliated with the companies listed. Details may change.</p><div class="footer-links"><a href="#explore">Map and directory</a><a href="#method">How we check</a><button id="footerSuggest" class="text-button">Suggest a company</button></div></footer>
+
+  <dialog id="companyDialog" class="dialog"><div class="dialog-inner"><button class="dialog-x" id="closeCompany" aria-label="Close">×</button><div id="companyDetail"></div></div></dialog>
+  <dialog id="suggestDialog" class="dialog"><form id="suggestForm" class="dialog-inner"><button type="button" class="dialog-x" id="closeSuggest" aria-label="Close">×</button><h2>Suggest a company</h2><p>Generate a structured suggestion you can copy into a GitHub issue or pull request. Submissions are not sent anywhere automatically.</p><label>Company name<input name="name" required placeholder="e.g. Northern AI Labs" maxlength="120" /></label><label>Canadian city<input name="city" required placeholder="e.g. Yellowknife" maxlength="120" /></label><label>Province / territory<select name="province" id="suggestProvince" required></select></label><label>Official website or supporting source<input name="source" type="url" required placeholder="https://company.example" /></label><label>What AI do they build?<textarea name="description" rows="3" required maxlength="600" placeholder="A concise, evidence-backed description"></textarea></label><button class="btn btn-primary" type="submit">Create suggestion</button><textarea id="suggestOutput" rows="9" readonly hidden aria-label="Generated JSON suggestion"></textarea><p id="suggestMessage" class="suggest-message" role="status"></p><a id="suggestIssue" class="text-button" target="_blank" rel="noopener noreferrer" hidden>Open a GitHub issue with this suggestion</a></form></dialog>
+</body>
+</html>

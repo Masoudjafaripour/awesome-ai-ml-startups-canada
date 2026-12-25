@@ -1,0 +1,117 @@
+import copy
+import datetime as dt
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import add_company
+import common
+from validate_data import validate, warnings
+
+TODAY = dt.date(2026, 12, 24)
+
+
+def record(**changes):
+    row = {
+        'id': 'northern-ai', 'name': 'Northern AI', 'city': 'Yellowknife', 'province': 'NT', 'country': 'CA',
+        'lat': 62.45, 'lng': -114.37, 'category': 'Enterprise AI', 'tags': ['ML'], 'description': 'Builds ML tools.',
+        'website': 'https://northern.test/', 'last_checked': '2026-12-01',
+        'evidence': [{'url': 'https://northern.test/about', 'type': 'official company website',
+                      'checked_on': '2026-12-01', 'supports': ['identity', 'location', 'ai_activity']}],
+    }
+    row.update(changes)
+    return row
+
+
+class Validation(unittest.TestCase):
+    def assertProblem(self, rows, text):
+        problems = validate(rows, TODAY)
+        self.assertTrue(any(text in p for p in problems), f'{text!r} not in {problems}')
+
+    def test_valid_record(self):
+        self.assertEqual(validate([record()], TODAY), [])
+
+    def test_published_dataset(self):
+        self.assertEqual(validate(common.load_companies()), [])
+
+    def test_bad_values_are_reported_not_raised(self):
+        cases = {
+            'missing lat': {'lat': None}, 'coordinates outside Canada': {'lat': 40.7, 'lng': -74.0},
+            'invalid province': {'province': 'XX'}, 'invalid tags': {'tags': 'ML'},
+            'invalid last_checked date': {'last_checked': None}, 'last_checked is in the future': {'last_checked': '2027-01-01'},
+            'placeholder website': {'website': 'https://example.com'}, 'malformed website': {'website': 'javascript:alert(1)'},
+            'unknown field': {'websit': 'x'}, 'no evidence': {'evidence': []}, 'id is not a slug': {'id': 'Northern AI'},
+        }
+        for text, change in cases.items():
+            with self.subTest(text):
+                self.assertProblem([record(**change)], text)
+        self.assertProblem(['text'], 'must be an object')
+
+    def test_every_claim_needs_evidence(self):
+        row = record()
+        row['evidence'][0]['supports'] = ['identity', 'ai_activity']
+        self.assertProblem([row], 'no evidence supports location')
+
+    def test_duplicates(self):
+        other = dict(id='other', name='Other', website='https://other.test')
+        self.assertEqual(validate([record(), record(**other)], TODAY), [])
+        self.assertProblem([record(), record(**{**other, 'name': 'Northern A.I. Inc.'})], 'duplicate name')
+        self.assertProblem([record(), record(**other, legal_name='Northern AI Ltd.')], 'duplicate name')
+        self.assertProblem([record(), record(**{**other, 'website': 'http://www.northern.test/en'})], 'duplicate website')
+        self.assertProblem([record(), record(**other, lat=62.0)], 'coordinates differ')
+
+    def test_stale_records_warn(self):
+        self.assertIn('last checked', warnings([record(last_checked='2025-01-01')], TODAY)[0])
+
+
+class Identity(unittest.TestCase):
+    def test_name_key(self):
+        self.assertEqual(common.name_key('Montréal IA Inc.'), common.name_key('Montreal IA'))
+        self.assertNotEqual(common.name_key('Element AI'), common.name_key('Element'))
+
+    def test_canonical_url(self):
+        self.assertEqual(common.canonical_url('https://www.a.ca/x/?utm_source=q&b=1#top'), 'a.ca/x?b=1')
+
+
+class AddCompany(unittest.TestCase):
+    def run_cli(self, candidate):
+        with tempfile.TemporaryDirectory() as folder:
+            data, review = Path(folder, 'companies.json'), Path(folder, 'review.json')
+            data.write_text(json.dumps([record()]))
+            review.write_text(json.dumps(candidate))
+            with mock.patch.object(common, 'COMPANIES', data), mock.patch('builtins.print'), \
+                    mock.patch.object(sys, 'argv', ['add_company.py', str(review)]):
+                try:
+                    add_company.main()
+                except SystemExit as error:
+                    return json.loads(data.read_text()), str(error)
+            return json.loads(data.read_text()), None
+
+    def candidate(self, **changes):
+        row = copy.deepcopy(record(id=None, name='Aurora ML', website='https://aurora.test'))
+        row.update(changes)
+        return {k: v for k, v in row.items() if v is not None and k not in ('country', 'last_checked')}
+
+    def test_publishes_sorted(self):
+        rows, error = self.run_cli(self.candidate())
+        self.assertIsNone(error)
+        self.assertEqual([r['id'] for r in rows], ['aurora-ml', 'northern-ai'])
+
+    def test_rejections_leave_data_untouched(self):
+        for change in ({'website': 'https://northern.test'}, {'evidence': None}, {'typo': 1}):
+            with self.subTest(change):
+                rows, error = self.run_cli(self.candidate(**change))
+                self.assertTrue(error)
+                self.assertEqual(len(rows), 1)
+
+    def test_example_is_rejected(self):
+        rows, error = self.run_cli(json.loads((common.ROOT / 'data/reviewed_example.json').read_text()))
+        self.assertIn('placeholder', error)
+
+
+if __name__ == '__main__':
+    unittest.main()
