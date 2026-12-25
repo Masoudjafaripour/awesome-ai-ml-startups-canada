@@ -133,14 +133,10 @@ const AtlasCore = {
     }
     return placed;
   },
-  // Everything a company works on: its tags, then its technical search terms, without repeats.
-  topics(c) {
-    const seen = new Set();
-    return [...(c.tags || []), ...Object.keys(c.keywords || {})].filter(t => {
-      const key = this.fold(t);
-      return !seen.has(key) && seen.add(key);
-    });
-  },
+  // The few topics that describe a company's main work. Its other keywords stay searchable.
+  topics(c) { return c.topics || c.tags || []; },
+  // Known only from a government record, with no website or news coverage found.
+  isEarly(c) { return !c.website && (c.evidence || []).every(e => e.type === 'government listing'); },
   // Push points apart until each pair is `gap` pixels away. Fixed points stay put.
   spreadPoints(points, gap) {
     const out = points.map((p, i) => p.fixed ? {...p} : {...p, x: p.x + Math.cos(i * 2.4) * .5, y: p.y + Math.sin(i * 2.4) * .5});

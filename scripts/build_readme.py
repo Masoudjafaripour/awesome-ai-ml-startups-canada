@@ -28,7 +28,14 @@ def link(c):
     return f'[{cell(c["name"])}]({c["website"] or c["evidence"][0]["url"]})'
 
 
-def render(rows):
+def is_early(c):
+    """Known only from a government record, as in docs/core.js."""
+    return not c.get('website') and all(e['type'] == 'government listing' for e in c['evidence'])
+
+
+def render(everything):
+    early = sorted((c for c in everything if is_early(c)), key=lambda c: fold(c['name']))
+    rows = [c for c in everything if not is_early(c)]
     cities = defaultdict(list)
     for c in sorted(rows, key=lambda c: fold(c['name'])):
         cities[c['city'], c['province']].append(c)
@@ -40,6 +47,8 @@ def render(rows):
     jumps = [f'[{city}](#{anchor(city)}) ({len(group)})' for (city, _), group in main]
     if small:
         jumps.append(f'[More communities](#more-communities) ({sum(len(g) for _, g in small)})')
+    if early:
+        jumps.append(f'[Early listings](#early-listings) ({len(early)})')
     out += [' · '.join(jumps), '']
     for (city, _), group in main:
         out += [f'### {city}', '', '| Company | Field | What it does |', '|---|---|---|']
@@ -48,6 +57,10 @@ def render(rows):
         out += ['### More communities', '', '| City | Company | Field | What it does |', '|---|---|---|---|']
         out += [f'| {city}, {province} | {link(c)} | {c["category"]} | {cell(c["description"])} |'
                 for (city, province), group in small for c in group] + ['']
+    if early:
+        out += ['### Early listings', '', 'Known only from a government record, with no website found yet.', '',
+                '| City | Company | Field | What it does |', '|---|---|---|---|']
+        out += [f'| {c["city"]}, {c["province"]} | {link(c)} | {c["category"]} | {cell(c["description"])} |' for c in early] + ['']
     return '\n'.join(out)
 
 

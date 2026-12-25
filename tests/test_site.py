@@ -281,17 +281,28 @@ class Site(unittest.TestCase):
         page.evaluate("showCompany('waabi')")
         self.assertIn('Not found', page.inner_text('.detail-people'))
 
-    def test_details_show_longer_text_and_all_topics(self):
+    def test_details_show_longer_text_and_main_topics(self):
         page = self.open('?company=daisy-intelligence')
         self.assertIn('What they do', page.inner_text('#companyDetail'))
         self.assertGreater(len(page.inner_text('.detail-about')), 100)
-        missing, many = page.evaluate('''() => [state.companies.find(c => !c.about).id,
-            state.companies.find(c => AtlasCore.topics(c).length > TOPICS_SHOWN).id]''')
+        missing = page.evaluate('state.companies.find(c => !c.about).id')
         page.evaluate('id => showCompany(id)', missing)
         self.assertEqual(page.locator('.detail-about').count(), 0)
-        page.evaluate('id => showCompany(id)', many)
-        self.assertEqual(page.locator('#companyDetail .detail-chips span').count(),
-                         page.evaluate('id => AtlasCore.topics(state.companies.find(c => c.id === id)).length', many))
+        page.evaluate("showCompany('cohere')")
+        self.assertLessEqual(page.locator('#companyDetail .detail-chips span').count(), 8)
+
+    def test_early_listings_are_separate_but_reachable(self):
+        page = self.open()
+        early = page.evaluate('state.companies.filter(AtlasCore.isEarly).length')
+        before = self.count(page)
+        self.assertEqual(before, page.evaluate('state.companies.length') - early)
+        page.click('#earlyBtn')
+        self.assertEqual(self.count(page), before + early)
+        self.assertIn('early=1', page.evaluate('location.search'))
+        page.click('#earlyBtn')
+        self.assertEqual(self.count(page), before)
+        page = self.open('?company=chick-pick')
+        self.assertIn('Chick Pick', page.inner_text('#companyDetail'))
 
     def test_city_view_keeps_suburban_pins_in_view(self):
         for query in ('?province=BC&city=Surrey', '?province=ON&city=Ottawa'):
