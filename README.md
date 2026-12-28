@@ -1,6 +1,6 @@
 # Canadian AI Atlas
 
-AI and machine learning companies across Canada, each linked to a source.
+A list and map of Canadian AI and ML startups and companies, each linked to a source.
 
 **[Explore them on the map](https://masoudjafaripour.github.io/awesome-ai-ml-startups-canada/)**
 

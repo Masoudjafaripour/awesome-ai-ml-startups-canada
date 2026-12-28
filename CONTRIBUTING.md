@@ -15,11 +15,12 @@ Companies and teams that work in Canada and clearly build or apply AI. They don'
 python3 scripts/add_company.py data/your_company.json --dry-run
 python3 scripts/add_company.py data/your_company.json
 python3 scripts/build_readme.py
+python3 scripts/build_pages.py
 ```
 
 5. Open a pull request and mention anything you are unsure about.
 
-For a correction, edit `docs/data/companies.json`, cite the source, and run `build_readme.py`. To ask for a company or logo to be removed, open an issue.
+For a correction, edit `docs/data/companies.json`, cite the source, and run `build_readme.py` and `build_pages.py`. To ask for a company or logo to be removed, open an issue.
 
 Please don't copy descriptions or import other directories in bulk. Use them only for names to look up.
 
@@ -61,6 +62,7 @@ python3 scripts/discover.py --all-cities --max-queries 40 --live
 ```bash
 python3 scripts/validate_data.py
 python3 scripts/build_readme.py --check
+python3 scripts/build_pages.py --check
 python3 -m unittest tests.test_data tests.test_discover
 node --test tests/core.test.js
 

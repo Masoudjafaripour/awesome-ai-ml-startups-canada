@@ -9,6 +9,7 @@ from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import add_company
+import build_pages
 import build_readme
 import common
 from validate_data import validate, warnings
@@ -140,6 +141,29 @@ class AddCompany(unittest.TestCase):
     def test_example_is_rejected(self):
         rows, error = self.run_cli(json.loads((common.ROOT / 'data/reviewed_example.json').read_text()))
         self.assertIn('placeholder', error)
+
+
+class Pages(unittest.TestCase):
+    HOME = '<b id="companyStat">0</b><b id="cityStat">0</b><!-- browse:start --><!-- browse:end -->'
+
+    def rows(self, count):
+        return [record(id=f'co-{i}', name=f'Co {i} <&>', city='Toronto', province='ON') for i in range(count)]
+
+    def test_page_only_with_enough_companies(self):
+        few = build_pages.render(self.rows(build_pages.MIN_PAGE - 1), self.HOME)
+        self.assertEqual(set(few), {'index.html', 'companies/index.html', 'sitemap.xml'})
+        files = build_pages.render(self.rows(build_pages.MIN_PAGE), self.HOME)
+        self.assertIn('companies/toronto/index.html', files)
+        self.assertNotIn('companies/ontario/index.html', files)  # would repeat Toronto
+        self.assertIn('Co 1 &lt;&amp;&gt;', files['companies/toronto/index.html'])
+        self.assertIn('/companies/toronto/</loc>', files['sitemap.xml'])
+        self.assertIn('id="companyStat">10<', files['index.html'])
+
+    def test_full_list_has_every_company_once(self):
+        rows = [c for c in common.load_companies() if not build_readme.is_early(c)]
+        page = build_pages.render(rows, self.HOME)['companies/index.html']
+        for c in rows:
+            self.assertEqual(page.count(f'<li id="{c["id"]}">'), 1, c['id'])
 
 
 if __name__ == '__main__':

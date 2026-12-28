@@ -60,7 +60,7 @@ def main():
     rows.sort(key=lambda c: c['name'].casefold())
     common.write_json(common.COMPANIES, rows)
     print('Published', item['name'], 'to', common.COMPANIES)
-    print('Now run: python3 scripts/build_readme.py')
+    print('Now run: python3 scripts/build_readme.py && python3 scripts/build_pages.py')
 
 
 if __name__ == '__main__':
