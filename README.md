@@ -11,9 +11,9 @@ A company is listed when a source shows who it is, where it works and what it do
 ## Companies by city
 
 <!-- companies:start -->
-**646 companies in 93 cities and communities, across 13 provinces and territories.**
+**660 companies in 95 cities and communities, across 13 provinces and territories.**
 
-[Toronto](#toronto) (130) · [Vancouver](#vancouver) (79) · [Montréal](#montréal) (73) · [Calgary](#calgary) (45) · [Edmonton](#edmonton) (36) · [Ottawa](#ottawa) (34) · [Kitchener](#kitchener) (18) · [Québec City](#québec-city) (16) · [Waterloo](#waterloo) (13) · [Winnipeg](#winnipeg) (10) · [Fredericton](#fredericton) (9) · [Halifax](#halifax) (9) · [North York](#north-york) (8) · [St. John's](#st-johns) (8) · [Markham](#markham) (7) · [Hamilton](#hamilton) (6) · [Mississauga](#mississauga) (6) · [Richmond Hill](#richmond-hill) (6) · [Saskatoon](#saskatoon) (6) · [Sherbrooke](#sherbrooke) (6) · [Victoria](#victoria) (6) · [Dartmouth](#dartmouth) (5) · [London](#london) (5) · [Sudbury](#sudbury) (5) · [Burnaby](#burnaby) (4) · [Oakville](#oakville) (4) · [Regina](#regina) (4) · [More communities](#more-communities) (88) · [Early listings](#early-listings) (43)
+[Toronto](#toronto) (130) · [Vancouver](#vancouver) (84) · [Montréal](#montréal) (73) · [Calgary](#calgary) (45) · [Edmonton](#edmonton) (36) · [Ottawa](#ottawa) (34) · [Kitchener](#kitchener) (18) · [Québec City](#québec-city) (16) · [Waterloo](#waterloo) (13) · [Winnipeg](#winnipeg) (10) · [Burnaby](#burnaby) (9) · [Fredericton](#fredericton) (9) · [Halifax](#halifax) (9) · [North York](#north-york) (8) · [St. John's](#st-johns) (8) · [Markham](#markham) (7) · [Hamilton](#hamilton) (6) · [Mississauga](#mississauga) (6) · [Richmond Hill](#richmond-hill) (6) · [Saskatoon](#saskatoon) (6) · [Sherbrooke](#sherbrooke) (6) · [Victoria](#victoria) (6) · [Dartmouth](#dartmouth) (5) · [London](#london) (5) · [Sudbury](#sudbury) (5) · [North Vancouver](#north-vancouver) (4) · [Oakville](#oakville) (4) · [Regina](#regina) (4) · [More communities](#more-communities) (88) · [Early listings](#early-listings) (43)
 
 ### Toronto
 
@@ -158,6 +158,7 @@ A company is listed when a source shows who it is, where it works and what it do
 | [Apera AI](https://www.apera.ai/) | Robotics | Vision software that helps factory robots pick, place and inspect parts. |
 | [Arbia](https://arbia.io/) | Enterprise AI | AI operating system for food suppliers and distributors. Formerly Stocky AI. |
 | [Awakedata Labs](https://awakedata.com/) | Industrial AI | Platform for building and managing camera-based industrial AI applications. |
+| [Bayes Studio](https://bayesstudio.com/) | Computer Vision | Wildfire monitoring with AI on drones and ground sensors. |
 | [Bía Neuroscience](https://getbia.com/) | Healthcare & Bio | Smart sleep mask that responds to brain signals. |
 | [Boast](https://www.boast.ai/en-ca/) | Fintech | Uses AI to prepare research and development tax credit claims. |
 | [Bonsai Micro](https://bonsai-micro.com/) | ML Infrastructure | Edge machine learning that improves high-speed communication chips. |
@@ -185,6 +186,7 @@ A company is listed when a source shows who it is, where it works and what it do
 | [inlets.ai](https://inlets.ai/) | Healthcare & Bio | Shows health systems how AI assistants describe their services. |
 | [Insights.gg](https://insights.gg/) | Media & Creative | Game recording and review tools with AI highlights for players and esports teams. |
 | [Inverted AI](https://www.inverted.ai/) | Mobility & Transport | Generative simulation of realistic traffic agents for autonomous vehicle development. |
+| [Juno Industries](https://www.junoindustries.ca/) | Robotics | Autonomous systems and AI command software for defence. |
 | [Kapoose Creek Bio](https://kapoosecreek.com/) | Healthcare & Bio | Uses AI to discover medicines from natural compounds. |
 | [Keeyora](https://www.keeyora.com/) | Enterprise AI | Hiring software that flags deceptive job applicants. |
 | [Klue](https://klue.com/) | Enterprise AI | Competitive intelligence platform with AI agents for sales teams. |
@@ -198,6 +200,7 @@ A company is listed when a source shows who it is, where it works and what it do
 | [MineSense](https://minesense.com/) | Industrial AI | Data and AI tools that make mining more efficient. |
 | [MyFO](https://www.myfotech.com/) | Fintech | Family office management platform with AI built into its workflows. |
 | [Niricson](https://www.niricson.com/) | Industrial AI | Drone and AI inspection of dams, bridges and other concrete structures. |
+| [NorBot](https://norbot.ca/) | Robotics | Chooses, sets up and runs autonomous robots for Canadian businesses. |
 | [Offerland](https://offerland.ca/) | Fintech | AI property valuation and discovery tools. |
 | [OnDeck Fisheries AI](https://ondeckai.com/) | Computer Vision | Video and image analysis for fisheries and marine observation. |
 | [Outer Insights](https://outerinsights.com/) | Fintech | Matches founders with investors and automates outreach and scheduling. |
@@ -219,6 +222,7 @@ A company is listed when a source shows who it is, where it works and what it do
 | [Sigen AI](https://sigen.ai/) | Computer Vision | AI video tools, including removing identities from footage. |
 | [SnapCyte](https://www.snapcyte.com/) | Healthcare & Bio | AI image analysis for counting and measuring cells in research labs. |
 | [Spare Labs](https://spare.com/) | Mobility & Transport | AI for public transit agencies, aimed at service efficiency, accessibility and rider experience. |
+| [Spexi](https://www.spexi.com/) | Geospatial | Drone imagery used to build maps and train AI models. |
 | [STYX Intelligence](https://styxintel.com/) | Cybersecurity | Monitors digital risks, including disinformation and impersonation. |
 | [Superpilot](https://www.superpilot.com/) | Media & Creative | AI assistant that builds pages, ads and emails for online stores. |
 | [Terramera](https://www.terramera.com/) | AgTech | Combines green chemistry and machine learning for sustainable agriculture. |
@@ -233,6 +237,7 @@ A company is listed when a source shows who it is, where it works and what it do
 | [VRIFY](https://vrify.com/) | Industrial AI | AI-assisted mineral exploration and 3D project presentations. |
 | [Whatifi](https://whatifi.io/) | Fintech | Cash flow and scenario planning through plain-language questions. |
 | [Yoke](https://www.yokegtm.com/) | Enterprise AI | AI lead research and outreach, from the company behind CoPilot AI. |
+| [ZenaTech](https://www.zenatech.com/) | Robotics | AI-guided drones for inspection, farming, security and defence. |
 
 ### Montréal
 
@@ -519,6 +524,20 @@ A company is listed when a source shows who it is, where it works and what it do
 | [TetraGen Robotics](https://www.tetragen.ai/) | Robotics | Autonomous robotic welding using 3D vision and AI-driven motion planning. |
 | [ZOOMi Technologies](https://www.zoomi.ca/) | Computer Vision | Computer vision solutions and tools for labelling AI training data. |
 
+### Burnaby
+
+| Company | Field | What it does |
+|---|---|---|
+| [Cellula Robotics](https://cellula.com/) | Robotics | Autonomous underwater vehicles for defence, energy and science. |
+| [Electronic Arts (EA Vancouver)](https://www.ea.com/) | Media & Creative | EA Sports studio using machine learning for player movement and in-game behaviour. |
+| [Gandeeva Therapeutics](https://gandeeva.com/) | Healthcare & Bio | Drug discovery using high-resolution protein imaging and machine learning. |
+| [Novarc Technologies](https://www.novarctech.com/) | Robotics | Robot welding systems augmented by intelligent control. |
+| [Nupeak Robotics](https://nupeak.com/) | Robotics | AI-driven robots that pick strawberries. |
+| [Red Rabbit Robotics](https://www.redrabbitrobotics.ai/) | Robotics | Robots that pick, move and inspect loose items in factories. |
+| [Rigid Robotics](https://rigidrobotics.com/) | Robotics | AI for mining shovels, working toward autonomous digging. |
+| [Subvision Robotics](https://www.newventuresbc.com/top-25-spotlight-subvision-robotics/) | Robotics | Autonomous robot that keeps ship hulls clean with UV light. |
+| [TeejLab](https://teejlab.com/) | Cybersecurity | Finds and assesses the APIs that software depends on. |
+
 ### Fredericton
 
 | Company | Field | What it does |
@@ -681,14 +700,14 @@ A company is listed when a source shows who it is, where it works and what it do
 | [LoopX](https://loopx.ai/) | Industrial AI | Thermal and vision AI that prevents mining vehicle collisions and prepares fleets for autonomy. |
 | [SYMX.AI](https://symx.ai/) | Industrial AI | Data and AI tools for mining and heavy industry. |
 
-### Burnaby
+### North Vancouver
 
 | Company | Field | What it does |
 |---|---|---|
-| [Electronic Arts (EA Vancouver)](https://www.ea.com/) | Media & Creative | EA Sports studio using machine learning for player movement and in-game behaviour. |
-| [Gandeeva Therapeutics](https://gandeeva.com/) | Healthcare & Bio | Drug discovery using high-resolution protein imaging and machine learning. |
-| [Novarc Technologies](https://www.novarctech.com/) | Robotics | Robot welding systems augmented by intelligent control. |
-| [TeejLab](https://teejlab.com/) | Cybersecurity | Finds and assesses the APIs that software depends on. |
+| [AOVs Underwater Robotics](https://underwaterrobotics.ca/) | Robotics | AI-operated underwater vehicles for inspection and rescue. |
+| [Browse AI](https://www.browse.ai/) | LLMs & Agents | No-code tool that extracts and monitors data from websites. |
+| [Nexera Robotics](https://www.nexera-robotics.com/) | Robotics | Robotic grippers and AI perception for picking varied objects. |
+| [SenseNet](https://sensenet.ai/) | Computer Vision | AI wildfire detection and monitoring using high-resolution cameras. |
 
 ### Oakville
 
@@ -721,14 +740,14 @@ A company is listed when a source shows who it is, where it works and what it do
 | Delta, BC | [InsureQ](https://insureq.ai/) | Fintech | AI system that helps insurance brokers with underwriting decisions. From BlueCouch AI. |
 | Gibsons, BC | [Hyperspectral Intelligence](https://hyperspectral-intelligence.com/) | Geospatial | Software for analysing hyperspectral data in mineral exploration. |
 | Kelowna, BC | [TerraSense Analytics](https://www.terrasense.ca/) | Computer Vision | AI that combines sensor data for defence and security. |
-| North Vancouver, BC | [Browse AI](https://www.browse.ai/) | LLMs & Agents | No-code tool that extracts and monitors data from websites. |
-| North Vancouver, BC | [Nexera Robotics](https://www.nexera-robotics.com/) | Robotics | Robotic grippers and AI perception for picking varied objects. |
-| North Vancouver, BC | [SenseNet](https://sensenet.ai/) | Computer Vision | AI wildfire detection and monitoring using high-resolution cameras. |
+| Port Coquitlam, BC | [International Submarine Engineering](https://ise.bc.ca/) | Robotics | Autonomous and remotely operated underwater vehicles. |
 | Port Coquitlam, BC | [Skyscouter](https://skyscouter.com/) | Robotics | Autonomous aircraft with onboard AI and data processing. |
 | Port Moody, BC | [Hubbl](https://www.hubbl.com/) | Enterprise AI | Analyzes Salesforce systems and their readiness for AI. |
 | Richmond, BC | [Ma Robot AI](https://marobotai.com/) | Robotics | Perception and decision-making for mobile robots in tight spaces and elevators. |
 | Richmond, BC | [Voxelis](https://www.voxelis.ai/) | Geospatial | Airborne sensors with onboard AI for wildfire and other missions. |
 | Rossland, BC | [ThoughtExchange](https://thoughtexchange.com/) | Enterprise AI | Survey and engagement platform with AI analysis for school districts. |
+| Salmon Arm, BC | [4AG Robotics](https://4ag.ai/) | Robotics | Robots that pick, trim and pack mushrooms using AI vision. |
+| Squamish, BC | [FireSwarm Solutions](https://www.fireswarmsolutions.com/) | Robotics | Drone swarms that fight wildfires day and night. |
 | Surrey, BC | [Binta Financial](https://bintafinancial.com/) | Fintech | AI-powered rent reporting that helps tenants build credit. |
 | Surrey, BC | [mlHealth 360](https://mlhealth360.com/) | Healthcare & Bio | AI that flags urgent findings in brain CT and chest scans. |
 | Vernon, BC | [SQM Group](https://www.sqmgroup.com/) | Enterprise AI | Predicts customer satisfaction from contact centre calls. |
