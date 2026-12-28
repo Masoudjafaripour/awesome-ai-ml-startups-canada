@@ -52,7 +52,7 @@ test('finance filters follow what a company does, not stray words', () => {
   const filters = (category, tags, description) => core.financeFilters({category, tags, description});
   assert.deepEqual(filters('Fintech', ['Tax credits'], 'Prepares research tax credit claims.'), ['Finance']);
   assert.deepEqual(filters('Fintech', ['Mortgages'], 'AI for lenders.'), ['Finance', 'Credit & lending']);
-  assert.deepEqual(filters('Cybersecurity', ['Payments', 'Fraud'], 'Blocks payment fraud.'), ['Fraud detection']);
+  assert.deepEqual(filters('Cybersecurity', ['Payments', 'Fraud'], 'Blocks payment fraud.'), ['Finance', 'Fraud detection']);
   assert.deepEqual(filters('Robotics', ['Drones'], 'Inspection robots.'), []);
 });
 

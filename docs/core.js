@@ -62,9 +62,11 @@ const AtlasCore = {
   },
   financeFilters(company) {
     const text = AtlasCore.fold([...(company.tags || []), company.description].join(' | '));
-    return Object.entries(AtlasCore.FINANCE_FILTERS)
-      .filter(([name, pattern]) => pattern.test(text) || (name === 'Finance' && company.category === 'Fintech'))
-      .map(([name]) => name);
+    const names = Object.entries(AtlasCore.FINANCE_FILTERS)
+      .filter(([name, pattern]) => name !== 'Finance' && pattern.test(text)).map(([name]) => name);
+    // "Finance" is the broad label: any specific finance term, or a fintech company.
+    if (names.length || company.category === 'Fintech' || AtlasCore.FINANCE_FILTERS.Finance.test(text)) names.unshift('Finance');
+    return names;
   },
   // Accent- and case-insensitive form, so "montreal" matches "Montréal".
   fold(text) {

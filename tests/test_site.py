@@ -221,14 +221,15 @@ class Site(unittest.TestCase):
 
     def test_finance_filters(self):
         page = self.open()
+        page.click('[data-topic="Finance"]')
+        broad = self.count(page)
         found = {}
-        for topic in ('Finance', 'Trading & investing', 'Credit & lending', 'Fraud detection', 'Insurance'):
-            page.click(f'[data-topic="{topic}"]')
-            found[topic] = self.count(page)
+        for topic in ('Trading & investing', 'Credit & lending', 'Fraud detection', 'Insurance'):
+            # Not shown as buttons, but still reachable from a link or the search box.
+            found[topic] = self.count(self.open(f'?topic={topic.replace(" ", "%20").replace("&", "%26")}'))
             self.assertGreater(found[topic], 3, topic)
-        self.assertEqual(found['Finance'], max(found.values()))
-        shared = self.open('?topic=Fraud%20detection')
-        self.assertEqual(self.count(shared), found['Fraud detection'])
+        self.assertGreaterEqual(broad, max(found.values()))
+        self.assertEqual(self.count(self.open('?topic=Image%20generation')) > 0, True)
 
     def test_estimated_size_is_labelled(self):
         page = self.open('?q=Acerta')
