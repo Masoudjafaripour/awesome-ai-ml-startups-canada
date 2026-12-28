@@ -16263,6 +16263,66 @@
     "review_note": null
   },
   {
+    "id": "humanoid",
+    "name": "Humanoid",
+    "legal_name": null,
+    "city": "Vancouver",
+    "municipality": null,
+    "province": "BC",
+    "country": "CA",
+    "lat": 49.2827,
+    "lng": -123.1207,
+    "location": null,
+    "category": "Robotics",
+    "tags": [
+      "Humanoid robots",
+      "Robot hands",
+      "Physical AI",
+      "Robot learning",
+      "Industrial robots"
+    ],
+    "topics": [
+      "Humanoid robots",
+      "Robot hands",
+      "Physical AI",
+      "Robot learning",
+      "Industrial robots"
+    ],
+    "keywords": null,
+    "description": "UK maker of humanoid robots, with an engineering team in Vancouver.",
+    "about": "Humanoid builds the HMND 01 robots, on wheels or two legs, for factories and warehouses. Its KinetIQ software teaches and coordinates the fleet. Vancouver job postings cover robot hands, actuators and testing.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://thehumanoid.ai/",
+    "careers": "https://thehumanoid.ai/careers/",
+    "github": null,
+    "logo": "logos/humanoid.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://thehumanoid.ai/careers/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://thehumanoid.ai/technology/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": "Canadian office of a company based in London, UK."
+  },
+  {
     "id": "hyke-technologies",
     "name": "HYKE Technologies",
     "legal_name": "HYKE Technologies Inc.",
@@ -34959,16 +35019,20 @@
     "lng": -123.1207,
     "category": "Robotics",
     "tags": [
-      "Robotics",
+      "Humanoid robots",
+      "Robot hands",
+      "Physical AI",
       "Embodied AI",
       "Computer vision"
     ],
     "topics": [
-      "Robotics",
+      "Humanoid robots",
+      "Robot hands",
+      "Physical AI",
       "Embodied AI",
       "Computer vision"
     ],
-    "description": "Physical AI software and dexterous industrial robotic systems.",
+    "description": "Maker of the Phoenix humanoid, now selling AI and robotic hands for industrial robots.",
     "about": "Sanctuary AI develops software that lets robots learn skilled manual work, along with hydraulic hands that have a sense of touch. In 2026 it began putting its AI on existing industrial robot arms, not only its own humanoids.",
     "size": {
       "range": "51–200",
@@ -34985,6 +35049,16 @@
         "url": "https://sanctuary.ai/about-us/",
         "type": "official company website",
         "checked_on": "2026-12-24",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "url": "https://betakit.com/?s=sanctuary+ai",
+        "type": "news report",
+        "checked_on": "2026-12-28",
         "supports": [
           "identity",
           "location",
@@ -44034,6 +44108,71 @@
     "status": "listed",
     "last_checked": "2026-12-24",
     "review_note": null
+  },
+  {
+    "id": "wayve",
+    "name": "Wayve",
+    "legal_name": null,
+    "city": "Vancouver",
+    "municipality": null,
+    "province": "BC",
+    "country": "CA",
+    "lat": 49.2827,
+    "lng": -123.1207,
+    "location": {
+      "lat": 49.286,
+      "lng": -123.121,
+      "precision": "postal code",
+      "url": "https://wayve.ai/company/"
+    },
+    "category": "Mobility & Transport",
+    "tags": [
+      "Autonomous driving",
+      "Embodied AI",
+      "World models",
+      "Foundation models",
+      "Robotaxis"
+    ],
+    "topics": [
+      "Autonomous driving",
+      "Embodied AI",
+      "World models",
+      "Foundation models",
+      "Robotaxis"
+    ],
+    "keywords": null,
+    "description": "UK self-driving AI company with an office in Vancouver.",
+    "about": "Wayve trains one AI model to drive many kinds of cars by learning from driving data. Its research includes GAIA, which generates realistic driving video, and its technology powers Uber rides in London.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://wayve.ai/",
+    "careers": "https://wayve.ai/careers/",
+    "github": null,
+    "logo": "logos/wayve.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://wayve.ai/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://wayve.ai/company/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": "Canadian office of a company based in London, UK."
   },
   {
     "id": "weevva",

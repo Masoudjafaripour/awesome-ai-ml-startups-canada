@@ -11,9 +11,9 @@ A company is listed when a source shows who it is, where it works and what it do
 ## Companies by city
 
 <!-- companies:start -->
-**694 companies in 98 cities and communities, across 13 provinces and territories.**
+**696 companies in 98 cities and communities, across 13 provinces and territories.**
 
-[Toronto](#toronto) (141) · [Montréal](#montréal) (86) · [Vancouver](#vancouver) (84) · [Calgary](#calgary) (45) · [Edmonton](#edmonton) (36) · [Ottawa](#ottawa) (34) · [Kitchener](#kitchener) (21) · [Québec City](#québec-city) (17) · [Waterloo](#waterloo) (14) · [Winnipeg](#winnipeg) (10) · [Burnaby](#burnaby) (9) · [Fredericton](#fredericton) (9) · [Halifax](#halifax) (9) · [North York](#north-york) (8) · [St. John's](#st-johns) (8) · [Markham](#markham) (7) · [Mississauga](#mississauga) (7) · [Hamilton](#hamilton) (6) · [London](#london) (6) · [Richmond Hill](#richmond-hill) (6) · [Saskatoon](#saskatoon) (6) · [Sherbrooke](#sherbrooke) (6) · [Victoria](#victoria) (6) · [Dartmouth](#dartmouth) (5) · [Sudbury](#sudbury) (5) · [North Vancouver](#north-vancouver) (4) · [Oakville](#oakville) (4) · [Regina](#regina) (4) · [More communities](#more-communities) (91) · [Early listings](#early-listings) (43)
+[Toronto](#toronto) (141) · [Montréal](#montréal) (86) · [Vancouver](#vancouver) (86) · [Calgary](#calgary) (45) · [Edmonton](#edmonton) (36) · [Ottawa](#ottawa) (34) · [Kitchener](#kitchener) (21) · [Québec City](#québec-city) (17) · [Waterloo](#waterloo) (14) · [Winnipeg](#winnipeg) (10) · [Burnaby](#burnaby) (9) · [Fredericton](#fredericton) (9) · [Halifax](#halifax) (9) · [North York](#north-york) (8) · [St. John's](#st-johns) (8) · [Markham](#markham) (7) · [Mississauga](#mississauga) (7) · [Hamilton](#hamilton) (6) · [London](#london) (6) · [Richmond Hill](#richmond-hill) (6) · [Saskatoon](#saskatoon) (6) · [Sherbrooke](#sherbrooke) (6) · [Victoria](#victoria) (6) · [Dartmouth](#dartmouth) (5) · [Sudbury](#sudbury) (5) · [North Vancouver](#north-vancouver) (4) · [Oakville](#oakville) (4) · [Regina](#regina) (4) · [More communities](#more-communities) (91) · [Early listings](#early-listings) (43)
 
 ### Toronto
 
@@ -283,6 +283,7 @@ A company is listed when a source shows who it is, where it works and what it do
 | [Freshline](https://freshline.io/) | Enterprise AI | AI-assisted ordering and operations for food distributors. |
 | [Gumloop](https://www.gumloop.com/) | LLMs & Agents | Platform for building AI agents and workflows, with a Vancouver office. |
 | [Human in Motion Robotics](https://humaninmotion.com/) | Robotics | Self-balancing robotic exoskeleton for people with mobility impairments. |
+| [Humanoid](https://thehumanoid.ai/) | Robotics | UK maker of humanoid robots, with an engineering team in Vancouver. |
 | [Hyperview](https://hyperviewhq.com/) | ML Infrastructure | Data centre management software with AI-assisted operations. |
 | [INETCO](https://www.inetco.com/) | Cybersecurity | Detects and blocks payment fraud in real time. |
 | [inlets.ai](https://inlets.ai/) | Healthcare & Bio | Shows health systems how AI assistants describe their services. |
@@ -318,7 +319,7 @@ A company is listed when a source shows who it is, where it works and what it do
 | [Resilience Software](https://resiliencesoftware.com/) | Healthcare & Bio | Voice-powered medical logbook for doctors in training. |
 | [Roomvu](https://www.roomvu.com/) | Media & Creative | Automated video marketing for real estate agents. |
 | [Safety](https://www.getsafety.com/) | Cybersecurity | Finds and blocks vulnerable or malicious software packages, including those pulled in by AI coding tools. |
-| [Sanctuary AI](https://sanctuary.ai/) | Robotics | Physical AI software and dexterous industrial robotic systems. |
+| [Sanctuary AI](https://sanctuary.ai/) | Robotics | Maker of the Phoenix humanoid, now selling AI and robotic hands for industrial robots. |
 | [ScopeMedia](https://scopemedia.com/) | Enterprise AI | AI product discovery and browsing tools for online stores. |
 | [ShopVision](https://shopvision.ai/) | Enterprise AI | AI tracking of competitors' prices and promotions. |
 | [Sigen AI](https://sigen.ai/) | Computer Vision | AI video tools, including removing identities from footage. |
@@ -337,6 +338,7 @@ A company is listed when a source shows who it is, where it works and what it do
 | [Visier](https://www.visier.com/) | Enterprise AI | People analytics and workforce data platform for enterprise AI. |
 | [Voronoi Health Analytics](https://www.voronoihealthanalytics.com/) | Healthcare & Bio | Automated body composition and tumour measurement from medical scans. |
 | [VRIFY](https://vrify.com/) | Industrial AI | AI-assisted mineral exploration and 3D project presentations. |
+| [Wayve](https://wayve.ai/) | Mobility & Transport | UK self-driving AI company with an office in Vancouver. |
 | [Whatifi](https://whatifi.io/) | Fintech | Cash flow and scenario planning through plain-language questions. |
 | [Yoke](https://www.yokegtm.com/) | Enterprise AI | AI lead research and outreach, from the company behind CoPilot AI. |
 | [ZenaTech](https://www.zenatech.com/) | Robotics | AI-guided drones for inspection, farming, security and defence. |
