@@ -387,6 +387,60 @@
     "review_note": null
   },
   {
+    "id": "able-innovations",
+    "name": "Able Innovations",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": {
+      "lat": 43.671,
+      "lng": -79.435,
+      "precision": "postal code",
+      "url": "https://www.cbinsights.com/company/able-innovations"
+    },
+    "category": "Healthcare & Bio",
+    "tags": [
+      "Healthcare robots",
+      "Patient transfer",
+      "Hospitals",
+      "Medical devices"
+    ],
+    "topics": [
+      "Healthcare robots",
+      "Patient transfer",
+      "Hospitals",
+      "Medical devices"
+    ],
+    "keywords": null,
+    "description": "Robotic platform that moves patients between beds.",
+    "about": "The ALTA Platform slides a patient from one surface to another without staff having to lift, then drives to the next room with obstacle sensing. It also reports data on patient flow.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.ableinnovations.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/able-innovations.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.ableinnovations.com/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": "Listed for its robots; the cited pages do not describe machine learning."
+  },
+  {
     "id": "acephalt",
     "name": "Acephalt",
     "legal_name": "Acephalt Inc.",
@@ -506,6 +560,69 @@
       "precision": "postal code",
       "url": "https://www.cbinsights.com/company/acerta-1"
     }
+  },
+  {
+    "id": "acrylic-robotics",
+    "name": "Acrylic Robotics",
+    "legal_name": null,
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "location": {
+      "lat": 45.527,
+      "lng": -73.597,
+      "precision": "postal code",
+      "url": "https://search.open.canada.ca/grants/record/nrc-cnrc%2C172-2025-2026-Q2-1033816%2Ccurrent"
+    },
+    "category": "Media & Creative",
+    "tags": [
+      "Art",
+      "Robot arms",
+      "Painting",
+      "Machine learning"
+    ],
+    "topics": [
+      "Art",
+      "Robot arms",
+      "Painting",
+      "Machine learning"
+    ],
+    "keywords": null,
+    "description": "Robots that repaint artworks stroke by stroke.",
+    "about": "Acrylic Robotics works with artists to capture their brushstrokes, then uses AI and a robot arm to paint reproductions in real acrylic.",
+    "size": null,
+    "ai_team": null,
+    "website": null,
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://mobilesyrup.com/2024/12/07/montreal-acrylic-robotics-painting/",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://mcgillnews.mcgill.ca/a-marriage-of-art-and-technology/",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": "Company website blocks automated checks, so it is not linked."
   },
   {
     "id": "acto",
@@ -1948,6 +2065,64 @@
     "review_note": null
   },
   {
+    "id": "appetronix",
+    "name": "Appetronix",
+    "legal_name": null,
+    "city": "London",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 42.9834,
+    "lng": -81.233,
+    "location": null,
+    "category": "Robotics",
+    "tags": [
+      "Food robots",
+      "Restaurants",
+      "Autonomy",
+      "Kitchen automation"
+    ],
+    "topics": [
+      "Food robots",
+      "Restaurants",
+      "Autonomy",
+      "Kitchen automation"
+    ],
+    "keywords": null,
+    "description": "Robotic kitchens that cook meals without staff on site.",
+    "about": "Appetronix, formerly SJW Robotics, builds self-contained kitchens that prepare meals to order around the clock. In 2026 it bought Cibotica, whose machine learning portions ingredients for bowls and salads.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.appetronix.com/",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.ledc.com/news/appetronix-acquires-cibotica-accelerate-multi-cuisine-expansion-and-elevate-food-robotics-ai",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.appetronix.com/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": "Some directories still give an earlier Toronto address; the 2026 announcement is issued from London, Ontario."
+  },
+  {
     "id": "applied-brain-research",
     "name": "Applied Brain Research",
     "legal_name": null,
@@ -2250,6 +2425,63 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "arcanus-aerial-systems",
+    "name": "Arcanus Aerial Systems",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": null,
+    "category": "Robotics",
+    "tags": [
+      "Drones",
+      "Defence",
+      "Autonomy",
+      "Counter-drone"
+    ],
+    "topics": [
+      "Drones",
+      "Defence",
+      "Autonomy",
+      "Counter-drone"
+    ],
+    "keywords": null,
+    "description": "AI-enabled drones and counter-drone systems for defence.",
+    "about": "Arcanus licenses drone designs from allied partners and combines them with software, communications and payloads for production in Canada. Its customers are defence and public safety agencies.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://arcanus.ca/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/arcanus-aerial-systems.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://arcanus.ca/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://dronexl.co/2026/11/13/arcanus-aerial-systems-27-million-series-a-canada/",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
     "review_note": null
   },
   {
@@ -3164,6 +3396,131 @@
     "review_note": null
   },
   {
+    "id": "autonomique",
+    "name": "Autonomique",
+    "legal_name": null,
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "location": null,
+    "category": "Robotics",
+    "tags": [
+      "Physical AI",
+      "Manipulation",
+      "Manufacturing",
+      "Teleoperation",
+      "Humanoid robots"
+    ],
+    "topics": [
+      "Physical AI",
+      "Manipulation",
+      "Manufacturing",
+      "Teleoperation",
+      "Humanoid robots"
+    ],
+    "keywords": null,
+    "description": "AI software that runs factory robots from other makers.",
+    "about": "Autonomique's software lets two-armed robots load machines, sort parts and assemble components without a cloud connection. It is in use on a car-parts line in Ontario.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.autonomique.ai/",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.autonomique.ai/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://betakit.com/autonomique-says-backflipping-robots-are-not-the-point/",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": "Based in both Montréal and Menlo Park, California."
+  },
+  {
+    "id": "av-r",
+    "name": "AV&R",
+    "legal_name": null,
+    "city": "Saint-Bruno-de-Montarville",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.525,
+    "lng": -73.3679,
+    "location": {
+      "lat": 45.524,
+      "lng": -73.369,
+      "precision": "postal code",
+      "url": "https://avr-global.com/contact/"
+    },
+    "category": "Industrial AI",
+    "tags": [
+      "Surface finishing",
+      "Visual inspection",
+      "Aerospace",
+      "Robot cells",
+      "Manufacturing"
+    ],
+    "topics": [
+      "Surface finishing",
+      "Visual inspection",
+      "Aerospace",
+      "Robot cells",
+      "Manufacturing"
+    ],
+    "keywords": null,
+    "description": "Robots that polish and inspect jet engine parts.",
+    "about": "AV&R builds robotic systems that shape, polish and visually inspect turbine blades and other precision parts for aerospace, energy and medical manufacturers.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://avr-global.com/",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://avr-global.com/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://avr-global.com/contact/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": "Listed for its robots; the cited pages do not describe machine learning."
+  },
+  {
     "id": "averian",
     "name": "Averian",
     "legal_name": "Averian Inc.",
@@ -3437,6 +3794,65 @@
     "review_note": null
   },
   {
+    "id": "axibo",
+    "name": "AXIBO",
+    "legal_name": null,
+    "city": "Waterloo",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.4643,
+    "lng": -80.5204,
+    "location": null,
+    "category": "Robotics",
+    "tags": [
+      "Humanoid robots",
+      "Robot hands",
+      "Film production",
+      "Camera robots",
+      "Manufacturing"
+    ],
+    "topics": [
+      "Humanoid robots",
+      "Robot hands",
+      "Film production",
+      "Camera robots",
+      "Manufacturing"
+    ],
+    "keywords": null,
+    "description": "Humanoids and robot hands from a maker of film camera robots.",
+    "about": "AXIBO began with AI-guided camera robots for film crews. It now develops humanoids and dexterous hands on one shared set of joints, electronics and software.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.axibo.com/",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.axibo.com/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://theforge.mcmaster.ca/engineering-graduates-robotics-startup-axibo-raises-12m/",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": "Humanoid models are announced for 2027 and not yet shipping."
+  },
+  {
     "id": "axonify",
     "name": "Axonify",
     "legal_name": null,
@@ -3687,6 +4103,57 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "bagel-labs",
+    "name": "Bagel Labs",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": null,
+    "category": "Robotics",
+    "tags": [
+      "Physical AI",
+      "Robot foundation models",
+      "World models",
+      "Manipulation",
+      "Open weights"
+    ],
+    "topics": [
+      "Physical AI",
+      "Robot foundation models",
+      "World models",
+      "Manipulation",
+      "Open weights"
+    ],
+    "keywords": null,
+    "description": "Open-weight AI models that control two-armed robots.",
+    "about": "Bagel Labs trains compact models that turn camera images and a written instruction into robot arm movements. Its first release, Bagel-Robotics-1, has been shown sorting objects and placing tubes in a rack.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.bagel.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/bagel-labs.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.bagel.com/physical-ai-in-canada",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
     "review_note": null
   },
   {
@@ -6713,6 +7180,62 @@
     "review_note": null
   },
   {
+    "id": "chef-jasper",
+    "name": "Chef Jasper",
+    "legal_name": null,
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "location": {
+      "lat": 45.536,
+      "lng": -73.616,
+      "precision": "postal code",
+      "url": "https://www.chefjasper.com/en/"
+    },
+    "category": "Robotics",
+    "tags": [
+      "Food robots",
+      "Senior care",
+      "Kitchen automation",
+      "Computer vision",
+      "Nutrition"
+    ],
+    "topics": [
+      "Food robots",
+      "Senior care",
+      "Kitchen automation",
+      "Computer vision",
+      "Nutrition"
+    ],
+    "keywords": null,
+    "description": "Robotic kitchens for seniors' residences.",
+    "about": "Chef Jasper runs the kitchens of seniors' homes with its own cooking robot and on-site staff. An AI model compares photos and weights of returned plates to see what each resident ate.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.chefjasper.com/en/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/chef-jasper.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.chefjasper.com/en/technology/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": "Formerly YPC Technologies."
+  },
+  {
     "id": "chemia-discovery",
     "name": "Chemia Discovery",
     "legal_name": "Chemia Discovery Inc.",
@@ -7397,6 +7920,60 @@
     "review_note": null
   },
   {
+    "id": "clearpath-robotics",
+    "name": "Clearpath Robotics",
+    "legal_name": null,
+    "city": "Kitchener",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.4516,
+    "lng": -80.4925,
+    "location": {
+      "lat": 43.404,
+      "lng": -80.471,
+      "precision": "postal code",
+      "url": "https://clearpathrobotics.com/contact-us/"
+    },
+    "category": "Robotics",
+    "tags": [
+      "Mobile robots",
+      "Autonomous navigation",
+      "Research robots",
+      "ROS"
+    ],
+    "topics": [
+      "Mobile robots",
+      "Autonomous navigation",
+      "Research robots",
+      "ROS"
+    ],
+    "keywords": null,
+    "description": "Mobile robots for research. Part of Rockwell Automation.",
+    "about": "Clearpath makes wheeled and all-terrain robots such as Husky and Jackal that labs and companies build on. Its OutdoorNav and IndoorNav software lets them drive themselves.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://clearpathrobotics.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/clearpath-robotics.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://clearpathrobotics.com/contact-us/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": "Shares its owner with OTTO, which is listed separately. Listed for its autonomy software; the cited page does not describe machine learning."
+  },
+  {
     "id": "climative",
     "name": "Climative",
     "legal_name": "Climative Inc.",
@@ -7528,6 +8105,68 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "cobionix",
+    "name": "Cobionix",
+    "legal_name": null,
+    "city": "Kitchener",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.4516,
+    "lng": -80.4925,
+    "location": {
+      "lat": 43.463,
+      "lng": -80.476,
+      "precision": "postal code",
+      "url": "https://www.cobionix.com/contact"
+    },
+    "category": "Healthcare & Bio",
+    "tags": [
+      "Medical robots",
+      "Autonomy",
+      "Collaborative robots",
+      "Healthcare"
+    ],
+    "topics": [
+      "Medical robots",
+      "Autonomy",
+      "Collaborative robots",
+      "Healthcare"
+    ],
+    "keywords": null,
+    "description": "Autonomous robots that carry out medical procedures.",
+    "about": "Cobionix is developing Codi, a robot arm with its own sensors and AI that is meant to take on routine hands-on tasks in hospitals and clinics.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.cobionix.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/cobionix.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.cobionix.com/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.cobionix.com/contact",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
     "review_note": null
   },
   {
@@ -12951,6 +13590,62 @@
     "review_note": null
   },
   {
+    "id": "flash-forest",
+    "name": "Flash Forest",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": {
+      "lat": 43.677,
+      "lng": -79.489,
+      "precision": "postal code",
+      "url": "https://www.flashforest.com/"
+    },
+    "category": "Climate & Energy",
+    "tags": [
+      "Drones",
+      "Reforestation",
+      "Wildfire recovery",
+      "Forestry",
+      "LiDAR"
+    ],
+    "topics": [
+      "Drones",
+      "Reforestation",
+      "Wildfire recovery",
+      "Forestry",
+      "LiDAR"
+    ],
+    "keywords": null,
+    "description": "Drones and machine learning that replant burned forests.",
+    "about": "Flash Forest uses heavy-lift drones to plant seed pods across land damaged by wildfire. Machine learning and aerial surveys help it decide where to plant and check how the trees are growing.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.flashforest.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/flash-forest.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.flashforest.com/automated-reforestation",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": null
+  },
+  {
     "id": "flexcim",
     "name": "FlexCIM",
     "legal_name": "Flexcim Manufacturing Services Inc.",
@@ -13371,6 +14066,62 @@
     "status": "listed",
     "last_checked": "2026-12-24",
     "review_note": null
+  },
+  {
+    "id": "forcen",
+    "name": "ForceN",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": {
+      "lat": 43.666,
+      "lng": -79.45,
+      "precision": "postal code",
+      "url": "https://www.forcen.tech/company"
+    },
+    "category": "Robotics",
+    "tags": [
+      "Force sensing",
+      "Robot hands",
+      "Sensors",
+      "Edge computing",
+      "Physical AI"
+    ],
+    "topics": [
+      "Force sensing",
+      "Robot hands",
+      "Sensors",
+      "Edge computing",
+      "Physical AI"
+    ],
+    "keywords": null,
+    "description": "Sensors that give robots a sense of touch.",
+    "about": "ForceN makes force and torque sensors for robot wrists, joints and tools. Software on each sensor cleans up the signal so the robot can react to contact.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.forcen.tech/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/forcen.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.forcen.tech/company",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": "Listed as a supplier of robot sensing; the cited page does not describe machine learning."
   },
   {
     "id": "formic-ai",
@@ -15177,6 +15928,69 @@
     "review_note": null
   },
   {
+    "id": "horizon-legacy",
+    "name": "Horizon Legacy",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": {
+      "lat": 43.689,
+      "lng": -79.391,
+      "precision": "postal code",
+      "url": "https://www.horizonlegacy.com/contact"
+    },
+    "category": "Robotics",
+    "tags": [
+      "Construction robots",
+      "3D printing",
+      "Homebuilding",
+      "Concrete"
+    ],
+    "topics": [
+      "Construction robots",
+      "3D printing",
+      "Homebuilding",
+      "Concrete"
+    ],
+    "keywords": null,
+    "description": "Construction robots that print the walls of homes.",
+    "about": "Horizon Legacy is a long-standing developer that now builds with robots. Its on-site robotic arm, Val, lays down concrete to form walls and was used on a 26-unit rental project in Gananoque.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.horizonlegacy.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/horizon-legacy.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.horizonlegacy.com/contact",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://amp.cbc.ca/lite/story/1.7414299",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": "Listed for its robots; the cited pages do not describe machine learning."
+  },
+  {
     "id": "hubbl",
     "name": "Hubbl",
     "legal_name": "Hubbl Technologies Inc.",
@@ -15985,6 +16799,71 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "independent-robotics",
+    "name": "Independent Robotics",
+    "legal_name": null,
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "location": {
+      "lat": 45.498,
+      "lng": -73.58,
+      "precision": "postal code",
+      "url": "https://www.cbinsights.com/company/independent-robotics"
+    },
+    "category": "Robotics",
+    "tags": [
+      "Underwater robots",
+      "Autonomy",
+      "Mission planning",
+      "Defence",
+      "Natural language"
+    ],
+    "topics": [
+      "Underwater robots",
+      "Autonomy",
+      "Mission planning",
+      "Defence",
+      "Natural language"
+    ],
+    "keywords": null,
+    "description": "AI mission software for air, land and underwater robots.",
+    "about": "Independent Robotics, which began at McGill, lets an operator plan and direct several robots in plain language through its IMPAC software. People approve each mission before it runs.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://independentrobotics.com/",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://independentrobotics.com/contact/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.roboticstomorrow.com/news/2026/04/29/canadian-ai-startup-independent-robotics-wins-228m-contract-to-bring-conversational-ai-to-multi-agent-robot-swarms-/26490/",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
     "review_note": null
   },
   {
@@ -22029,6 +22908,185 @@
     "review_note": "Listing rests on a federal grant record; no website confirmed."
   },
   {
+    "id": "mda-space",
+    "name": "MDA Space",
+    "legal_name": null,
+    "city": "Brampton",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6834,
+    "lng": -79.7663,
+    "location": {
+      "lat": 43.623,
+      "lng": -79.759,
+      "precision": "postal code",
+      "url": "https://www.openstreetmap.org/search?query=7500%20Financial%20Drive%20Brampton"
+    },
+    "category": "Robotics",
+    "tags": [
+      "Space robotics",
+      "Canadarm",
+      "Satellites",
+      "Autonomy",
+      "Computer vision"
+    ],
+    "topics": [
+      "Space robotics",
+      "Canadarm",
+      "Satellites",
+      "Autonomy",
+      "Computer vision"
+    ],
+    "keywords": null,
+    "description": "Maker of the Canadarm family of space robots.",
+    "about": "MDA Space builds robotic arms, satellites and Earth observation systems. Canadarm3 was designed with AI-based control so it can look after itself when far from operators on Earth.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://mda.space/",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://mda.space/article/mda-announces-contract-for-canadarm3",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://betakit.com/ontario-commits-25-million-as-canadarm3-manufacturer-mda-creates-100-million-space-robotics-centre/",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": null
+  },
+  {
+    "id": "mecademic",
+    "name": "Mecademic",
+    "legal_name": null,
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "location": {
+      "lat": 45.488,
+      "lng": -73.558,
+      "precision": "postal code",
+      "url": "https://www.cbinsights.com/company/mecademic"
+    },
+    "category": "Robotics",
+    "tags": [
+      "Industrial robots",
+      "Robot arms",
+      "Micro-automation",
+      "Electronics",
+      "Medical devices"
+    ],
+    "topics": [
+      "Industrial robots",
+      "Robot arms",
+      "Micro-automation",
+      "Electronics",
+      "Medical devices"
+    ],
+    "keywords": null,
+    "description": "Very small, precise robot arms for industry and labs.",
+    "about": "Mecademic designs and builds palm-sized robot arms that fit where ordinary industrial robots cannot. Customers use them for electronics, medical devices and lab work.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://mecademic.com/",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://betakit.com/?p=401126",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": "Listed for its robots; the cited pages do not describe machine learning."
+  },
+  {
+    "id": "mecka",
+    "name": "Mecka",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": null,
+    "category": "Robotics",
+    "tags": [
+      "Physical AI",
+      "Training data",
+      "Robot learning",
+      "Motion capture"
+    ],
+    "topics": [
+      "Physical AI",
+      "Training data",
+      "Robot learning",
+      "Motion capture"
+    ],
+    "keywords": null,
+    "description": "Human movement data for teaching robots physical tasks.",
+    "about": "Mecka records people doing everyday and industrial work with body sensors and phones, then turns the recordings into data that robot makers use to train and deploy their models.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.mecka.ai/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/mecka.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://betakit.com/mecka-ai-announces-60-million-usd-to-power-physical-ai/",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.mecka.ai/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": "Based in both Toronto and New York; BetaKit reported in June 2026 that most staff were in Toronto. Also written Mecka AI."
+  },
+  {
     "id": "medo-exo",
     "name": "MEDO (Exo)",
     "legal_name": "MEDO.ai Inc.",
@@ -23077,6 +24135,60 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "mirsee-robotics",
+    "name": "Mirsee Robotics",
+    "legal_name": null,
+    "city": "Cambridge",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.3601,
+    "lng": -80.3127,
+    "location": {
+      "lat": 43.415,
+      "lng": -80.287,
+      "precision": "postal code",
+      "url": "https://www.mirsee.com/"
+    },
+    "category": "Robotics",
+    "tags": [
+      "Humanoid robots",
+      "Manipulation",
+      "Teleoperation",
+      "Manufacturing"
+    ],
+    "topics": [
+      "Humanoid robots",
+      "Manipulation",
+      "Teleoperation",
+      "Manufacturing"
+    ],
+    "keywords": null,
+    "description": "Wheeled humanoid robots built for factory work.",
+    "about": "Mirsee's MH3 is a humanoid on a wheeled base with arms and hands of its own design. It can be driven remotely or run by AI, for up to ten hours at a time.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.mirsee.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/mirsee-robotics.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.mirsee.com/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
     "review_note": null
   },
   {
@@ -26421,6 +27533,62 @@
     "review_note": "Its website now uses the name OneKind AI. Confirm the legal name."
   },
   {
+    "id": "onmikro",
+    "name": "ONMIKRO",
+    "legal_name": null,
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "location": {
+      "lat": 45.483,
+      "lng": -73.579,
+      "precision": "postal code",
+      "url": "https://onmikro.com/contact"
+    },
+    "category": "Robotics",
+    "tags": [
+      "Micro-automation",
+      "Precision robots",
+      "Life sciences",
+      "Photonics",
+      "Autonomy"
+    ],
+    "topics": [
+      "Micro-automation",
+      "Precision robots",
+      "Life sciences",
+      "Photonics",
+      "Autonomy"
+    ],
+    "keywords": null,
+    "description": "Tiny precision robots for work at the microscale.",
+    "about": "ONMIKRO is building very small robots, tools and AI-driven control for delicate assembly in fields such as medical devices, photonics and quantum hardware.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://onmikro.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/onmikro.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://onmikro.com/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": null
+  },
+  {
     "id": "ontopical",
     "name": "Ontopical",
     "legal_name": "Ontopical Inc.",
@@ -27019,6 +28187,70 @@
     "status": "listed",
     "last_checked": "2026-12-24",
     "review_note": "Its website gives a Vancouver address. Placed by its federal grant record. Its website no longer mentions clinics."
+  },
+  {
+    "id": "osedea",
+    "name": "Osedea",
+    "legal_name": null,
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "location": {
+      "lat": 45.475,
+      "lng": -73.58,
+      "precision": "postal code",
+      "url": "https://www.osedea.com/contact"
+    },
+    "category": "Robotics",
+    "tags": [
+      "Robot integration",
+      "Inspection",
+      "Computer vision",
+      "Mobile robots",
+      "Custom software"
+    ],
+    "topics": [
+      "Robot integration",
+      "Inspection",
+      "Computer vision",
+      "Mobile robots",
+      "Custom software"
+    ],
+    "keywords": null,
+    "description": "Custom software and AI for robots such as Boston Dynamics' Spot.",
+    "about": "Osedea is a software studio that sets up mobile robots and collaborative arms for clients. For Montréal's transit agency it had Spot inspect a metro station, using computer vision to flag problems.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.osedea.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/osedea.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.osedea.com/project/stm",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.osedea.com/contact",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": null
   },
   {
     "id": "otto",
@@ -30939,6 +32171,71 @@
     "review_note": "Listing rests on a federal grant record; no website confirmed."
   },
   {
+    "id": "qvyon-technologies",
+    "name": "Qvyon Technologies",
+    "legal_name": null,
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "location": {
+      "lat": 45.567,
+      "lng": -73.603,
+      "precision": "postal code",
+      "url": "https://search.open.canada.ca/grants/record/nrc-cnrc%2C172-2025-2026-Q3-1036820%2Ccurrent"
+    },
+    "category": "Robotics",
+    "tags": [
+      "Physical AI",
+      "Simulation",
+      "Synthetic data",
+      "Autonomous driving",
+      "Safety testing"
+    ],
+    "topics": [
+      "Physical AI",
+      "Simulation",
+      "Synthetic data",
+      "Autonomous driving",
+      "Safety testing"
+    ],
+    "keywords": null,
+    "description": "Tests robots and self-driving systems against rare dangers.",
+    "about": "Qvyon's MIMIC software takes real sensor recordings and creates many variations, including rare and dangerous ones, so teams can check a robot or vehicle before using it.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://qvyon.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/qvyon-technologies.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://qvyon.com/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://betakit.com/qvyon-technologies-emerges-from-stealth-with-8-million-usd-to-prepare-physical-ai-for-dangerous-edge-cases/",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": null
+  },
+  {
     "id": "r3robotics",
     "name": "R3Robotics",
     "legal_name": "14263596 Canada Inc.",
@@ -31858,6 +33155,69 @@
     "review_note": "Its website says it is now part of Cohere."
   },
   {
+    "id": "relocalize",
+    "name": "Relocalize",
+    "legal_name": null,
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "location": {
+      "lat": 45.472,
+      "lng": -73.626,
+      "precision": "postal code",
+      "url": "https://www.cbinsights.com/company/relocalize"
+    },
+    "category": "Robotics",
+    "tags": [
+      "Autonomous factories",
+      "Food production",
+      "Cold chain",
+      "Physical AI"
+    ],
+    "topics": [
+      "Autonomous factories",
+      "Food production",
+      "Cold chain",
+      "Physical AI"
+    ],
+    "keywords": null,
+    "description": "Small robotic factories that make ice and cold packs on site.",
+    "about": "Relocalize puts a robot-run factory in a container beside a warehouse, where it freezes, packs and stacks ice or cold packs with no staff inside. A Montréal site was announced in 2026.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.relocalize.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/relocalize.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.relocalize.com/technology",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://betakit.com/relocalize-to-build-fully-autonomous-dark-microfactory-in-montreal/",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": null
+  },
+  {
     "id": "remsoft",
     "name": "Remsoft",
     "legal_name": null,
@@ -32235,6 +33595,71 @@
     "status": "listed",
     "last_checked": "2026-12-24",
     "review_note": null
+  },
+  {
+    "id": "ribbit",
+    "name": "Ribbit",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": {
+      "lat": 43.655,
+      "lng": -79.388,
+      "precision": "postal code",
+      "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2025-2026-Q2-1034600,current"
+    },
+    "category": "Mobility & Transport",
+    "tags": [
+      "Autonomous aircraft",
+      "Autonomy",
+      "Cargo",
+      "Remote communities",
+      "Defence"
+    ],
+    "topics": [
+      "Autonomous aircraft",
+      "Autonomy",
+      "Cargo",
+      "Remote communities",
+      "Defence"
+    ],
+    "keywords": null,
+    "description": "Self-flying planes for cargo, defence and remote communities.",
+    "about": "Ribbit adds autopilots and sensing to small fixed-wing aircraft so they can fly without a pilot aboard. It serves civilian, defence and humanitarian agencies.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.flyribbit.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/ribbit.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.flyribbit.com/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://mobilesyrup.com/2023/07/18/toronto-startup-ribbit-tests-self-flying-planes-to-move-goods-and-cargo/",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": "Listed for its autonomous aircraft; the cited pages do not describe machine learning."
   },
   {
     "id": "ribbon",
@@ -32739,6 +34164,70 @@
       "precision": "postal code",
       "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2024-2025-Q4-1028808,current"
     }
+  },
+  {
+    "id": "robodk",
+    "name": "RoboDK",
+    "legal_name": null,
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "location": {
+      "lat": 45.497,
+      "lng": -73.571,
+      "precision": "postal code",
+      "url": "https://robodk.com/contact"
+    },
+    "category": "Robotics",
+    "tags": [
+      "Robot programming",
+      "Simulation",
+      "Physical AI",
+      "Calibration",
+      "Industrial robots"
+    ],
+    "topics": [
+      "Robot programming",
+      "Simulation",
+      "Physical AI",
+      "Calibration",
+      "Industrial robots"
+    ],
+    "keywords": null,
+    "description": "Software to simulate and program robots from many brands.",
+    "about": "RoboDK lets users plan robot movements on a computer before running them on a real arm. AI teams use it to test their models in simulation and connect them to robots from many makers.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://robodk.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/robodk.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://robodk.com/physical-ai",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://robodk.com/contact",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": null
   },
   {
     "id": "robotiq",
@@ -33977,6 +35466,69 @@
     "review_note": null
   },
   {
+    "id": "scopia-surgical",
+    "name": "Scopia Surgical",
+    "legal_name": null,
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "location": {
+      "lat": 45.475,
+      "lng": -73.58,
+      "precision": "postal code",
+      "url": "https://scopiasurgical.com/"
+    },
+    "category": "Healthcare & Bio",
+    "tags": [
+      "Surgical robotics",
+      "Computer vision",
+      "Medical imaging",
+      "Navigation"
+    ],
+    "topics": [
+      "Surgical robotics",
+      "Computer vision",
+      "Medical imaging",
+      "Navigation"
+    ],
+    "keywords": null,
+    "description": "AI navigation for surgeons who operate with robots.",
+    "about": "Scopia is developing software that lines up a patient's scans with the live camera view during soft-tissue robotic surgery, so surgeons can see anatomy hidden below the surface.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://scopiasurgical.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/scopia-surgical.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://scopiasurgical.com/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://betakit.com/?p=409379",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": "In development; clinical validation had not started as of September 2026."
+  },
+  {
     "id": "scotiabank",
     "name": "Scotiabank",
     "legal_name": "The Bank of Nova Scotia",
@@ -34315,6 +35867,60 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "shearwater-aerospace",
+    "name": "Shearwater Aerospace",
+    "legal_name": null,
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "location": {
+      "lat": 45.456,
+      "lng": -73.572,
+      "precision": "postal code",
+      "url": "https://www.shearwater.ai/"
+    },
+    "category": "Robotics",
+    "tags": [
+      "Drones",
+      "Autonomy",
+      "Flight planning",
+      "Defence"
+    ],
+    "topics": [
+      "Drones",
+      "Autonomy",
+      "Flight planning",
+      "Defence"
+    ],
+    "keywords": null,
+    "description": "AI flight software that helps drones fly farther.",
+    "about": "Shearwater's Smart Flight platform plans drone routes around wind, energy use and risk, then adjusts them in the air. It works with existing drones for commercial and defence users.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.shearwater.ai/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/shearwater-aerospace.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.shearwater.ai/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
     "review_note": null
   },
   {
@@ -37107,6 +38713,60 @@
     "review_note": null
   },
   {
+    "id": "swap-robotics",
+    "name": "Swap Robotics",
+    "legal_name": null,
+    "city": "Kitchener",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.4516,
+    "lng": -80.4925,
+    "location": {
+      "lat": 43.463,
+      "lng": -80.476,
+      "precision": "postal code",
+      "url": "https://www.swaprobotics.com/"
+    },
+    "category": "Robotics",
+    "tags": [
+      "Solar farms",
+      "Vegetation",
+      "Outdoor robots",
+      "Construction robots"
+    ],
+    "topics": [
+      "Solar farms",
+      "Vegetation",
+      "Outdoor robots",
+      "Construction robots"
+    ],
+    "keywords": null,
+    "description": "Robots that cut grass and install panels at solar farms.",
+    "about": "Swap Robotics makes electric robots for large solar sites. One type cuts vegetation around the panels and another helps install them.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.swaprobotics.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/swap-robotics.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.swaprobotics.com/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": "Listed for its robots; the cited pages do not describe machine learning. Its legal address is in Vancouver."
+  },
+  {
     "id": "swift-medical",
     "name": "Swift Medical",
     "legal_name": "Swift Medical Inc.",
@@ -37733,6 +39393,62 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "taiga-robotics",
+    "name": "Taiga Robotics",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": {
+      "lat": 43.677,
+      "lng": -79.354,
+      "precision": "postal code",
+      "url": "https://www.cbinsights.com/company/taiga-robotics"
+    },
+    "category": "Robotics",
+    "tags": [
+      "Collaborative robots",
+      "Bin picking",
+      "Palletizing",
+      "Physical AI",
+      "Manufacturing"
+    ],
+    "topics": [
+      "Collaborative robots",
+      "Bin picking",
+      "Palletizing",
+      "Physical AI",
+      "Manufacturing"
+    ],
+    "keywords": null,
+    "description": "Ready-made robot cells for packing, picking and palletizing.",
+    "about": "Taiga builds modular robot cells for plant floors. Its bin-picking system uses AI to find parts in a deep bin and plan a path that avoids collisions.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.taigarobotics.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/taiga-robotics.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.taigarobotics.com/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
     "review_note": null
   },
   {
@@ -38464,6 +40180,62 @@
     "status": "listed",
     "last_checked": "2026-12-24",
     "review_note": null
+  },
+  {
+    "id": "tessellate-robotics",
+    "name": "Tessellate Robotics",
+    "legal_name": null,
+    "city": "Québec City",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 46.8139,
+    "lng": -71.2082,
+    "location": {
+      "lat": 46.795,
+      "lng": -71.314,
+      "precision": "postal code",
+      "url": "https://www.tessellate-robotics.com/"
+    },
+    "category": "Robotics",
+    "tags": [
+      "Autonomous navigation",
+      "Mining",
+      "Defence",
+      "Off-road vehicles",
+      "Edge computing"
+    ],
+    "topics": [
+      "Autonomous navigation",
+      "Mining",
+      "Defence",
+      "Off-road vehicles",
+      "Edge computing"
+    ],
+    "keywords": null,
+    "description": "Self-driving navigation for vehicles where GPS fails.",
+    "about": "Tessellate makes an onboard system that steers vehicles over rough ground without GPS or a cloud link. It is aimed at mining, energy and defence.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.tessellate-robotics.com/",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.tessellate-robotics.com/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": "Listed for its autonomous navigation; the cited page does not describe machine learning."
   },
   {
     "id": "tetragen-robotics",
@@ -39414,6 +41186,62 @@
     "review_note": null
   },
   {
+    "id": "trexo-robotics",
+    "name": "Trexo Robotics",
+    "legal_name": null,
+    "city": "Mississauga",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.589,
+    "lng": -79.6441,
+    "location": {
+      "lat": 43.594,
+      "lng": -79.75,
+      "precision": "postal code",
+      "url": "https://www.trexorobotics.com/about-us/"
+    },
+    "category": "Healthcare & Bio",
+    "tags": [
+      "Exoskeletons",
+      "Assistive robots",
+      "Rehabilitation",
+      "Children",
+      "Medical devices"
+    ],
+    "topics": [
+      "Exoskeletons",
+      "Assistive robots",
+      "Rehabilitation",
+      "Children",
+      "Medical devices"
+    ],
+    "keywords": null,
+    "description": "Robotic legs that help children with disabilities walk.",
+    "about": "Trexo fits powered robotic legs to a walker so children who cannot walk alone can practise steps at home or in a clinic.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.trexorobotics.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/trexo-robotics.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.trexorobotics.com/about-us/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": "Listed for its robots; the cited pages do not describe machine learning."
+  },
+  {
     "id": "triyo",
     "name": "TRIYO",
     "legal_name": "TS Analytics Canada Ltd.",
@@ -40330,6 +42158,57 @@
     "review_note": null
   },
   {
+    "id": "veeda-ai",
+    "name": "Veeda AI",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": null,
+    "category": "Robotics",
+    "tags": [
+      "World models",
+      "Physical AI",
+      "Simulation",
+      "Embodied AI",
+      "Robot learning"
+    ],
+    "topics": [
+      "World models",
+      "Physical AI",
+      "Simulation",
+      "Embodied AI",
+      "Robot learning"
+    ],
+    "keywords": null,
+    "description": "World models that give robots a simulated place to learn.",
+    "about": "Veeda builds large models that imitate how the physical world behaves, so robots can practise by trial and error in simulation before they work in real places.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.veeda.ai/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/veeda-ai.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.veeda.ai/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": "Its website lists offices in Toronto, Zurich, the Bay Area and Singapore."
+  },
+  {
     "id": "vegforecast",
     "name": "VegForecast",
     "legal_name": "Solutions Innoptech Inc.",
@@ -40437,6 +42316,71 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "vention",
+    "name": "Vention",
+    "legal_name": null,
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "location": {
+      "lat": 45.473,
+      "lng": -73.59,
+      "precision": "postal code",
+      "url": "https://www.cbinsights.com/company/vention1"
+    },
+    "category": "Robotics",
+    "tags": [
+      "Physical AI",
+      "Manufacturing",
+      "Bin picking",
+      "Robot cells",
+      "Automation"
+    ],
+    "topics": [
+      "Physical AI",
+      "Manufacturing",
+      "Bin picking",
+      "Robot cells",
+      "Automation"
+    ],
+    "keywords": null,
+    "description": "Online platform for designing and running factory robots.",
+    "about": "Manufacturers use Vention to design a robot cell, order the parts, program it and monitor it in one place. Its physical AI lab works on robots that pick loose parts and handle varied tasks.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://vention.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/vention.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://vention.com/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://betakit.com/montreal-industrial-ai-scaleup-vention-raises-110-million-usd-series-d/",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
     "review_note": null
   },
   {
@@ -42871,6 +44815,75 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "xaba",
+    "name": "Xaba",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": null,
+    "category": "Robotics",
+    "tags": [
+      "Industrial robots",
+      "Robot programming",
+      "Physical AI",
+      "Manufacturing",
+      "Generative AI"
+    ],
+    "topics": [
+      "Industrial robots",
+      "Robot programming",
+      "Physical AI",
+      "Manufacturing",
+      "Generative AI"
+    ],
+    "keywords": null,
+    "description": "AI that lets factory robots work out their own programs.",
+    "about": "Xaba's xCognition software gives industrial robots and CNC machines a model of how they move, so they can plan a job without hand-written code. PLCfy writes the control logic for the machines around them.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.xaba.ai/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/xaba.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.xaba.ai/company",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.xaba.ai/xcognition",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://betakit.com/?p=385657",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
     "review_note": null
   },
   {
