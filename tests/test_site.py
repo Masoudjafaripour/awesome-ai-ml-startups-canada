@@ -197,7 +197,8 @@ class Site(unittest.TestCase):
                     return p.left >= m.left && p.right <= m.right && p.top >= m.top && p.bottom <= m.bottom; }); }'''), query)
             self.assertEqual(small.locator('.company-pin:not(.unplaced)').count() + small.locator('#mapCaption button').count(), self.count(small))
         toronto = self.open('?province=ON&city=Toronto')
-        self.assertIn('Waabi', toronto.inner_text('#mapCaption'))
+        unplaced = toronto.evaluate('state.filtered.filter(c => !c.location).map(c => c.name)')
+        self.assertEqual(toronto.locator('#mapCaption button').all_inner_texts(), unplaced)
         self.assertEqual(self.errors, [])
 
     def test_national_map_names_places_and_fit_button_restores_view(self):

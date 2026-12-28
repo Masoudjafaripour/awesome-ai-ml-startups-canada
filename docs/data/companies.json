@@ -499,7 +499,13 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": null
+    "review_note": null,
+    "location": {
+      "lat": 43.451,
+      "lng": -80.489,
+      "precision": "postal code",
+      "url": "https://www.cbinsights.com/company/acerta-1"
+    }
   },
   {
     "id": "acto",
@@ -2301,7 +2307,13 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": null
+    "review_note": null,
+    "location": {
+      "lat": 43.649,
+      "lng": -79.377,
+      "precision": "area",
+      "url": "https://pitchbook.com/profiles/company/483913-90"
+    }
   },
   {
     "id": "areto-labs",
@@ -2688,7 +2700,13 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": null
+    "review_note": null,
+    "location": {
+      "lat": 53.541,
+      "lng": -113.501,
+      "precision": "postal code",
+      "url": "https://www.cbinsights.com/company/artificial-agency"
+    }
   },
   {
     "id": "arvo-ai",
@@ -5156,7 +5174,13 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": "A large bank with in-house AI teams, not a startup. Its AI institute was announced from Toronto, Chicago and San Francisco."
+    "review_note": "A large bank with in-house AI teams, not a startup. Its AI institute was announced from Toronto, Chicago and San Francisco.",
+    "location": {
+      "lat": 43.649,
+      "lng": -79.382,
+      "precision": "postal code",
+      "url": "https://www.bmo.com/home/about/banking/corporate-governance/contact-us"
+    }
   },
   {
     "id": "boast",
@@ -9417,7 +9441,13 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": null
+    "review_note": null,
+    "location": {
+      "lat": 43.741,
+      "lng": -79.321,
+      "precision": "postal code",
+      "url": "https://www.cbinsights.com/company/deeppixel"
+    }
   },
   {
     "id": "defang",
@@ -10106,8 +10136,8 @@
     "municipality": null,
     "province": "QC",
     "country": "CA",
-    "lat": 48.9515,
-    "lng": -79.4582,
+    "lat": 45.5008,
+    "lng": -73.5078,
     "category": "Enterprise AI",
     "tags": [
       "Construction",
@@ -10150,7 +10180,13 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": null
+    "review_note": null,
+    "location": {
+      "lat": 45.503,
+      "lng": -73.5,
+      "precision": "postal code",
+      "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2024-2025-Q3-1025332,current"
+    }
   },
   {
     "id": "driad-ai",
@@ -11211,7 +11247,13 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": "Canadian studio of a US company. Evidence is an EA job posting for the Vancouver/Burnaby studio, which may expire."
+    "review_note": "Canadian studio of a US company. Evidence is an EA job posting for the Vancouver/Burnaby studio, which may expire.",
+    "location": {
+      "lat": 49.248,
+      "lng": -123.01,
+      "precision": "postal code",
+      "url": "https://www.ea.com/en-ca/playtesting/our-locations/burnaby"
+    }
   },
   {
     "id": "elemission",
@@ -12677,7 +12719,12 @@
     "country": "CA",
     "lat": 49.6993,
     "lng": -123.1563,
-    "location": null,
+    "location": {
+      "lat": 49.748,
+      "lng": -123.115,
+      "precision": "area",
+      "url": "https://www.cbinsights.com/company/fireswarm-solutions"
+    },
     "category": "Robotics",
     "tags": [
       "Drones",
@@ -12775,7 +12822,13 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": null
+    "review_note": null,
+    "location": {
+      "lat": 60.742,
+      "lng": -135.1,
+      "precision": "postal code",
+      "url": "https://www.cbinsights.com/company/fireweed-ai"
+    }
   },
   {
     "id": "fispan",
@@ -14520,7 +14573,13 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": null
+    "review_note": null,
+    "location": {
+      "lat": 49.275,
+      "lng": -123.121,
+      "precision": "area",
+      "url": "https://vantechjournal.com/p/from-a-vancouver-condo-to-a-us-17m-series-a-standing-room-only-at-north-house-for-gumloop-s-homecomi"
+    }
   },
   {
     "id": "haloo",
@@ -16415,7 +16474,13 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": "A large insurer with in-house AI teams, not a startup."
+    "review_note": "A large insurer with in-house AI teams, not a startup.",
+    "location": {
+      "lat": 43.659,
+      "lng": -79.391,
+      "precision": "postal code",
+      "url": "https://finance.yahoo.com/quote/IFC.TO/profile/"
+    }
   },
   {
     "id": "integrate-ai",
@@ -17096,7 +17161,13 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": null
+    "review_note": null,
+    "location": {
+      "lat": 43.653,
+      "lng": -79.401,
+      "precision": "postal code",
+      "url": "https://www.cbinsights.com/company/jali"
+    }
   },
   {
     "id": "jl13-concepts",
@@ -17203,7 +17274,12 @@
     "country": "CA",
     "lat": 49.2827,
     "lng": -123.1207,
-    "location": null,
+    "location": {
+      "lat": 49.286,
+      "lng": -123.123,
+      "precision": "postal code",
+      "url": "https://weissratings.com/en/stock/juno-v-tsx/profile"
+    },
     "category": "Robotics",
     "tags": [
       "Defence",
@@ -21143,7 +21219,13 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": "A large insurer with in-house AI teams, not a startup."
+    "review_note": "A large insurer with in-house AI teams, not a startup.",
+    "location": {
+      "lat": 43.672,
+      "lng": -79.38,
+      "precision": "postal code",
+      "url": "https://www.manulife.com/en/contact/headquarters.html"
+    }
   },
   {
     "id": "mappedin",
@@ -23734,7 +23816,13 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": "Its website says WELLSTAR acquired it in 2026."
+    "review_note": "Its website says WELLSTAR acquired it in 2026.",
+    "location": {
+      "lat": 43.652,
+      "lng": -79.448,
+      "precision": "postal code",
+      "url": "https://www.cbinsights.com/company/mutuo-health-solutions"
+    }
   },
   {
     "id": "muutaa",
@@ -24483,7 +24571,13 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": "A large bank with in-house AI teams, not a startup."
+    "review_note": "A large bank with in-house AI teams, not a startup.",
+    "location": {
+      "lat": 45.499,
+      "lng": -73.562,
+      "precision": "postal code",
+      "url": "https://nbc.ca/contact-us/head-office.html"
+    }
   },
   {
     "id": "neovation",
@@ -27288,7 +27382,13 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": null
+    "review_note": null,
+    "location": {
+      "lat": 49.274,
+      "lng": -123.125,
+      "precision": "postal code",
+      "url": "https://www.cbinsights.com/company/owl-technologies"
+    }
   },
   {
     "id": "ownwell",
@@ -29793,7 +29893,13 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": null
+    "review_note": null,
+    "location": {
+      "lat": 43.649,
+      "lng": -79.378,
+      "precision": "postal code",
+      "url": "https://www.cbinsights.com/investor/propel-holdings"
+    }
   },
   {
     "id": "property-vista",
@@ -30531,7 +30637,13 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": null
+    "review_note": null,
+    "location": {
+      "lat": 49.267,
+      "lng": -123.096,
+      "precision": "postal code",
+      "url": "https://www.cbinsights.com/company/quandri"
+    }
   },
   {
     "id": "quantolio",
@@ -31869,7 +31981,13 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": null
+    "review_note": null,
+    "location": {
+      "lat": 49.284,
+      "lng": -123.111,
+      "precision": "postal code",
+      "url": "https://www.cbinsights.com/company/resilience-software"
+    }
   },
   {
     "id": "resiliocs-intelligence",
@@ -32744,7 +32862,13 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": null
+    "review_note": null,
+    "location": {
+      "lat": 45.503,
+      "lng": -73.569,
+      "precision": "postal code",
+      "url": "https://www.cbinsights.com/company/roofai"
+    }
   },
   {
     "id": "roomvu",
@@ -33381,7 +33505,13 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": null
+    "review_note": null,
+    "location": {
+      "lat": 49.266,
+      "lng": -123.113,
+      "precision": "postal code",
+      "url": "https://www.google.com/maps/search/?api=1&query=Sanctuary+Cognitive+Systems+Corporation+425+W+6th+Ave+Vancouver"
+    }
   },
   {
     "id": "sapien",
@@ -37533,7 +37663,13 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": null
+    "review_note": null,
+    "location": {
+      "lat": 43.728,
+      "lng": -79.344,
+      "precision": "postal code",
+      "url": "https://ised-isde.canada.ca/cipo/trademark-search/2308591"
+    }
   },
   {
     "id": "tactile-robotics",
@@ -37967,7 +38103,13 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": "Supplier.io acquired TealBook in April 2026. Its own website no longer loads. Confirm the Canadian office."
+    "review_note": "Supplier.io acquired TealBook in April 2026. Its own website no longer loads. Confirm the Canadian office.",
+    "location": {
+      "lat": 43.647,
+      "lng": -79.397,
+      "precision": "postal code",
+      "url": "https://www.cbinsights.com/company/tealbook"
+    }
   },
   {
     "id": "technical-consultants-and-experts-group",
@@ -39779,7 +39921,13 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": null
+    "review_note": null,
+    "location": {
+      "lat": 45.526,
+      "lng": -73.599,
+      "precision": "postal code",
+      "url": "https://en.wikipedia.org/wiki/Peck_Building"
+    }
   },
   {
     "id": "uken-games",
@@ -40057,7 +40205,13 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": null
+    "review_note": null,
+    "location": {
+      "lat": 43.457,
+      "lng": -80.57,
+      "precision": "postal code",
+      "url": "https://search.open.canada.ca/grants/record/aafc-aac%2C235-2025-2026-Q3-00540%2Ccurrent"
+    }
   },
   {
     "id": "valencia-risk",
@@ -41807,7 +41961,13 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": null
+    "review_note": null,
+    "location": {
+      "lat": 43.655,
+      "lng": -79.407,
+      "precision": "postal code",
+      "url": "https://www.cbinsights.com/company/waabi"
+    }
   },
   {
     "id": "waste-parrot",
@@ -43129,7 +43289,13 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": null
+    "review_note": null,
+    "location": {
+      "lat": 45.495,
+      "lng": -73.578,
+      "precision": "area",
+      "url": "https://www.forconstructionpros.com/home/company/22895620/zetane"
+    }
   },
   {
     "id": "zexa",
