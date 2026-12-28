@@ -197,7 +197,7 @@ class Site(unittest.TestCase):
                     return p.left >= m.left && p.right <= m.right && p.top >= m.top && p.bottom <= m.bottom; }); }'''), query)
             self.assertEqual(small.locator('.company-pin:not(.unplaced)').count() + small.locator('#mapCaption button').count(), self.count(small))
         toronto = self.open('?province=ON&city=Toronto')
-        unplaced = toronto.evaluate('state.filtered.filter(c => !c.location).map(c => c.name)')
+        unplaced = toronto.evaluate('state.filtered.filter(c => !c.location).map(nameText)')
         self.assertEqual(toronto.locator('#mapCaption button').all_inner_texts(), unplaced)
         self.assertEqual(self.errors, [])
 
@@ -311,6 +311,17 @@ class Site(unittest.TestCase):
             outside = page.evaluate('''() => { const b = state.map.getBounds();
                 return state.filtered.filter(x => x.location && !b.contains([x.location.lat, x.location.lng])).map(x => x.name); }''')
             self.assertEqual(outside, [], query)
+
+    def test_star_marks_foreign_headquarters(self):
+        page = self.open('?city=Vancouver&q=wayve')
+        self.assertEqual(page.inner_text('.company-card h4'), 'Wayve *')
+        self.assertEqual(page.locator('#map .pin-star').count(), 1)
+        page.click('[data-details="wayve"]')
+        self.assertIn('Headquarters: London, UK', page.inner_text('#companyDetail'))
+        self.assertTrue(page.locator('.explore .hq-note').is_visible())
+        local = self.open('?city=Vancouver&q=sanctuary')
+        self.assertEqual(local.locator('.hq-mark, .pin-star').count(), 0)
+        self.assertEqual(self.errors, [])
 
     def test_every_company_is_on_the_map(self):
         page = self.open()

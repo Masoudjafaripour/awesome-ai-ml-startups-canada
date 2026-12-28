@@ -37,6 +37,13 @@ class Validation(unittest.TestCase):
     def test_valid_record(self):
         self.assertEqual(validate([record()], TODAY), [])
 
+    def test_star_marks_foreign_headquarters(self):
+        self.assertEqual(validate([record(hq='London, UK')], TODAY), [])
+        self.assertTrue(build_readme.link(record(hq='London, UK')).endswith(') \\*'))
+        self.assertNotIn('*', build_readme.link(record()))
+        self.assertIn('Headquarters: London, UK', build_pages.item(record(hq='London, UK')))
+        self.assertNotIn('*', build_pages.item(record()))
+
     def test_published_dataset(self):
         self.assertEqual(validate(common.load_companies()), [])
 
@@ -56,6 +63,7 @@ class Validation(unittest.TestCase):
             'more than 30 km': {'location': {'lat': 60.0, 'lng': -114.37, 'precision': 'area', 'url': 'https://a.test'}},
             'location needs': {'location': 'downtown'},
             'logo must be': {'logo': 'logos/missing.png'},
+            'hq is only for': {'hq': 'Toronto, Canada'}, 'hq must be text': {'hq': 5},
             'unknown field': {'websit': 'x'}, 'no evidence': {'evidence': []}, 'id is not a slug': {'id': 'Northern AI'},
         }
         for text, change in cases.items():

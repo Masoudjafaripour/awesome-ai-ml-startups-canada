@@ -25,7 +25,8 @@ def cell(text):
 
 
 def link(c):
-    return f'[{cell(c["name"])}]({c["website"] or c["evidence"][0]["url"]})'
+    star = ' \\*' if c.get('hq') else ''
+    return f'[{cell(c["name"])}]({c["website"] or c["evidence"][0]["url"]}){star}'
 
 
 def is_early(c):
@@ -44,6 +45,8 @@ def render(everything):
     small = sorted((item for item in ranked if len(item[1]) < MAIN_CITY), key=lambda item: (item[0][1], fold(item[0][0])))
     regions = len({c['province'] for c in rows})
     out = [f'**{len(rows)} companies in {len(cities)} cities and communities, across {regions} provinces and territories.**', '']
+    if any(c.get('hq') for c in rows):
+        out += ['\\* Has an office in Canada, with headquarters in another country.', '']
     jumps = [f'[{city}](#{anchor(city)}) ({len(group)})' for (city, _), group in main]
     if small:
         jumps.append(f'[More communities](#more-communities) ({sum(len(g) for _, g in small)})')

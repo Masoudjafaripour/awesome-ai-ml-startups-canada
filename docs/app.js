@@ -62,7 +62,7 @@ function start(){
     if(!Array.isArray(data))throw Error('Invalid company dataset');
     state.companies=data;state.phrases=AtlasCore.phrases(data);
     el('searchTerms').innerHTML=[...new Set(data.flatMap(c=>Object.keys(c.keywords||{})))].sort((a,b)=>a.localeCompare(b)).map(k=>`<option value="${html(k)}"></option>`).join('');
-    for(const c of data){c.financeFilters=AtlasCore.financeFilters(c);c.searchText=AtlasCore.fold([...c.financeFilters,c.name,c.legal_name,c.city,c.municipality,REGIONS[c.province],c.province,c.category,c.description,...(c.tags||[]),...Object.keys(c.keywords||{})].join(' | '));}
+    for(const c of data){c.financeFilters=AtlasCore.financeFilters(c);c.searchText=AtlasCore.fold([...c.financeFilters,c.name,c.legal_name,c.hq,c.city,c.municipality,REGIONS[c.province],c.province,c.category,c.description,...(c.tags||[]),...Object.keys(c.keywords||{})].join(' | '));}
     const main=data.filter(c=>!AtlasCore.isEarly(c));
     el('companyStat').textContent=main.length;
     el('cityStat').textContent=new Set(main.map(c=>`${c.city}/${c.province}`)).size;
@@ -119,10 +119,15 @@ function syncURL(){
 function logo(c){
   return c.logo?`<span class="logo"><img src="./${html(c.logo)}" alt="" width="40" height="40" loading="lazy" /></span>`:`<span class="logo logo-initial" aria-hidden="true">${html(c.name.slice(0,1).toUpperCase())}</span>`;
 }
+// A star marks companies whose head office is in another country.
+function nameHtml(c){
+  return html(c.name)+(c.hq?` <span class="hq-mark" role="img" aria-label="Headquartered outside Canada" title="Headquarters: ${html(c.hq)}">*</span>`:'');
+}
+const nameText=c=>c.name+(c.hq?' *':'');
 function card(c){
   const kind=c.evidence?.[0]?.type||'supporting source';
   return `<article class="company-card" data-id="${html(c.id)}" style="--field:${FIELD_COLOURS[c.category]||'#3b4654'}">
-  <div class="card-top">${logo(c)}<div class="card-heading"><h4>${html(c.name)}</h4><span>${html(place(c))}</span><span class="size">${html(sizeText(c))}</span></div><button class="favorite ${state.saved.has(c.id)?'active':''}" data-fave="${html(c.id)}" aria-label="${state.saved.has(c.id)?'Remove':'Save'} ${html(c.name)}" title="Save company">${state.saved.has(c.id)?'★':'☆'}</button></div>
+  <div class="card-top">${logo(c)}<div class="card-heading"><h4>${nameHtml(c)}</h4><span>${html(place(c))}</span><span class="size">${html(sizeText(c))}</span></div><button class="favorite ${state.saved.has(c.id)?'active':''}" data-fave="${html(c.id)}" aria-label="${state.saved.has(c.id)?'Remove':'Save'} ${html(c.name)}" title="Save company">${state.saved.has(c.id)?'★':'☆'}</button></div>
   <p>${html(c.description)}</p><div class="card-tags"><span class="field-tag">${html(c.category)}</span> ${html((c.tags||[]).slice(0,2).join(", "))}</div>
   <div class="card-footer"><span class="source-type">${html(SOURCE_LABELS[kind]||'Sourced')}</span><div class="card-actions">${safeUrl(c.website)?`<a href="${html(safeUrl(c.website))}" target="_blank" rel="noopener noreferrer">Website</a>`:''}<button type="button" data-details="${html(c.id)}">Details</button></div></div></article>`;
 }
@@ -143,7 +148,7 @@ function showCompany(id){
   const topics=AtlasCore.topics(c);
   const official=safeUrl(c.website),careers=safeUrl(c.careers),github=safeUrl(c.github);
   const links=[[official,'Visit website'],[careers,'Careers'],[github,'GitHub']].filter(([u])=>u);
-  el('companyDetail').innerHTML=`<div class="detail-type">${html(c.category)}</div><h2>${html(c.name)}</h2><p class="detail-place">${html(place(c))}, Canada${c.municipality?` · part of ${html(c.municipality)}`:''}</p>${c.legal_name&&c.legal_name!==c.name?`<p class="detail-legal">Listed in the source as ${html(c.legal_name)}</p>`:''}<p class="detail-short">${html(c.description)}</p>${c.about?`<h3>What they do</h3><p class="detail-about">${html(c.about)}</p>`:''}<h3>Topics</h3><div class="detail-chips">${topics.map(t=>`<span>${html(t)}</span>`).join('')}</div><dl class="detail-people"><div><dt>People</dt><dd>${c.size?html(sizeText(c).replace(' people','')):'Not found'}</dd></div><div><dt>AI/ML team</dt><dd>${c.ai_team?`${html(c.ai_team.count)} <small>${html(c.ai_team.role)}</small>`:'Not found'}</dd></div></dl><div class="detail-links">${links.map(([u,t])=>`<a href="${html(u)}" target="_blank" rel="noopener noreferrer">${t}</a>`).join('')}</div><div class="evidence-box"><h3>Sources</h3>${(c.evidence||[]).map(e=>`<p>${html(e.type)} · checked ${html(e.checked_on)}${e.supports?` · supports ${html(e.supports.map(s=>SUPPORT_LABELS[s]||s).join(', '))}`:''}<br/><a href="${html(safeUrl(e.url)||'#')}" target="_blank" rel="noopener noreferrer">${html(e.url)}</a></p>`).join('')}${c.review_note?`<p class="review-note"><strong>Needs another look:</strong> ${html(c.review_note)}</p>`:''}${c.size?`<p>Company size: ${html(c.size.range)} people. ${html(c.size.type)}, checked ${html(c.size.checked_on)}.<br/><a href="${html(safeUrl(c.size.url)||'#')}" target="_blank" rel="noopener noreferrer">${html(c.size.url)}</a></p>`:''}${c.ai_team?`<p>AI/ML team: ${html(c.ai_team.count)} ${html(c.ai_team.role)}. Checked ${html(c.ai_team.checked_on)}.<br/><a href="${html(safeUrl(c.ai_team.url)||'#')}" target="_blank" rel="noopener noreferrer">${html(c.ai_team.url)}</a></p>`:''}<p>${c.location?`Map position: ${c.location.precision==='area'?'approximate area':'postal code'}, from <a href="${html(safeUrl(c.location.url)||'#')}" target="_blank" rel="noopener noreferrer">this source</a>.`:'No address found, so it has no pin on the city map.'} Startup status, hiring and company ownership may have changed.</p></div>`;
+  el('companyDetail').innerHTML=`<div class="detail-type">${html(c.category)}</div><h2>${nameHtml(c)}</h2><p class="detail-place">${html(place(c))}, Canada${c.municipality?` · part of ${html(c.municipality)}`:''}</p>${c.hq?`<p class="detail-hq">* Headquarters: ${html(c.hq)}</p>`:''}${c.legal_name&&c.legal_name!==c.name?`<p class="detail-legal">Listed in the source as ${html(c.legal_name)}</p>`:''}<p class="detail-short">${html(c.description)}</p>${c.about?`<h3>What they do</h3><p class="detail-about">${html(c.about)}</p>`:''}<h3>Topics</h3><div class="detail-chips">${topics.map(t=>`<span>${html(t)}</span>`).join('')}</div><dl class="detail-people"><div><dt>People</dt><dd>${c.size?html(sizeText(c).replace(' people','')):'Not found'}</dd></div><div><dt>AI/ML team</dt><dd>${c.ai_team?`${html(c.ai_team.count)} <small>${html(c.ai_team.role)}</small>`:'Not found'}</dd></div></dl><div class="detail-links">${links.map(([u,t])=>`<a href="${html(u)}" target="_blank" rel="noopener noreferrer">${t}</a>`).join('')}</div><div class="evidence-box"><h3>Sources</h3>${(c.evidence||[]).map(e=>`<p>${html(e.type)} · checked ${html(e.checked_on)}${e.supports?` · supports ${html(e.supports.map(s=>SUPPORT_LABELS[s]||s).join(', '))}`:''}<br/><a href="${html(safeUrl(e.url)||'#')}" target="_blank" rel="noopener noreferrer">${html(e.url)}</a></p>`).join('')}${c.review_note?`<p class="review-note"><strong>Needs another look:</strong> ${html(c.review_note)}</p>`:''}${c.size?`<p>Company size: ${html(c.size.range)} people. ${html(c.size.type)}, checked ${html(c.size.checked_on)}.<br/><a href="${html(safeUrl(c.size.url)||'#')}" target="_blank" rel="noopener noreferrer">${html(c.size.url)}</a></p>`:''}${c.ai_team?`<p>AI/ML team: ${html(c.ai_team.count)} ${html(c.ai_team.role)}. Checked ${html(c.ai_team.checked_on)}.<br/><a href="${html(safeUrl(c.ai_team.url)||'#')}" target="_blank" rel="noopener noreferrer">${html(c.ai_team.url)}</a></p>`:''}<p>${c.location?`Map position: ${c.location.precision==='area'?'approximate area':'postal code'}, from <a href="${html(safeUrl(c.location.url)||'#')}" target="_blank" rel="noopener noreferrer">this source</a>.`:'No address found, so it has no pin on the city map.'} Startup status, hiring and company ownership may have changed.</p></div>`;
   if(!el('companyDialog').open)el('companyDialog').showModal();
   state.company=id;syncURL();
 }
@@ -211,7 +216,7 @@ function renderMap(zoom){
   show(state.streets,streets);show(state.regions,!streets);show(state.neighbours,!streets);state.neighbours?.bringToBack();
   el('mapCaption').textContent=streets?'Pins mark each company’s postal code area, not its exact door. Where pins are crowded, a line leads to the real spot. Select one for details.':'Select a province or a marker to filter. Select a city for its street map.';
   const missing=streets&&state.city?state.filtered.filter(c=>!c.location):[];
-  if(missing.length)el('mapCaption').insertAdjacentHTML('beforeend',` No address found, so shown at the city centre: ${missing.map(c=>`<button type="button" class="text-button" data-open="${html(c.id)}">${html(c.name)}</button>`).join(', ')}.`);
+  if(missing.length)el('mapCaption').insertAdjacentHTML('beforeend',` No address found, so shown at the city centre: ${missing.map(c=>`<button type="button" class="text-button" data-open="${html(c.id)}">${nameHtml(c)}</button>`).join(', ')}.`);
   state.markers.clearLayers();state.labels.clearLayers();
   if(streets){renderCompanyPins();return;}
   if(state.regions)state.regions.setStyle(regionStyle);
@@ -269,7 +274,7 @@ function showCity(city){
 }
 function renderCompanyPins(){
   const at=(lat,lng,rest)=>({lat,lng,count:1,...rest,...(({x,y})=>({x,y}))(state.map.latLngToLayerPoint([lat,lng]))});
-  const list=companies=>`<ul class="pin-list">${companies.map(c=>`<li><button type="button" class="text-button" data-open="${html(c.id)}">${html(c.name)}</button><span>${html(c.category)}</span></li>`).join('')}</ul>`;
+  const list=companies=>`<ul class="pin-list">${companies.map(c=>`<li><button type="button" class="text-button" data-open="${html(c.id)}">${nameHtml(c)}</button><span>${html(c.category)}</span></li>`).join('')}</ul>`;
   const add=(point,icon,label,popup,click)=>{
     const marker=L.marker([point.lat,point.lng],{icon,riseOnHover:true}).bindTooltip(html(label)).addTo(state.markers);
     if(popup)marker.bindPopup(popup,{maxHeight:240});
@@ -297,7 +302,7 @@ function renderCompanyPins(){
     if(pin.members){
       const companies=pin.members.map(m=>m.company),bounds=L.latLngBounds(pin.members.map(m=>[m.lat,m.lng]));
       const together=bounds.getNorthEast().equals(bounds.getSouthWest())||state.map.getZoom()>=state.map.getMaxZoom();
-      add(pin,badge(companies.length),`${companies.length} companies: ${companies.slice(0,3).map(x=>x.name).join(', ')}…`,
+      add(pin,badge(companies.length),`${companies.length} companies: ${companies.slice(0,3).map(nameText).join(', ')}…`,
         together&&list(companies),together?null:()=>state.map.fitBounds(bounds,{padding:[60,60],maxZoom:state.map.getMaxZoom()}));
       continue;
     }
@@ -307,7 +312,7 @@ function renderCompanyPins(){
       L.circleMarker(spot,{radius:3,color:'#1d2421',fillColor:'#1d2421',fillOpacity:1,interactive:false}).addTo(state.markers);
     }
     const inner=c.logo?`<img src="./${html(c.logo)}" alt="" />`:html(c.name[0]);
-    add(shown,L.divIcon({className:'',html:`<div class="company-pin">${inner}</div>`,iconSize:[36,36]}),c.name,list([c]));
+    add(shown,L.divIcon({className:'',html:`<div class="company-pin">${inner}</div>${c.hq?'<span class="pin-star" aria-hidden="true">*</span>':''}`,iconSize:[36,36]}),c.hq?`${c.name} * (headquarters: ${c.hq})`:c.name,list([c]));
   }
 }
 function renderSketchMap(){
@@ -328,8 +333,8 @@ function renderSketchMap(){
   }
 }
 function exportCSV(){
-  const fields=['name','city','province','category','description','company_size','company_size_source','website','source_url','last_checked'];
-  const csv=[fields.join(','),...state.filtered.map(c=>[c.name,c.city,c.province,c.category,c.description,c.size?.range,c.size?.type,c.website,c.evidence?.[0]?.url,c.last_checked].map(AtlasCore.csvCell).join(','))].join('\r\n');
+  const fields=['name','city','province','headquarters_if_outside_canada','category','description','company_size','company_size_source','website','source_url','last_checked'];
+  const csv=[fields.join(','),...state.filtered.map(c=>[c.name,c.city,c.province,c.hq,c.category,c.description,c.size?.range,c.size?.type,c.website,c.evidence?.[0]?.url,c.last_checked].map(AtlasCore.csvCell).join(','))].join('\r\n');
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF',csv],{type:'text/csv;charset=utf-8'}));a.download='canadian-ai-atlas-filtered.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
 }
 async function suggest(e){

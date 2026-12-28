@@ -73,7 +73,7 @@ def plan(rows):
         if len(group) >= MIN_PAGE:
             title = FIELD_TITLES.get(field, f'{field} companies')
             add('field', field, f'{title} in Canada', group,
-                f'{len(group)} Canadian companies. Most are in {top(group, "city")}.', {'category': field})
+                f'{len(group)} companies working in Canada. Most are in {top(group, "city")}.', {'category': field})
     pages.sort(key=lambda p: (-len(p['rows']), p['slug']))
     slugs = [p['slug'] for p in pages]
     if len(set(slugs)) != len(slugs):
@@ -84,9 +84,14 @@ def plan(rows):
 def item(c, where=True, long=True):
     href = c['website'] or c['evidence'][0]['url']
     facts = ([f'{c["city"]}, {c["province"]}'] if where else []) + [c['category']]
+    star = f' <span class="hq-mark" title="Headquarters: {escape(c["hq"])}">*</span>' if c.get('hq') else ''
     text = (c.get('about') if long else None) or c['description']
-    return (f'<li id="{escape(c["id"])}"><h3><a href="{escape(href)}">{escape(c["name"])}</a></h3>'
+    return (f'<li id="{escape(c["id"])}"><h3><a href="{escape(href)}">{escape(c["name"])}</a>{star}</h3>'
             f'<p class="list-facts">{escape(" · ".join(facts))}</p><p>{escape(text)}</p></li>')
+
+
+def hq_note(rows):
+    return '    <p class="hq-note">* Headquartered outside Canada</p>\n' if any(c.get('hq') for c in rows) else ''
 
 
 def links(pages, prefix):
@@ -159,7 +164,7 @@ def render(everything, home):
     for p in pages:
         path = f'companies/{p["slug"]}/'
         others = [q for q in pages if q['kind'] == p['kind'] and q is not p]
-        body = (f'    <p><a class="btn btn-primary" href="../../?{escape(urlencode(p["query"]))}">See them on the map</a></p>\n'
+        body = (f'    <p><a class="btn btn-primary" href="../../?{escape(urlencode(p["query"]))}">See them on the map</a></p>\n' + hq_note(p['rows']) +
                 '    <ul class="company-list">\n' + '\n'.join(item(c, where=p['kind'] != 'city') for c in p['rows']) + '\n    </ul>\n'
                 '    <h2>More lists</h2>\n    <div class="browse-links">' + links(others, '../') + '</div>')
         files[path + 'index.html'] = document(path, p['title'], p['intro'], body, '../../')
@@ -168,10 +173,10 @@ def render(everything, home):
     for c in rows:
         first = fold(c['name'])[0]
         letters[first.upper() if first.isalpha() else '0–9'].append(c)
-    body = ('    <div class="browse-links">' + links(pages, './') + '</div>\n' + '\n'.join(
+    body = ('    <div class="browse-links">' + links(pages, './') + '</div>\n' + hq_note(rows) + '\n'.join(
         f'    <h2>{letter}</h2>\n    <ul class="company-list">\n' + '\n'.join(item(c, long=False) for c in group) + '\n    </ul>'
         for letter, group in letters.items()))
-    intro = (f'An A to Z list of {len(rows)} Canadian AI and ML companies and startups in {communities} communities, '
+    intro = (f'An A to Z list of {len(rows)} AI and ML companies and startups in {communities} Canadian communities, '
              'with what each one does.')
     files['companies/index.html'] = document('companies/', 'AI and machine learning companies in Canada', intro, body, '../')
     latest = max(c['last_checked'] for c in rows)

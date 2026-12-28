@@ -11,9 +11,11 @@ A company is listed when a source shows who it is, where it works and what it do
 ## Companies by city
 
 <!-- companies:start -->
-**696 companies in 98 cities and communities, across 13 provinces and territories.**
+**745 companies in 98 cities and communities, across 13 provinces and territories.**
 
-[Toronto](#toronto) (141) · [Montréal](#montréal) (86) · [Vancouver](#vancouver) (86) · [Calgary](#calgary) (45) · [Edmonton](#edmonton) (36) · [Ottawa](#ottawa) (34) · [Kitchener](#kitchener) (21) · [Québec City](#québec-city) (17) · [Waterloo](#waterloo) (14) · [Winnipeg](#winnipeg) (10) · [Burnaby](#burnaby) (9) · [Fredericton](#fredericton) (9) · [Halifax](#halifax) (9) · [North York](#north-york) (8) · [St. John's](#st-johns) (8) · [Markham](#markham) (7) · [Mississauga](#mississauga) (7) · [Hamilton](#hamilton) (6) · [London](#london) (6) · [Richmond Hill](#richmond-hill) (6) · [Saskatoon](#saskatoon) (6) · [Sherbrooke](#sherbrooke) (6) · [Victoria](#victoria) (6) · [Dartmouth](#dartmouth) (5) · [Sudbury](#sudbury) (5) · [North Vancouver](#north-vancouver) (4) · [Oakville](#oakville) (4) · [Regina](#regina) (4) · [More communities](#more-communities) (91) · [Early listings](#early-listings) (43)
+\* Has an office in Canada, with headquarters in another country.
+
+[Toronto](#toronto) (166) · [Montréal](#montréal) (99) · [Vancouver](#vancouver) (90) · [Calgary](#calgary) (46) · [Edmonton](#edmonton) (36) · [Ottawa](#ottawa) (35) · [Kitchener](#kitchener) (21) · [Québec City](#québec-city) (17) · [Waterloo](#waterloo) (14) · [Markham](#markham) (11) · [Burnaby](#burnaby) (10) · [Winnipeg](#winnipeg) (10) · [Fredericton](#fredericton) (9) · [Halifax](#halifax) (9) · [North York](#north-york) (8) · [St. John's](#st-johns) (8) · [Mississauga](#mississauga) (7) · [Hamilton](#hamilton) (6) · [London](#london) (6) · [Richmond Hill](#richmond-hill) (6) · [Saskatoon](#saskatoon) (6) · [Sherbrooke](#sherbrooke) (6) · [Victoria](#victoria) (6) · [Dartmouth](#dartmouth) (5) · [Sudbury](#sudbury) (5) · [North Vancouver](#north-vancouver) (4) · [Oakville](#oakville) (4) · [Regina](#regina) (4) · [More communities](#more-communities) (91) · [Early listings](#early-listings) (43)
 
 ### Toronto
 
@@ -33,6 +35,7 @@ A company is listed when a source shows who it is, where it works and what it do
 | [Armilla AI](https://www.armilla.ai/) | Fintech | Liability insurance for companies that build and deploy AI. |
 | [Arteria AI](https://www.arteria.ai/) | Fintech | AI agents and workflow tools for financial services operations. |
 | [AutoAlign](https://www.autoalign.ai/) | Industrial AI | AI assistant for frontline industrial workers. |
+| [Autodesk Research](https://www.research.autodesk.com/) \* | Industrial AI | Research group of US design software maker Autodesk, with a Toronto lab. |
 | [Azoma](https://www.ecomtent.ai/) | Media & Creative | Improves how products appear in AI search; formerly Ecomtent. |
 | [Bagel Labs](https://www.bagel.com/) | Robotics | Open-weight AI models that control two-armed robots. |
 | [BenchSci](https://www.benchsci.com/) | Healthcare & Bio | AI research environment that helps preclinical scientists reason across published evidence. |
@@ -43,7 +46,9 @@ A company is listed when a source shows who it is, where it works and what it do
 | [BlueDot](https://bluedot.global/) | Healthcare & Bio | Combines AI and public-health expertise to track infectious disease threats. |
 | [BMO](https://www.bmo.com/) | Fintech | Bank with an institute for applied AI and quantum computing. |
 | [Boosted.ai](https://www.boosted.ai/) | Fintech | AI agents that do research for investment managers. |
+| [Boson AI](https://www.boson.ai/) \* | LLMs & Agents | US lab building voice AI models, with about half its staff in Toronto. |
 | [Canvass AI](https://canvass.io/) | Industrial AI | Industrial AI software that helps plant engineers improve operations. |
+| [Cerebras](https://www.cerebras.ai/) \* | ML Infrastructure | US maker of very large AI chips, with an engineering office in Toronto. |
 | [Chillwall AI](https://www.chillwall.ai/) | LLMs & Agents | Visual AI agent for travel and hotels. |
 | [CIBC](https://www.cibc.com/) | Fintech | Bank that built its own generative AI platform, CIBC AI, for employees. |
 | [Citylitics](https://citylitics.com/) | Enterprise AI | AI that finds upcoming public infrastructure projects for suppliers. |
@@ -51,24 +56,33 @@ A company is listed when a source shows who it is, where it works and what it do
 | [Clearline](https://www.useclearline.com/) | Enterprise AI | AI-native customer management software for car dealerships. |
 | [Cognota](https://cognota.com/) | Enterprise AI | Planning software with AI for corporate learning teams. |
 | [Cohere](https://cohere.com/) | LLMs & Agents | Enterprise foundation models, retrieval and agentic applications. |
+| [Cresta](https://cresta.com/) \* | LLMs & Agents | US contact centre AI company with a Toronto office. |
 | [Crowdmark](https://www.crowdmark.com/) | Enterprise AI | Online grading platform with AI-assisted assessment. |
 | [d1g1t](https://www.d1g1t.com/) | Fintech | Wealth management platform with AI access to portfolio data for advisors. |
 | [Daisy Intelligence](https://daisyintelligence.com/) | Enterprise AI | Explainable AI decisions for retail merchandising and insurance risk. |
+| [Databricks](https://www.databricks.com/) \* | ML Infrastructure | US data and AI platform company with an engineering office in Toronto. |
+| [Decagon](https://decagon.ai/) \* | LLMs & Agents | US maker of AI support agents, with a Toronto office. |
 | [Deep Genomics](https://www.deepgenomics.com/) | Healthcare & Bio | Uses AI and a biological foundation model to discover genetic medicines. |
 | [DeepPixel](https://www.deeppixel.ai/) | Enterprise AI | AI that extracts and checks data from invoices, claims and forms. |
 | [Diligen](https://www.diligen.com/) | Enterprise AI | Machine learning software for reviewing legal contracts. |
 | [Discovery Loft](https://pave.ai/) | Mobility & Transport | AI vehicle inspections through its PAVE project. |
 | [DNAstack](https://dnastack.com/) | Healthcare & Bio | Platform for sharing and analyzing genomic and health data. |
+| [Doppel](https://www.doppel.com/) \* | Cybersecurity | US cybersecurity company that fights impersonation, with a Toronto office. |
 | [Ecopia AI](https://www.ecopiatech.com/) | Geospatial | AI-generated high-definition 2D and 3D vector maps and elevation products. |
+| [EliseAI](https://eliseai.com/) \* | LLMs & Agents | US maker of AI assistants for housing and healthcare, with a Toronto office. |
 | [Enertel AI](https://enertel.ai/) | Climate & Energy | Forecasts power prices for energy traders and operators. |
 | [Fedica](https://fedica.com/) | Enterprise AI | Social media analytics and publishing with AI. |
+| [Firecrawl](https://www.firecrawl.dev/) \* | ML Infrastructure | US company that turns websites into data for AI, with a Toronto hub. |
 | [Flash Forest](https://www.flashforest.com/) | Climate & Energy | Drones and machine learning that replant burned forests. |
 | [Flybits](https://www.flybits.com/) | Enterprise AI | AI that tailors digital services to each customer, mainly for banks. |
 | [ForceN](https://www.forcen.tech/) | Robotics | Sensors that give robots a sense of touch. |
 | [Formic AI](https://www.formic.ai/) | LLMs & Agents | AI for answering questions from company documents. |
 | [Future Fertility](https://futurefertility.com/) | Healthcare & Bio | AI assessment of egg quality for fertility clinics. |
 | [FutureFit AI](https://www.futurefit.ai/) | Enterprise AI | AI career guidance and workforce development platform. |
+| [Gatik](https://www.gatik.ai/) \* | Mobility & Transport | US driverless truck company with a Toronto engineering office, hauling for Loblaw. |
+| [Google](https://about.google/) \* | LLMs & Agents | US search and AI company with engineering and research teams in Canada. |
 | [Greenspace Health](https://greenspacehealth.com/) | Healthcare & Bio | Tracks how mental health clients are progressing and gives care teams AI-assisted insights. |
+| [Groq](https://groq.com/) \* | ML Infrastructure | US AI chip company with a compiler and software team in Toronto. |
 | [HandyMetrics](https://www.handymetrics.com/) | Healthcare & Bio | Clinical safety analytics and hand-hygiene monitoring. |
 | [Hero AI](https://heroai.ca/) | Healthcare & Bio | AI that coordinates patient care and alerts in hospitals. |
 | [Horizon Legacy](https://www.horizonlegacy.com/) | Robotics | Construction robots that print the walls of homes. |
@@ -85,6 +99,7 @@ A company is listed when a source shows who it is, where it works and what it do
 | [Korotu Technology](https://www.korotu.com/) | Climate & Energy | Measures forests, land and carbon using satellite data and AI. |
 | [Kritik](https://www.kritik.io/) | Enterprise AI | Peer assessment platform with AI support for instructors. |
 | [Layer 6](https://layer6.ai/) | Fintech | Machine learning research and products within TD Bank Group. |
+| [LG](https://www.lg.com/) \* | Computer Vision | South Korean electronics group that runs AI research with the University of Toronto. |
 | [Limina](https://www.getlimina.ai/en) | Cybersecurity | Finds and removes personal information in text, audio and documents; formerly Private AI. |
 | [Loopio](https://loopio.com/) | Enterprise AI | AI-assisted software for answering requests for proposals. |
 | [LUCID Therapeutics](https://www.lucidtherapeutics.com/) | Healthcare & Bio | AI-guided music therapy for mental health. |
@@ -92,6 +107,7 @@ A company is listed when a source shows who it is, where it works and what it do
 | [Lydia AI](https://lydia.ai/) | Fintech | AI for operational work, building on its health risk prediction for insurers. |
 | [Mantle](https://withmantle.com/) | Fintech | AI-assisted cap table and fund management software. |
 | [Manulife](https://www.manulife.com/) | Fintech | Insurer ranked among the global leaders in using AI. |
+| [Marvell](https://www.marvell.com/) \* | ML Infrastructure | US chip company with design centres in Toronto and Richmond Hill. |
 | [MARZ](https://monstersaliensrobotszombies.com/) | Media & Creative | Visual effects studio that builds AI tools for film and television. |
 | [Masterly](https://masterly.ca/) | Robotics | Robotics and AI for food service and retail. |
 | [Mecka](https://www.mecka.ai/) | Robotics | Human movement data for teaching robots physical tasks. |
@@ -102,9 +118,12 @@ A company is listed when a source shows who it is, where it works and what it do
 | [Nexxt Intelligence](https://www.nexxt.in/) | Enterprise AI | Conversational AI for market research surveys. |
 | [NuPort Robotics](https://www.nuport.ai/) | Mobility & Transport | Self-driving technology for trucks that move freight between warehouses and yards. |
 | [NuraLogix](https://nuralogix.ai/) | Healthcare & Bio | Estimates health and wellness indicators from short face videos using AI. |
+| [NVIDIA](https://www.nvidia.com/) \* | ML Infrastructure | US chip maker with an AI research lab in Toronto. |
 | [OneCup AI](https://onekind.ai/) | Healthcare & Bio | AI platform for monitoring clinical trials in animal pharmaceutical research. |
+| [OpenAI](https://openai.com/) \* | LLMs & Agents | US maker of ChatGPT, opening its first Canadian office in Toronto. |
 | [Opifiny](https://opifiny.com/) | Fintech | Voice AI for insurance underwriting. |
 | [Overbond](https://overbond.com/) | Fintech | AI bond pricing and trade automation. |
+| [Oxa](https://oxa.tech/) \* | Mobility & Transport | UK self-driving software company with a Toronto office. |
 | [Peak Power](https://peakpowerenergy.com/) | Climate & Energy | Battery storage systems with AI-based grid forecasting. |
 | [Penfield](https://penfield.ai/) | Enterprise AI | AI that captures how expert teams work and improves processes. |
 | [Perimeter Medical](https://perimetermed.com/) | Healthcare & Bio | Tissue imaging with AI that checks surgical margins during cancer operations. |
@@ -122,18 +141,23 @@ A company is listed when a source shows who it is, where it works and what it do
 | [Randoli](https://www.randoli.io/) | ML Infrastructure | Cloud monitoring with an AI agent that finds root causes. |
 | [RBC Borealis](https://rbcborealis.com/) | Fintech | AI research and product group of Royal Bank of Canada. |
 | [RealTime Medical](https://realtimemedical.com/) | Healthcare & Bio | Software that balances radiology workloads and supports peer review. |
+| [Recursion](https://www.recursion.com/) \* | Healthcare & Bio | US biotech that uses AI to find new medicines, with a Toronto hub. |
 | [RetiSpec](https://www.retispec.com/) | Healthcare & Bio | AI eye scan for early detection of Alzheimer's disease. |
 | [Revolve Surgical](https://www.revolvesurgical.com/) | Healthcare & Bio | Surgical robotics platform with AI-supported data analytics. |
 | [Ribbit](https://www.flyribbit.com/) | Mobility & Transport | Self-flying planes for cargo, defence and remote communities. |
 | [Ribbon](https://www.ribbon.ai/) | Enterprise AI | AI recruiter that runs interviews by voice, email and text; owned by Dayforce. |
 | [Riskfuel](https://riskfuel.com/) | Fintech | AI models that speed up derivatives pricing and risk calculations. |
 | [SalesChoice](https://www.saleschoice.com/) | Enterprise AI | AI sales forecasting and analytics for Salesforce users. |
+| [Samsung AI Center Toronto](https://research.samsung.com/) \* | Computer Vision | Toronto research lab of South Korea's Samsung. |
+| [Sanofi](https://www.sanofi.ca/) \* | Healthcare & Bio | French drug and vaccine maker with an AI Centre of Excellence in Toronto. |
 | [Scotiabank](https://www.scotiabank.com/) | Fintech | Bank with its own AI platform, Scotia Intelligence, for staff and clients. |
 | [SeamlessMD](https://seamless.md/) | Healthcare & Bio | Digital care plans with an AI assistant for patient questions. |
 | [Shakudo](https://www.shakudo.io/) | ML Infrastructure | Platform for running AI and data tools on infrastructure the customer owns. |
 | [Sibli](https://www.sibli.ai/) | Fintech | AI research and scenario analysis for investment teams. |
 | [SideFX](https://www.sidefx.com/) | Media & Creative | Maker of Houdini, 3D software for games and film with built-in machine learning tools. |
+| [Sierra](https://sierra.ai/) \* | LLMs & Agents | US maker of AI customer service agents, with a Toronto office. |
 | [Signal 1](https://signal1.ai/) | Healthcare & Bio | Platform for hospitals to manage AI tools and give clinicians real-time patient insights. |
+| [Snowflake](https://www.snowflake.com/) \* | ML Infrastructure | US cloud data company with an engineering hub in Toronto. |
 | [Solid State AI](https://solidstate.ai/) | Industrial AI | AI that helps engineers optimize manufacturing processes. |
 | [Spellbook](https://spellbook.com/) | Enterprise AI | AI contract drafting and review for lawyers. |
 | [StackAdapt](https://www.stackadapt.com/) | Enterprise AI | AI advertising platform for planning and measuring campaigns. |
@@ -143,10 +167,13 @@ A company is listed when a source shows who it is, where it works and what it do
 | [Taiga Robotics](https://www.taigarobotics.com/) | Robotics | Ready-made robot cells for packing, picking and palletizing. |
 | [TAO Solutions](https://www.taosolutions.ca/) | Fintech | Securitization software using AI for data mapping and asset selection. |
 | [TealBook](https://thelogic.co/briefing/supplier-data-company-tealbook-raises-us50m-in-series-b-funding/) | Enterprise AI | Uses AI to keep supplier data accurate for procurement teams. |
+| [Tenstorrent](https://tenstorrent.com/) \* | ML Infrastructure | AI chip company founded in Toronto and now based in California. |
 | [ThinkingCap](https://www.thinkingcap.com/) | Enterprise AI | Training platform adding an AI learning assistant and automatic skill recognition. |
 | [Transitional Forms](https://www.transforms.ai/) | Media & Creative | Games and interactive stories in which players train AI creatures. |
 | [TRIYO](https://triyo.io/) | Fintech | Automates financial-crime and compliance workflows. |
+| [Uber](https://www.uber.com/) \* | Mobility & Transport | US ride and delivery company with a large engineering hub in Toronto. |
 | [Uken Games](https://www.uken.com/) | Media & Creative | Mobile game studio that has used machine learning for level design and an AI game host. |
+| [Unilever Horizon3 Labs](https://www.unilever.com/) \* | Enterprise AI | Toronto AI lab of UK consumer goods maker Unilever. |
 | [Veeda AI](https://www.veeda.ai/) | Robotics | World models that give robots a simulated place to learn. |
 | [Verto Health](https://verto.health/) | Healthcare & Bio | Digital twin platform that joins up patient data for hospitals. |
 | [Viggle](https://viggle.ai/) | Media & Creative | Generative AI that puts people and characters into videos. |
@@ -167,9 +194,11 @@ A company is listed when a source shows who it is, where it works and what it do
 |---|---|---|
 | [Acrylic Robotics](https://mobilesyrup.com/2024/12/07/montreal-acrylic-robotics-painting/) | Media & Creative | Robots that repaint artworks stroke by stroke. |
 | [Aerial](https://aerial.ai/) | Enterprise AI | Ambient sensing and AI for smart homes. |
+| [Ahoy](https://www.ahoy.technology/) \* | Robotics | Dubai physical AI company moving its research hub to Montréal. |
 | [Airudi](https://airudi.com/) | Enterprise AI | Predictive and agentic AI for complex operations. |
 | [AIRY3D](https://www.airy3d.com/) | Computer Vision | Single-sensor 3D vision for robots, vehicles and devices. |
 | [AlayaCare](https://alayacare.com/) | Healthcare & Bio | Home care software with AI for scheduling and care coordination. |
+| [AMI Labs](https://amilabs.xyz/) \* | LLMs & Agents | Yann LeCun's AI research lab, based in Paris with a Montréal office. |
 | [ARA Robotics](https://ara-uas.com/) | Robotics | Industrial drones and flight controllers with AI. |
 | [Autonomique](https://www.autonomique.ai/) | Robotics | AI software that runs factory robots from other makers. |
 | [Beeye](https://www.mybeeye.com/en/) | Enterprise AI | Resource planning for professional services firms using AI optimization. |
@@ -184,16 +213,19 @@ A company is listed when a source shows who it is, where it works and what it do
 | [Élisa Interactive](https://elisainteractive.com/) | Media & Creative | Tools for building 3D scenes and game worlds. |
 | [Emovi](https://emovi.ca/) | Healthcare & Bio | Measures knee movement and uses AI to support diagnosis. |
 | [Envision AI](https://www.envision.ai/) | Computer Vision | Multimodal video understanding, indexing and content workflows. |
-| [Epic Games (Montréal)](https://www.epicgames.com/) | Media & Creative | Maker of Unreal Engine and Fortnite, hiring in Montréal for machine learning research. |
+| [Epic Games (Montréal)](https://www.epicgames.com/) \* | Media & Creative | Maker of Unreal Engine and Fortnite, hiring in Montréal for machine learning research. |
+| [Ericsson](https://www.ericsson.com/) \* | ML Infrastructure | Swedish telecom equipment maker with an AI team in Montréal. |
 | [Estateably](https://www.estateably.com/) | Fintech | Software for administering estates and trusts, with AI features. |
 | [Fireraven](https://www.fireraven.ai/) | Cybersecurity | Tests language models for weaknesses and unreliable answers. |
 | [Flare](https://flare.io/) | Cybersecurity | AI-based cyber-threat exposure detection and prioritization. |
 | [Fluent.ai](https://fluent.ai/) | LLMs & Agents | Offline, multilingual speech recognition for voice-controlled devices. |
 | [Fülhaus](https://fulhaus.com/) | Media & Creative | AI room design with furniture that can be bought. |
 | [GHGSat](https://www.ghgsat.com/) | Geospatial | Measures greenhouse gas emissions from industrial sites by satellite. |
+| [Giesecke+Devrient](https://www.gi-de.com/) \* | Cybersecurity | German security technology company with an AI hub at Mila in Montréal. |
 | [Haply Robotics](https://www.haply.co/) | Robotics | Haptic devices for robotics, simulation and physical AI. |
 | [Helika](https://www.helika.io/) | Media & Creative | AI characters and analytics for game studios and brands. |
 | [HiringBranch](https://www.hiringbranch.com/) | Enterprise AI | Assesses job candidates' communication skills through conversation. |
+| [Huawei Canada](https://www.huawei.com/ca/) \* | Robotics | Canadian research arm of Chinese technology company Huawei. |
 | [HumanFirst](https://www.humanfirst.ai/) | LLMs & Agents | Tools for turning customer conversations into usable AI training data. |
 | [Humanitas Solutions](https://www.humanitas.io/) | Robotics | AI, robotics and resilient communications for emergency and defence teams. |
 | [Independent Robotics](https://independentrobotics.com/) | Robotics | AI mission software for air, land and underwater robots. |
@@ -213,6 +245,9 @@ A company is listed when a source shows who it is, where it works and what it do
 | [Maxa](https://maxa.ai/) | Enterprise AI | AI and data tools for finance and operations systems. |
 | [Mecademic](https://mecademic.com/) | Robotics | Very small, precise robot arms for industry and labs. |
 | [Mely.ai](https://mely.ai/) | LLMs & Agents | Document processing with AI agents. |
+| [Meta](https://about.meta.com/) \* | LLMs & Agents | US owner of Facebook and Instagram, with an AI research lab in Montréal. |
+| [Microsoft Research Montréal](https://www.microsoft.com/en-us/research/lab/microsoft-research-montreal/) \* | LLMs & Agents | Montréal AI research lab of US software company Microsoft. |
+| [Mistral AI](https://mistral.ai/) \* | LLMs & Agents | French maker of open language models, setting up its first Canadian office in Montréal. |
 | [Molecular Forecaster](https://molecularforecaster.com/) | Healthcare & Bio | Computational tools for predicting how molecules behave. |
 | [Montrium](https://www.montrium.com/) | Healthcare & Bio | Clinical trial document software with AI-assisted filing. |
 | [Moov AI](https://moov.ai/en) | Enterprise AI | Designs, builds and deploys applied AI and data solutions. |
@@ -237,14 +272,19 @@ A company is listed when a source shows who it is, where it works and what it do
 | [Rithmik Solutions](https://rithmik.com/) | Industrial AI | AI analytics for the health of heavy mining equipment. |
 | [RoboDK](https://robodk.com/) | Robotics | Software to simulate and program robots from many brands. |
 | [Roof AI](https://www.roofai.com/) | LLMs & Agents | AI assistant that helps real estate websites convert visitors. |
+| [SAP Labs Canada](https://www.sap.com/) \* | Enterprise AI | Canadian research and development arm of German software company SAP. |
 | [Scopia Surgical](https://scopiasurgical.com/) | Healthcare & Bio | AI navigation for surgeons who operate with robots. |
+| [ServiceNow Research](https://www.servicenow.com/research/) \* | LLMs & Agents | Research group of US software company ServiceNow, mostly based in Montréal. |
 | [Shearwater Aerospace](https://www.shearwater.ai/) | Robotics | AI flight software that helps drones fly farther. |
 | [Sofia](https://www.sofiapulse.com/) | Media & Creative | Adapts one advertising asset to many channels and formats. |
 | [Sofistic](https://www.sofisticai.com/) | Fintech | AI insight for wealth advisors. |
 | [Sportlogiq](https://www.sportlogiq.com/) | Computer Vision | Computer vision and machine learning for sports analysis. |
+| [Thales](https://www.thalesgroup.com/) \* | Industrial AI | French aerospace and defence company with an AI research team in Québec. |
+| [Torc Robotics](https://torc.ai/) \* | Mobility & Transport | US self-driving truck company with a computer vision team in Montréal. |
 | [Traxara Robotics](https://traxara.com/) | Mobility & Transport | Driving simulators and robotics used to test autonomous vehicles. |
 | [Ubenwa](https://ubenwa.ai/) | Healthcare & Bio | Analyzes infant cries with AI to help detect health problems early. |
-| [Ubisoft La Forge](https://www.ubisoft.com/en-us/studio/laforge) | Media & Creative | Ubisoft's research group, applying AI to animation, sound and game production. |
+| [Ubisoft La Forge](https://www.ubisoft.com/en-us/studio/laforge) \* | Media & Creative | Ubisoft's research group, applying AI to animation, sound and game production. |
+| [Unity](https://unity.com/) \* | Media & Creative | US maker of the Unity game engine, with a large Montréal studio. |
 | [Vention](https://vention.com/) | Robotics | Online platform for designing and running factory robots. |
 | [Videns](https://www.videns.ai/) | Enterprise AI | Develops custom AI and data solutions for organizations. |
 | [Whale Seeker](https://www.whaleseeker.com/) | Climate & Energy | Detects whales and other marine life in aerial and infrared images. |
@@ -257,6 +297,7 @@ A company is listed when a source shows who it is, where it works and what it do
 | Company | Field | What it does |
 |---|---|---|
 | [A&K Robotics](https://www.aandkrobotics.com/) | Robotics | Self-driving mobility devices that carry travellers through airports. |
+| [Amazon](https://www.amazon.science/) \* | Enterprise AI | US retail and cloud company with a large science and engineering base in Vancouver. |
 | [Apera AI](https://www.apera.ai/) | Robotics | Vision software that helps factory robots pick, place and inspect parts. |
 | [Arbia](https://arbia.io/) | Enterprise AI | AI operating system for food suppliers and distributors. Formerly Stocky AI. |
 | [Awakedata Labs](https://awakedata.com/) | Industrial AI | Platform for building and managing camera-based industrial AI applications. |
@@ -269,6 +310,7 @@ A company is listed when a source shows who it is, where it works and what it do
 | [CharliAI](https://charliai.com/) | Fintech | AI infrastructure for financial workflows and decisions. |
 | [Clarius](https://clarius.com/) | Healthcare & Bio | Handheld wireless ultrasound scanners with AI measurement. |
 | [Clir Renewables](https://www.clir.eco/) | Climate & Energy | Connects AI assistants to wind, solar and battery storage data. |
+| [Cognitiv](https://www.cognitiv.ai/) \* | Media & Creative | US advertising AI company with an engineering office in Vancouver. |
 | [Conexiom](https://conexiom.com/) | Enterprise AI | AI automation for sales orders, quotes and invoices. |
 | [D3 Security](https://d3security.com/) | Cybersecurity | AI agents that triage and investigate security alerts. |
 | [DataSeer](https://dataseer.ai/) | Enterprise AI | Checks research papers for data sharing and integrity using AI. |
@@ -283,7 +325,7 @@ A company is listed when a source shows who it is, where it works and what it do
 | [Freshline](https://freshline.io/) | Enterprise AI | AI-assisted ordering and operations for food distributors. |
 | [Gumloop](https://www.gumloop.com/) | LLMs & Agents | Platform for building AI agents and workflows, with a Vancouver office. |
 | [Human in Motion Robotics](https://humaninmotion.com/) | Robotics | Self-balancing robotic exoskeleton for people with mobility impairments. |
-| [Humanoid](https://thehumanoid.ai/) | Robotics | UK maker of humanoid robots, with an engineering team in Vancouver. |
+| [Humanoid](https://thehumanoid.ai/) \* | Robotics | UK maker of humanoid robots, with an engineering team in Vancouver. |
 | [Hyperview](https://hyperviewhq.com/) | ML Infrastructure | Data centre management software with AI-assisted operations. |
 | [INETCO](https://www.inetco.com/) | Cybersecurity | Detects and blocks payment fraud in real time. |
 | [inlets.ai](https://inlets.ai/) | Healthcare & Bio | Shows health systems how AI assistants describe their services. |
@@ -304,6 +346,7 @@ A company is listed when a source shows who it is, where it works and what it do
 | [MyFO](https://www.myfotech.com/) | Fintech | Family office management platform with AI built into its workflows. |
 | [Niricson](https://www.niricson.com/) | Industrial AI | Drone and AI inspection of dams, bridges and other concrete structures. |
 | [NorBot](https://norbot.ca/) | Robotics | Chooses, sets up and runs autonomous robots for Canadian businesses. |
+| [Nutanix](https://www.nutanix.com/) \* | ML Infrastructure | US cloud software company with an engineering hub in Vancouver. |
 | [Offerland](https://offerland.ca/) | Fintech | AI property valuation and discovery tools. |
 | [OnDeck Fisheries AI](https://ondeckai.com/) | Computer Vision | Video and image analysis for fisheries and marine observation. |
 | [Outer Insights](https://outerinsights.com/) | Fintech | Matches founders with investors and automates outreach and scheduling. |
@@ -338,8 +381,9 @@ A company is listed when a source shows who it is, where it works and what it do
 | [Visier](https://www.visier.com/) | Enterprise AI | People analytics and workforce data platform for enterprise AI. |
 | [Voronoi Health Analytics](https://www.voronoihealthanalytics.com/) | Healthcare & Bio | Automated body composition and tumour measurement from medical scans. |
 | [VRIFY](https://vrify.com/) | Industrial AI | AI-assisted mineral exploration and 3D project presentations. |
-| [Wayve](https://wayve.ai/) | Mobility & Transport | UK self-driving AI company with an office in Vancouver. |
+| [Wayve](https://wayve.ai/) \* | Mobility & Transport | UK self-driving AI company with an office in Vancouver. |
 | [Whatifi](https://whatifi.io/) | Fintech | Cash flow and scenario planning through plain-language questions. |
+| [Xero](https://www.xero.com/) \* | Fintech | New Zealand accounting software company with a product and tech hub in Vancouver. |
 | [Yoke](https://www.yokegtm.com/) | Enterprise AI | AI lead research and outreach, from the company behind CoPilot AI. |
 | [ZenaTech](https://www.zenatech.com/) | Robotics | AI-guided drones for inspection, farming, security and defence. |
 
@@ -366,6 +410,7 @@ A company is listed when a source shows who it is, where it works and what it do
 | [EnviroByte](https://www.envirobyte.com/) | Climate & Energy | AI-assisted greenhouse gas reporting for industry. |
 | [EverythingCloud](https://everythingcloud.com/) | Enterprise AI | Cloud cost management with an AI assistant for service providers. |
 | [GeologicAI](https://www.geologicai.com/) | Industrial AI | AI tools for logging drill core and modelling mineral resources. |
+| [HCLTech](https://www.hcltech.com/) \* | Enterprise AI | Indian technology services company with an AI lab in Calgary. |
 | [KnowHow](https://tryknowhow.com/) | Enterprise AI | Keeps work procedures up to date and easy to find for frontline crews. |
 | [Koat.ai](https://koat.ai/) | Cybersecurity | Turns open-source data into real-time intelligence. |
 | [Localintel](https://localintel.com/) | Geospatial | Local data and analysis tools for government teams. |
@@ -460,6 +505,7 @@ A company is listed when a source shows who it is, where it works and what it do
 | [Lytica](https://www.lytica.com/) | Industrial AI | AI pricing and sourcing data for electronic components. |
 | [MindBridge](https://www.mindbridge.ai/) | Fintech | AI that reviews financial transactions to find risk and errors. |
 | [Mission Control](https://missioncontrolspace.com/) | Robotics | Software and onboard AI for spacecraft and rovers. |
+| [Nokia](https://www.nokia.com/) \* | ML Infrastructure | Finnish network equipment maker with a major research campus in Ottawa. |
 | [Novacene](https://novacene.ai/) | Enterprise AI | Explainable AI for decisions in regulated industries. |
 | [NuEnergy.ai](https://www.nuenergy.ai/) | Enterprise AI | AI governance platform and advisory services. |
 | [Pleora Technologies](https://www.pleora.com/) | Computer Vision | Machine vision connectivity and AI inspection tools for manufacturers. |
@@ -540,6 +586,37 @@ A company is listed when a source shows who it is, where it works and what it do
 | [Scispot](https://www.scispot.com/) | Healthcare & Bio | AI-native operating system for managing biotech lab data. |
 | [Upside Robotics](https://upsiderobotics.com/) | AgTech | Solar-powered field robots that drive between corn rows and apply fertilizer where it is needed. |
 
+### Markham
+
+| Company | Field | What it does |
+|---|---|---|
+| [8Twelve Mortgage](https://8twelve.mortgage/) | Fintech | Mortgage broker with an AI platform that captures deal data and guides agents. |
+| [AMD](https://www.amd.com/) \* | ML Infrastructure | US chip maker with one of its largest engineering sites in Markham. |
+| [BAO Laboratory](https://www.baolaboratory.ai/) | Robotics | Robotics and AI for making personalized products. |
+| [BL Innovare](https://www.bl-innovare.com/) | Computer Vision | Camera systems that identify damage using machine vision. |
+| [Cyberworks Robotics](https://www.cyberworksrobotics.com/) | Robotics | Self-driving navigation for wheelchairs, floor scrubbers and material carts. |
+| [EAIGLE](https://eaigle.com/) | Computer Vision | AI automation for truck gates and yards. |
+| [General Motors Canada](https://www.gm.ca/) \* | Mobility & Transport | US carmaker's Canadian arm, with a vehicle software centre in Markham. |
+| [IBM Canada](https://www.ibm.com/) \* | Enterprise AI | Canadian arm of US technology company IBM, with labs in Markham. |
+| [Modern Requirements](https://www.modernrequirements.com/) | Enterprise AI | Requirements management software with AI compliance checks. |
+| [Press'nXPress](https://pressnxpress.com/) | Enterprise AI | Collects customer feedback on site and analyzes it with AI. |
+| [Qualcomm](https://www.qualcomm.com/) \* | ML Infrastructure | US mobile chip maker with an engineering office in Markham. |
+
+### Burnaby
+
+| Company | Field | What it does |
+|---|---|---|
+| [Cellula Robotics](https://cellula.com/) | Robotics | Autonomous underwater vehicles for defence, energy and science. |
+| [Electronic Arts (EA Vancouver)](https://www.ea.com/) \* | Media & Creative | EA Sports studio using machine learning for player movement and in-game behaviour. |
+| [Fortinet](https://www.fortinet.com/) \* | Cybersecurity | US cybersecurity company whose largest campus is in Burnaby. |
+| [Gandeeva Therapeutics](https://gandeeva.com/) | Healthcare & Bio | Drug discovery using high-resolution protein imaging and machine learning. |
+| [Novarc Technologies](https://www.novarctech.com/) | Robotics | Robot welding systems augmented by intelligent control. |
+| [Nupeak Robotics](https://nupeak.com/) | Robotics | AI-driven robots that pick strawberries. |
+| [Red Rabbit Robotics](https://www.redrabbitrobotics.ai/) | Robotics | Robots that pick, move and inspect loose items in factories. |
+| [Rigid Robotics](https://rigidrobotics.com/) | Robotics | AI for mining shovels, working toward autonomous digging. |
+| [Subvision Robotics](https://www.newventuresbc.com/top-25-spotlight-subvision-robotics/) | Robotics | Autonomous robot that keeps ship hulls clean with UV light. |
+| [TeejLab](https://teejlab.com/) | Cybersecurity | Finds and assesses the APIs that software depends on. |
+
 ### Winnipeg
 
 | Company | Field | What it does |
@@ -554,20 +631,6 @@ A company is listed when a source shows who it is, where it works and what it do
 | [Taiv](https://www.taiv.tv/) | Media & Creative | AI platform that manages TV content and advertising in venues. |
 | [TetraGen Robotics](https://www.tetragen.ai/) | Robotics | Autonomous robotic welding using 3D vision and AI-driven motion planning. |
 | [ZOOMi Technologies](https://www.zoomi.ca/) | Computer Vision | Computer vision solutions and tools for labelling AI training data. |
-
-### Burnaby
-
-| Company | Field | What it does |
-|---|---|---|
-| [Cellula Robotics](https://cellula.com/) | Robotics | Autonomous underwater vehicles for defence, energy and science. |
-| [Electronic Arts (EA Vancouver)](https://www.ea.com/) | Media & Creative | EA Sports studio using machine learning for player movement and in-game behaviour. |
-| [Gandeeva Therapeutics](https://gandeeva.com/) | Healthcare & Bio | Drug discovery using high-resolution protein imaging and machine learning. |
-| [Novarc Technologies](https://www.novarctech.com/) | Robotics | Robot welding systems augmented by intelligent control. |
-| [Nupeak Robotics](https://nupeak.com/) | Robotics | AI-driven robots that pick strawberries. |
-| [Red Rabbit Robotics](https://www.redrabbitrobotics.ai/) | Robotics | Robots that pick, move and inspect loose items in factories. |
-| [Rigid Robotics](https://rigidrobotics.com/) | Robotics | AI for mining shovels, working toward autonomous digging. |
-| [Subvision Robotics](https://www.newventuresbc.com/top-25-spotlight-subvision-robotics/) | Robotics | Autonomous robot that keeps ship hulls clean with UV light. |
-| [TeejLab](https://teejlab.com/) | Cybersecurity | Finds and assesses the APIs that software depends on. |
 
 ### Fredericton
 
@@ -622,18 +685,6 @@ A company is listed when a source shows who it is, where it works and what it do
 | [Retellio](https://retellio.com/) | LLMs & Agents | AI agents that extract insight from customer call recordings. |
 | [SiftMed](https://siftmed.ca/) | Healthcare & Bio | AI review of medical records for insurance claims. |
 | [Verafin](https://verafin.com/) | Fintech | Fraud and money-laundering detection for banks, owned by Nasdaq. |
-
-### Markham
-
-| Company | Field | What it does |
-|---|---|---|
-| [8Twelve Mortgage](https://8twelve.mortgage/) | Fintech | Mortgage broker with an AI platform that captures deal data and guides agents. |
-| [BAO Laboratory](https://www.baolaboratory.ai/) | Robotics | Robotics and AI for making personalized products. |
-| [BL Innovare](https://www.bl-innovare.com/) | Computer Vision | Camera systems that identify damage using machine vision. |
-| [Cyberworks Robotics](https://www.cyberworksrobotics.com/) | Robotics | Self-driving navigation for wheelchairs, floor scrubbers and material carts. |
-| [EAIGLE](https://eaigle.com/) | Computer Vision | AI automation for truck gates and yards. |
-| [Modern Requirements](https://www.modernrequirements.com/) | Enterprise AI | Requirements management software with AI compliance checks. |
-| [Press'nXPress](https://pressnxpress.com/) | Enterprise AI | Collects customer feedback on site and analyzes it with AI. |
 
 ### Mississauga
 

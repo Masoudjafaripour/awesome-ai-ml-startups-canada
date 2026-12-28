@@ -18,7 +18,7 @@ SOURCE_TYPES = {'government listing', 'official company website', 'municipal bus
 SUPPORTS = {'identity', 'location', 'ai_activity'}
 REQUIRED = ('id', 'name', 'city', 'province', 'country', 'lat', 'lng', 'category', 'tags',
             'description', 'evidence', 'last_checked')
-OPTIONAL = ('topics', 'about', 'keywords', 'location', 'legal_name', 'municipality', 'website', 'careers', 'github', 'logo', 'size', 'ai_team', 'status', 'review_note')
+OPTIONAL = ('topics', 'about', 'keywords', 'location', 'hq', 'legal_name', 'municipality', 'website', 'careers', 'github', 'logo', 'size', 'ai_team', 'status', 'review_note')
 SIZES = ('1–10', '11–50', '51–200', '201–500', '501–1,000', '1,000+')
 PLACEHOLDER_HOSTS = ('example.com', 'example.org', 'example.net')
 STALE_DAYS = 365
@@ -115,7 +115,7 @@ def check_location(c):
 def check_row(c, today):
     problems = [f'missing {key}' for key in REQUIRED if c.get(key) in (None, '', [])]
     problems += [f'unknown field {key}' for key in c if key not in REQUIRED + OPTIONAL]
-    for key in ('id', 'name', 'city', 'description', 'about', 'legal_name', 'municipality', 'review_note'):
+    for key in ('id', 'name', 'city', 'description', 'about', 'legal_name', 'municipality', 'hq', 'review_note'):
         if c.get(key) is not None and not isinstance(c[key], str):
             problems.append(f'{key} must be text')
     if isinstance(c.get('id'), str) and c['id'] != slug(c['id']):
@@ -124,6 +124,8 @@ def check_row(c, today):
         problems.append('invalid province')
     if c.get('country') != 'CA':
         problems.append('country must be CA')
+    if isinstance(c.get('hq'), str) and (not c['hq'].strip() or re.search(r'\bCanada\b', c['hq'])):
+        problems.append('hq is only for a headquarters outside Canada, such as "London, UK"')
     if c.get('category') not in CATEGORIES:
         problems.append('unknown category')
     lat, lng = c.get('lat'), c.get('lng')

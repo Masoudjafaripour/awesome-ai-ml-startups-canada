@@ -1091,6 +1091,56 @@
     "review_note": "Renamed T1 Technology Corp. in 2024."
   },
   {
+    "id": "ahoy",
+    "name": "Ahoy",
+    "legal_name": null,
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "location": null,
+    "hq": "Dubai, UAE",
+    "category": "Robotics",
+    "tags": [
+      "Physical AI",
+      "AI agents",
+      "Operations",
+      "Automation"
+    ],
+    "topics": [
+      "Physical AI",
+      "AI agents",
+      "Operations",
+      "Automation"
+    ],
+    "keywords": null,
+    "description": "Dubai physical AI company moving its research hub to Montréal.",
+    "about": "Ahoy uses AI hardware and software agents to track and improve how companies run their operations. In 2026 it bought Montréal automation company Wrk and announced a local lab.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.ahoy.technology/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/ahoy.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://thelogic.co/briefing/ahoy-relocates-its-rd-hub-to-montreal-commits-to-200-in-the-city/",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": null
+  },
+  {
     "id": "ai-materia",
     "name": "AI Materia",
     "legal_name": "AI Materia Inc.",
@@ -1755,6 +1805,70 @@
     "review_note": null
   },
   {
+    "id": "amazon",
+    "name": "Amazon",
+    "legal_name": null,
+    "city": "Vancouver",
+    "municipality": null,
+    "province": "BC",
+    "country": "CA",
+    "lat": 49.2827,
+    "lng": -123.1207,
+    "location": {
+      "lat": 49.281,
+      "lng": -123.114,
+      "precision": "area",
+      "url": "https://aboutamazon.ca/news/workplace/photos-look-inside-amazons-newest-vancouver-office-the-post"
+    },
+    "hq": "Seattle, US",
+    "category": "Enterprise AI",
+    "tags": [
+      "Cloud AI",
+      "Machine learning research",
+      "Advertising",
+      "Retail"
+    ],
+    "topics": [
+      "Cloud AI",
+      "Machine learning research",
+      "Advertising",
+      "Retail"
+    ],
+    "keywords": null,
+    "description": "US retail and cloud company with a large science and engineering base in Vancouver.",
+    "about": "Amazon scientists and engineers in Vancouver work on cloud services, advertising and other products that use machine learning. It also has a research team in Toronto.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.amazon.science/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/amazon.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.amazon.science/locations/vancouver",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://aboutamazon.ca/news/workplace/photos-look-inside-amazons-newest-vancouver-office-the-post",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": null
+  },
+  {
     "id": "amb-ai",
     "name": "Amb.AI",
     "legal_name": "Ambtionner AI Solutions inc.",
@@ -1886,6 +2000,120 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "amd",
+    "name": "AMD",
+    "legal_name": null,
+    "city": "Markham",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.8668,
+    "lng": -79.2663,
+    "location": {
+      "lat": 43.839,
+      "lng": -79.38,
+      "precision": "postal code",
+      "url": "https://www.amd.com/en/corporate/locations.html"
+    },
+    "hq": "Santa Clara, US",
+    "category": "ML Infrastructure",
+    "tags": [
+      "GPUs",
+      "AI chips",
+      "Chip design",
+      "Adaptive computing"
+    ],
+    "topics": [
+      "GPUs",
+      "AI chips",
+      "Chip design",
+      "Adaptive computing"
+    ],
+    "keywords": null,
+    "description": "US chip maker with one of its largest engineering sites in Markham.",
+    "about": "AMD designs processors, graphics chips and AI accelerators. Markham engineers work on all three.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.amd.com/",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://aisupercity.torontoglobal.ca/ecosystem-explorer/key-companies/",
+        "type": "municipal business directory",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.amd.com/en/corporate/locations.html",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": null
+  },
+  {
+    "id": "ami-labs",
+    "name": "AMI Labs",
+    "legal_name": null,
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "location": null,
+    "hq": "Paris, France",
+    "category": "LLMs & Agents",
+    "tags": [
+      "World models",
+      "Self-supervised learning",
+      "Robotics",
+      "Planning"
+    ],
+    "topics": [
+      "World models",
+      "Self-supervised learning",
+      "Robotics",
+      "Planning"
+    ],
+    "keywords": null,
+    "description": "Yann LeCun's AI research lab, based in Paris with a Montréal office.",
+    "about": "AMI Labs builds world models: AI that learns how the physical world behaves from video and sensor data, then plans actions. It names robotics, healthcare and industrial control as uses.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://amilabs.xyz/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/ami-labs.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://amilabs.xyz/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
     "review_note": null
   },
   {
@@ -3393,6 +3621,69 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "autodesk-research",
+    "name": "Autodesk Research",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": {
+      "lat": 43.66,
+      "lng": -79.39,
+      "precision": "postal code",
+      "url": "https://www.research.autodesk.com/contact-us/"
+    },
+    "hq": "San Francisco, US",
+    "category": "Industrial AI",
+    "tags": [
+      "Generative design",
+      "CAD",
+      "Human-computer interaction",
+      "AI research"
+    ],
+    "topics": [
+      "Generative design",
+      "CAD",
+      "Human-computer interaction",
+      "AI research"
+    ],
+    "keywords": null,
+    "description": "Research group of US design software maker Autodesk, with a Toronto lab.",
+    "about": "Autodesk Research studies how AI can help people design buildings, products and media, and how they work with design software.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.research.autodesk.com/",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.research.autodesk.com/contact-us/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.research.autodesk.com/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
     "review_note": null
   },
   {
@@ -5830,6 +6121,56 @@
     "review_note": "Says it is headquartered in both New York and Toronto."
   },
   {
+    "id": "boson-ai",
+    "name": "Boson AI",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": null,
+    "hq": "Silicon Valley, US",
+    "category": "LLMs & Agents",
+    "tags": [
+      "Voice AI",
+      "Speech models",
+      "Foundation models",
+      "Voice agents"
+    ],
+    "topics": [
+      "Voice AI",
+      "Speech models",
+      "Foundation models",
+      "Voice agents"
+    ],
+    "keywords": null,
+    "description": "US lab building voice AI models, with about half its staff in Toronto.",
+    "about": "Boson AI trains foundation models for voice agents. BetaKit reported in November 2026 that about 20 of its 40 staff work in Toronto, and that it uses computing power in Barrie, Ontario.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.boson.ai/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/boson-ai.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://betakit.com/?p=411928",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": null
+  },
+  {
     "id": "botni-vision",
     "name": "Botni.Vision",
     "legal_name": "Botni Vision Inc.",
@@ -7045,6 +7386,65 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "cerebras",
+    "name": "Cerebras",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": null,
+    "hq": "Sunnyvale, US",
+    "category": "ML Infrastructure",
+    "tags": [
+      "AI chips",
+      "LLM training",
+      "Inference",
+      "High-performance computing"
+    ],
+    "topics": [
+      "AI chips",
+      "LLM training",
+      "Inference",
+      "High-performance computing"
+    ],
+    "keywords": null,
+    "description": "US maker of very large AI chips, with an engineering office in Toronto.",
+    "about": "Cerebras builds computers around a chip the size of a whole silicon wafer, used to train and run large models. It opened its Toronto engineering office in 2020.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.cerebras.ai/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/cerebras.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://aisupercity.torontoglobal.ca/ecosystem-explorer/key-companies/",
+        "type": "municipal business directory",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.businesswire.com/news/home/20200826005110/en/Cerebras-Systems-Expands-Global-Footprint-with-Toronto-Office-Opening",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
     "review_note": null
   },
   {
@@ -8373,6 +8773,56 @@
     "review_note": null
   },
   {
+    "id": "cognitiv",
+    "name": "Cognitiv",
+    "legal_name": null,
+    "city": "Vancouver",
+    "municipality": null,
+    "province": "BC",
+    "country": "CA",
+    "lat": 49.2827,
+    "lng": -123.1207,
+    "location": null,
+    "hq": "New York, US",
+    "category": "Media & Creative",
+    "tags": [
+      "Advertising",
+      "Deep learning",
+      "MLOps",
+      "Data engineering"
+    ],
+    "topics": [
+      "Advertising",
+      "Deep learning",
+      "MLOps",
+      "Data engineering"
+    ],
+    "keywords": null,
+    "description": "US advertising AI company with an engineering office in Vancouver.",
+    "about": "Cognitiv uses deep learning to decide where and when to show online ads. Its Vancouver team, opened in September 2026, works on data and machine learning operations.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.cognitiv.ai/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/cognitiv.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://marketingnewscanada.com/news/cognitivs-first-office-outside-the-us-is-in-vancouver-and-its-all-engineering",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": null
+  },
+  {
     "id": "cogniva",
     "name": "Cogniva",
     "legal_name": "Cogniva Information Solutions Inc.",
@@ -9178,6 +9628,61 @@
     "review_note": null
   },
   {
+    "id": "cresta",
+    "name": "Cresta",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": {
+      "lat": 43.649,
+      "lng": -79.382,
+      "precision": "postal code",
+      "url": "https://cresta.com/careers"
+    },
+    "hq": "United States",
+    "category": "LLMs & Agents",
+    "tags": [
+      "Contact centres",
+      "Conversational AI",
+      "AI agents",
+      "Speech analytics"
+    ],
+    "topics": [
+      "Contact centres",
+      "Conversational AI",
+      "AI agents",
+      "Speech analytics"
+    ],
+    "keywords": null,
+    "description": "US contact centre AI company with a Toronto office.",
+    "about": "Cresta analyses customer calls and chats, coaches human agents while they talk, and provides AI agents for routine requests.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://cresta.com/",
+    "careers": "https://cresta.com/careers",
+    "github": null,
+    "logo": "logos/cresta.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://cresta.com/careers",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": null
+  },
+  {
     "id": "crewscope",
     "name": "Crewscope",
     "legal_name": "CrewScope Inc.",
@@ -9702,6 +10207,70 @@
     "review_note": null
   },
   {
+    "id": "databricks",
+    "name": "Databricks",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": {
+      "lat": 43.648,
+      "lng": -79.384,
+      "precision": "postal code",
+      "url": "https://www.databricks.com/company/contact/office-locations"
+    },
+    "hq": "San Francisco, US",
+    "category": "ML Infrastructure",
+    "tags": [
+      "Data platforms",
+      "MLOps",
+      "Lakehouse",
+      "Data engineering"
+    ],
+    "topics": [
+      "Data platforms",
+      "MLOps",
+      "Lakehouse",
+      "Data engineering"
+    ],
+    "keywords": null,
+    "description": "US data and AI platform company with an engineering office in Toronto.",
+    "about": "Databricks sells a platform for storing data, running analytics and building machine learning models. The Toronto team works on engineering and helps Canadian customers use it. It also lists a Vancouver office.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.databricks.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/databricks.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://aisupercity.torontoglobal.ca/ecosystem-explorer/key-companies/",
+        "type": "municipal business directory",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.databricks.com/company/contact/office-locations",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": null
+  },
+  {
     "id": "datapeak",
     "name": "DataPeak",
     "legal_name": "Factr Limited",
@@ -9884,6 +10453,65 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "decagon",
+    "name": "Decagon",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": null,
+    "hq": "San Francisco, US",
+    "category": "LLMs & Agents",
+    "tags": [
+      "AI agents",
+      "Customer service",
+      "Voice agents",
+      "Conversational AI"
+    ],
+    "topics": [
+      "AI agents",
+      "Customer service",
+      "Voice agents",
+      "Conversational AI"
+    ],
+    "keywords": null,
+    "description": "US maker of AI support agents, with a Toronto office.",
+    "about": "Decagon builds AI agents that handle customer questions over chat, email and voice for large companies.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://decagon.ai/",
+    "careers": "https://decagon.ai/careers",
+    "github": null,
+    "logo": "logos/decagon.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://decagon.ai/careers",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://techtalent.ca/american-tech-firms-canadian-office-2026/",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
     "review_note": null
   },
   {
@@ -10634,6 +11262,65 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "doppel",
+    "name": "Doppel",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": null,
+    "hq": "United States",
+    "category": "Cybersecurity",
+    "tags": [
+      "Social engineering defence",
+      "Phishing detection",
+      "Brand protection",
+      "AI agents"
+    ],
+    "topics": [
+      "Social engineering defence",
+      "Phishing detection",
+      "Brand protection",
+      "AI agents"
+    ],
+    "keywords": null,
+    "description": "US cybersecurity company that fights impersonation, with a Toronto office.",
+    "about": "Doppel uses AI to find and take down fake accounts, phishing sites and other impersonation attacks on companies and executives.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.doppel.com/",
+    "careers": "https://www.doppel.com/careers",
+    "github": null,
+    "logo": "logos/doppel.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.doppel.com/careers",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://techtalent.ca/american-tech-firms-canadian-office-2026/",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
     "review_note": null
   },
   {
@@ -11849,6 +12536,13 @@
     "country": "CA",
     "lat": 49.2488,
     "lng": -122.9805,
+    "location": {
+      "lat": 49.248,
+      "lng": -123.01,
+      "precision": "postal code",
+      "url": "https://www.ea.com/en-ca/playtesting/our-locations/burnaby"
+    },
+    "hq": "Redwood City, US",
     "category": "Media & Creative",
     "tags": [
       "Gaming",
@@ -11886,13 +12580,7 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": "Canadian studio of a US company. Evidence is an EA job posting for the Vancouver/Burnaby studio, which may expire.",
-    "location": {
-      "lat": 49.248,
-      "lng": -123.01,
-      "precision": "postal code",
-      "url": "https://www.ea.com/en-ca/playtesting/our-locations/burnaby"
-    }
+    "review_note": "Canadian studio of a US company. Evidence is an EA job posting for the Vancouver/Burnaby studio, which may expire."
   },
   {
     "id": "elemission",
@@ -11960,6 +12648,61 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "eliseai",
+    "name": "EliseAI",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": {
+      "lat": 43.651,
+      "lng": -79.381,
+      "precision": "postal code",
+      "url": "https://eliseai.com/careers"
+    },
+    "hq": "New York, US",
+    "category": "LLMs & Agents",
+    "tags": [
+      "AI agents",
+      "Property management",
+      "Healthcare administration",
+      "Voice agents"
+    ],
+    "topics": [
+      "AI agents",
+      "Property management",
+      "Healthcare administration",
+      "Voice agents"
+    ],
+    "keywords": null,
+    "description": "US maker of AI assistants for housing and healthcare, with a Toronto office.",
+    "about": "EliseAI automates messages, calls and bookings for apartment managers and medical offices.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://eliseai.com/",
+    "careers": "https://eliseai.com/careers",
+    "github": null,
+    "logo": "logos/eliseai.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://eliseai.com/careers",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
     "review_note": null
   },
   {
@@ -12328,6 +13071,7 @@
     "country": "CA",
     "lat": 45.5019,
     "lng": -73.5674,
+    "hq": "Cary, US",
     "category": "Media & Creative",
     "tags": [
       "Gaming",
@@ -12425,6 +13169,56 @@
     "status": "listed",
     "last_checked": "2026-12-24",
     "review_note": null
+  },
+  {
+    "id": "ericsson",
+    "name": "Ericsson",
+    "legal_name": null,
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "location": null,
+    "hq": "Stockholm, Sweden",
+    "category": "ML Infrastructure",
+    "tags": [
+      "Telecom networks",
+      "5G",
+      "Network automation",
+      "Applied AI"
+    ],
+    "topics": [
+      "Telecom networks",
+      "5G",
+      "Network automation",
+      "Applied AI"
+    ],
+    "keywords": null,
+    "description": "Swedish telecom equipment maker with an AI team in Montréal.",
+    "about": "Ericsson builds mobile networks. Its AI accelerator in Montréal, opened in 2019, develops AI that helps run those networks.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.ericsson.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/ericsson.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.montrealinternational.com/en/news/ericsson-devoile-son-accelerateur-dintelligence-artificielle-mondial-a-montreal",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": "The main source is from 2019; confirm the current size of the Montréal AI team."
   },
   {
     "id": "esentire",
@@ -13218,6 +14012,65 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "firecrawl",
+    "name": "Firecrawl",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": null,
+    "hq": "San Francisco, US",
+    "category": "ML Infrastructure",
+    "tags": [
+      "Web data",
+      "Web scraping",
+      "AI agents",
+      "Developer tools"
+    ],
+    "topics": [
+      "Web data",
+      "Web scraping",
+      "AI agents",
+      "Developer tools"
+    ],
+    "keywords": null,
+    "description": "US company that turns websites into data for AI, with a Toronto hub.",
+    "about": "Firecrawl offers an API that searches and reads web pages and returns clean text that language models and agents can use.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.firecrawl.dev/",
+    "careers": "https://www.firecrawl.dev/careers",
+    "github": null,
+    "logo": "logos/firecrawl.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.firecrawl.dev/careers",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://techtalent.ca/american-tech-firms-canadian-office-2026/",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
     "review_note": null
   },
   {
@@ -14191,6 +15044,70 @@
     "review_note": null
   },
   {
+    "id": "fortinet",
+    "name": "Fortinet",
+    "legal_name": null,
+    "city": "Burnaby",
+    "municipality": null,
+    "province": "BC",
+    "country": "CA",
+    "lat": 49.2488,
+    "lng": -122.9805,
+    "location": {
+      "lat": 49.259,
+      "lng": -123.012,
+      "precision": "postal code",
+      "url": "https://www.fortinet.com/corporate/about-us/global-offices"
+    },
+    "hq": "Sunnyvale, US",
+    "category": "Cybersecurity",
+    "tags": [
+      "Threat detection",
+      "Threat intelligence",
+      "Network security",
+      "Machine learning"
+    ],
+    "topics": [
+      "Threat detection",
+      "Threat intelligence",
+      "Network security",
+      "Machine learning"
+    ],
+    "keywords": null,
+    "description": "US cybersecurity company whose largest campus is in Burnaby.",
+    "about": "Fortinet makes network security products. Burnaby is home to its largest threat research group, FortiGuard Labs, which uses machine learning to spot attacks.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.fortinet.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/fortinet.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.fortinet.com/corporate/about-us/global-offices",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://mobilesyrup.com/2025/08/19/fortinet-cybersecurity-labs-burnaby-bc-behind-the-scenes",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": null
+  },
+  {
     "id": "fprimec-solutions",
     "name": "FPrimeC Solutions",
     "legal_name": "FPrimeC Solutions Inc.",
@@ -14632,6 +15549,127 @@
     "review_note": null
   },
   {
+    "id": "gatik",
+    "name": "Gatik",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": null,
+    "hq": "Mountain View, US",
+    "category": "Mobility & Transport",
+    "tags": [
+      "Autonomous trucks",
+      "Self-driving",
+      "Middle-mile logistics"
+    ],
+    "topics": [
+      "Autonomous trucks",
+      "Self-driving",
+      "Middle-mile logistics"
+    ],
+    "keywords": null,
+    "description": "US driverless truck company with a Toronto engineering office, hauling for Loblaw.",
+    "about": "Gatik runs self-driving box trucks on fixed short routes between warehouses and stores. Loblaw has used its trucks in Ontario since 2020.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.gatik.ai/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/gatik.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://thelogic.co/news/the-autonomous-trucks-hauling-loblaws-groceries-are-going-truly-driverless/",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://electricautonomy.ca/2021/03/02/gatik-avin-investment/",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": null
+  },
+  {
+    "id": "general-motors-canada",
+    "name": "General Motors Canada",
+    "legal_name": null,
+    "city": "Markham",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.8668,
+    "lng": -79.2663,
+    "location": {
+      "lat": 43.832,
+      "lng": -79.326,
+      "precision": "postal code",
+      "url": "https://www.gm.ca/en/home/company/canada/ctc.html"
+    },
+    "hq": "Detroit, US",
+    "category": "Mobility & Transport",
+    "tags": [
+      "Autonomous driving",
+      "Driver assistance",
+      "Vehicle software",
+      "Simulation"
+    ],
+    "topics": [
+      "Autonomous driving",
+      "Driver assistance",
+      "Vehicle software",
+      "Simulation"
+    ],
+    "keywords": null,
+    "description": "US carmaker's Canadian arm, with a vehicle software centre in Markham.",
+    "about": "The Canadian Technical Centre in Markham and Oshawa writes software for driver assistance, autonomous driving and vehicle controls. GM also studies driving in harsh weather with the University of Toronto.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.gm.ca/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/general-motors-canada.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.gm.ca/en/home/company/canada/ctc.html",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://betakit.com/?p=408379",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": null
+  },
+  {
     "id": "geologicai",
     "name": "GeologicAI",
     "legal_name": null,
@@ -14965,6 +16003,61 @@
     "review_note": null
   },
   {
+    "id": "giesecke-devrient",
+    "name": "Giesecke+Devrient",
+    "legal_name": null,
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "location": {
+      "lat": 45.531,
+      "lng": -73.614,
+      "precision": "postal code",
+      "url": "https://mila.quebec/en/news/gd-launches-ai-hub-in-montreal-to-advance-secure-ai-for-critical-infrastructure"
+    },
+    "hq": "Munich, Germany",
+    "category": "Cybersecurity",
+    "tags": [
+      "Secure AI",
+      "Critical infrastructure",
+      "Digital identity",
+      "Payments"
+    ],
+    "topics": [
+      "Secure AI",
+      "Critical infrastructure",
+      "Digital identity",
+      "Payments"
+    ],
+    "keywords": null,
+    "description": "German security technology company with an AI hub at Mila in Montréal.",
+    "about": "Giesecke+Devrient makes payment, identity and connectivity technology. Its Montréal hub works on secure AI for critical infrastructure.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.gi-de.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/giesecke-devrient.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://mila.quebec/en/news/gd-launches-ai-hub-in-montreal-to-advance-secure-ai-for-critical-infrastructure",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": null
+  },
+  {
     "id": "global-spatial-technology-solutions",
     "name": "Global Spatial Technology Solutions",
     "legal_name": "Global Spatial Technology Solutions Inc.",
@@ -15083,6 +16176,72 @@
     "review_note": null
   },
   {
+    "id": "google",
+    "name": "Google",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": {
+      "lat": 43.649,
+      "lng": -79.375,
+      "precision": "postal code",
+      "url": "https://about.google/company-info/locations/"
+    },
+    "hq": "Mountain View, US",
+    "category": "LLMs & Agents",
+    "tags": [
+      "Generative AI",
+      "NLP",
+      "Responsible AI",
+      "Machine learning research",
+      "Cloud AI"
+    ],
+    "topics": [
+      "Generative AI",
+      "NLP",
+      "Responsible AI",
+      "Machine learning research",
+      "Cloud AI"
+    ],
+    "keywords": null,
+    "description": "US search and AI company with engineering and research teams in Canada.",
+    "about": "Google develops AI models, search and cloud services. Its Toronto teams work on language processing, responsible AI and generative models. It also has offices in Montréal and Kitchener.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://about.google/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/google.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://aisupercity.torontoglobal.ca/ecosystem-explorer/key-companies/",
+        "type": "municipal business directory",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://about.google/company-info/locations/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": null
+  },
+  {
     "id": "grant-scientific",
     "name": "Grant Scientific",
     "legal_name": "Grant Scientific Ltd",
@@ -15195,6 +16354,65 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "groq",
+    "name": "Groq",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": null,
+    "hq": "United States",
+    "category": "ML Infrastructure",
+    "tags": [
+      "AI chips",
+      "Inference",
+      "Compilers",
+      "LLM serving"
+    ],
+    "topics": [
+      "AI chips",
+      "Inference",
+      "Compilers",
+      "LLM serving"
+    ],
+    "keywords": null,
+    "description": "US AI chip company with a compiler and software team in Toronto.",
+    "about": "Groq designs processors for running language models with very little delay. The Toronto team works on software tools and the compiler that prepares models for its chips.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://groq.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/groq.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://aisupercity.torontoglobal.ca/ecosystem-explorer/key-companies/",
+        "type": "municipal business directory",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://groq.com/?p=967",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
     "review_note": null
   },
   {
@@ -15504,6 +16722,56 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "hcltech",
+    "name": "HCLTech",
+    "legal_name": null,
+    "city": "Calgary",
+    "municipality": null,
+    "province": "AB",
+    "country": "CA",
+    "lat": 51.0447,
+    "lng": -114.0719,
+    "location": null,
+    "hq": "Noida, India",
+    "category": "Enterprise AI",
+    "tags": [
+      "AI services",
+      "Cloud",
+      "Engineering services",
+      "Industrial AI"
+    ],
+    "topics": [
+      "AI services",
+      "Cloud",
+      "Engineering services",
+      "Industrial AI"
+    ],
+    "keywords": null,
+    "description": "Indian technology services company with an AI lab in Calgary.",
+    "about": "HCLTech builds and runs software for large companies. Its Calgary lab, opened in June 2026, lets clients test and adapt AI in fields such as energy and transport.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.hcltech.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/hcltech.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://calgaryeconomicdevelopment.com/news/hcltech-deepens-calgary-investment-with-new-ai-collaboration-centre/",
+        "type": "municipal business directory",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
     "review_note": null
   },
   {
@@ -15991,6 +17259,56 @@
     "review_note": "Listed for its robots; the cited pages do not describe machine learning."
   },
   {
+    "id": "huawei-canada",
+    "name": "Huawei Canada",
+    "legal_name": null,
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "location": null,
+    "hq": "Shenzhen, China",
+    "category": "Robotics",
+    "tags": [
+      "Physical AI",
+      "Robot learning",
+      "AI research",
+      "Telecom networks"
+    ],
+    "topics": [
+      "Physical AI",
+      "Robot learning",
+      "AI research",
+      "Telecom networks"
+    ],
+    "keywords": null,
+    "description": "Canadian research arm of Chinese technology company Huawei.",
+    "about": "Huawei makes phones, networks and chips. In Montréal it recruits researchers for physical AI, and it also hires in Ontario, including for autonomous systems in Waterloo.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.huawei.com/ca/",
+    "careers": "https://huaweicanada.recruitee.com/",
+    "github": null,
+    "logo": "logos/huawei-canada.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://huaweicanada.recruitee.com/o/chief-scientist-physical-ai",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": null
+  },
+  {
     "id": "hubbl",
     "name": "Hubbl",
     "legal_name": "Hubbl Technologies Inc.",
@@ -16273,6 +17591,7 @@
     "lat": 49.2827,
     "lng": -123.1207,
     "location": null,
+    "hq": "London, UK",
     "category": "Robotics",
     "tags": [
       "Humanoid robots",
@@ -16320,7 +17639,7 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-28",
-    "review_note": "Canadian office of a company based in London, UK."
+    "review_note": null
   },
   {
     "id": "hyke-technologies",
@@ -16488,6 +17807,70 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "ibm-canada",
+    "name": "IBM Canada",
+    "legal_name": null,
+    "city": "Markham",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.8668,
+    "lng": -79.2663,
+    "location": {
+      "lat": 43.849,
+      "lng": -79.339,
+      "precision": "postal code",
+      "url": "https://www.ibm.com/planetwide/ca"
+    },
+    "hq": "Armonk, US",
+    "category": "Enterprise AI",
+    "tags": [
+      "watsonx",
+      "AI governance",
+      "Hybrid cloud",
+      "AI agents"
+    ],
+    "topics": [
+      "watsonx",
+      "AI governance",
+      "Hybrid cloud",
+      "AI agents"
+    ],
+    "keywords": null,
+    "description": "Canadian arm of US technology company IBM, with labs in Markham.",
+    "about": "IBM helps large organizations run AI and cloud systems. Its Markham teams include Technology Expert Labs, which brings watsonx AI tools into regulated industries.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.ibm.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/ibm-canada.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://aisupercity.torontoglobal.ca/ecosystem-explorer/key-companies/",
+        "type": "municipal business directory",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.ibm.com/planetwide/ca",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
     "review_note": null
   },
   {
@@ -20674,6 +22057,54 @@
     "review_note": null
   },
   {
+    "id": "lg",
+    "name": "LG",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": null,
+    "hq": "Seoul, South Korea",
+    "category": "Computer Vision",
+    "tags": [
+      "AI research",
+      "Consumer electronics",
+      "Machine learning"
+    ],
+    "topics": [
+      "AI research",
+      "Consumer electronics",
+      "Machine learning"
+    ],
+    "keywords": null,
+    "description": "South Korean electronics group that runs AI research with the University of Toronto.",
+    "about": "LG works with University of Toronto researchers on AI for its products and industrial uses. The two renewed their partnership for five years in 2023.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.lg.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/lg.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://utoronto.ca/news/u-t-renews-five-year-research-partnership-lg",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": null
+  },
+  {
     "id": "limbus-ai",
     "name": "Limbus AI",
     "legal_name": "Limbus AI Inc.",
@@ -22541,6 +23972,54 @@
     "review_note": null
   },
   {
+    "id": "marvell",
+    "name": "Marvell",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": null,
+    "hq": "Santa Clara, US",
+    "category": "ML Infrastructure",
+    "tags": [
+      "AI chips",
+      "Data centre networking",
+      "Chip design"
+    ],
+    "topics": [
+      "AI chips",
+      "Data centre networking",
+      "Chip design"
+    ],
+    "keywords": null,
+    "description": "US chip company with design centres in Toronto and Richmond Hill.",
+    "about": "Marvell designs chips that move data inside data centres, plus custom silicon for AI. Its Toronto centre works on advanced circuits and data movement.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.marvell.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/marvell.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://aisupercity.torontoglobal.ca/ecosystem-explorer/key-companies/",
+        "type": "municipal business directory",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": null
+  },
+  {
     "id": "marz",
     "name": "MARZ",
     "legal_name": "Monsters Aliens Robots Zombies Inc.",
@@ -23590,6 +25069,68 @@
     "review_note": null
   },
   {
+    "id": "meta",
+    "name": "Meta",
+    "legal_name": null,
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "location": null,
+    "hq": "Menlo Park, US",
+    "category": "LLMs & Agents",
+    "tags": [
+      "AI research",
+      "Computer vision",
+      "NLP",
+      "Reinforcement learning",
+      "Open-source models"
+    ],
+    "topics": [
+      "AI research",
+      "Computer vision",
+      "NLP",
+      "Reinforcement learning",
+      "Open-source models"
+    ],
+    "keywords": null,
+    "description": "US owner of Facebook and Instagram, with an AI research lab in Montréal.",
+    "about": "Meta opened its Montréal AI lab in 2017. Researchers there have worked on language, vision and learning from experience. It also has a Toronto engineering office.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://about.meta.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/meta.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://about.fb.com/news/2022/09/five-years-of-ai-breakthroughs-from-metas-montreal-research-lab",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://aisupercity.torontoglobal.ca/ecosystem-explorer/key-companies/",
+        "type": "municipal business directory",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": null
+  },
+  {
     "id": "metaspectral",
     "name": "Metaspectral",
     "legal_name": null,
@@ -23708,6 +25249,70 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "microsoft-research-montreal",
+    "name": "Microsoft Research Montréal",
+    "legal_name": null,
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "location": {
+      "lat": 45.531,
+      "lng": -73.616,
+      "precision": "postal code",
+      "url": "https://www.microsoft.com/en-us/research/event/microsoft-research-montreal-mila-workshop/visiting-our-lab"
+    },
+    "hq": "Redmond, US",
+    "category": "LLMs & Agents",
+    "tags": [
+      "Reinforcement learning",
+      "NLP",
+      "Machine learning research",
+      "Responsible AI"
+    ],
+    "topics": [
+      "Reinforcement learning",
+      "NLP",
+      "Machine learning research",
+      "Responsible AI"
+    ],
+    "keywords": null,
+    "description": "Montréal AI research lab of US software company Microsoft.",
+    "about": "The lab researches how machines learn from experience and language, and shares a neighbourhood with other AI groups in Mile-Ex.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.microsoft.com/en-us/research/lab/microsoft-research-montreal/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/microsoft-research-montreal.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.microsoft.com/en-us/research/lab/microsoft-research-montreal/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.microsoft.com/en-us/research/event/microsoft-research-montreal-mila-workshop/visiting-our-lab",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
     "review_note": null
   },
   {
@@ -24318,6 +25923,56 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "mistral-ai",
+    "name": "Mistral AI",
+    "legal_name": null,
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "location": null,
+    "hq": "Paris, France",
+    "category": "LLMs & Agents",
+    "tags": [
+      "Large language models",
+      "Open-weight models",
+      "Generative AI",
+      "AI agents"
+    ],
+    "topics": [
+      "Large language models",
+      "Open-weight models",
+      "Generative AI",
+      "AI agents"
+    ],
+    "keywords": null,
+    "description": "French maker of open language models, setting up its first Canadian office in Montréal.",
+    "about": "Mistral AI trains language models, many of them free to download, and sells tools for running them privately.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://mistral.ai/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/mistral-ai.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.montrealinternational.com/en/?p=45888",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
     "review_note": null
   },
   {
@@ -26176,6 +27831,71 @@
     "review_note": null
   },
   {
+    "id": "nokia",
+    "name": "Nokia",
+    "legal_name": null,
+    "city": "Ottawa",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 45.4215,
+    "lng": -75.6972,
+    "location": {
+      "lat": 45.349,
+      "lng": -75.922,
+      "precision": "area",
+      "url": "https://mobilesyrup.com/2025/11/25/nokia-ottawa-ai-quantum-6g-campus/"
+    },
+    "hq": "Espoo, Finland",
+    "category": "ML Infrastructure",
+    "tags": [
+      "Network automation",
+      "6G",
+      "Optical networks",
+      "AI networking"
+    ],
+    "topics": [
+      "Network automation",
+      "6G",
+      "Optical networks",
+      "AI networking"
+    ],
+    "keywords": null,
+    "description": "Finnish network equipment maker with a major research campus in Ottawa.",
+    "about": "Nokia builds telecom and data centre networks. Its Ottawa engineers work on AI that runs networks, on 6G and on quantum-safe links. A new campus is under construction in Kanata North.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.nokia.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/nokia.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://mobilesyrup.com/2025/11/25/nokia-ottawa-ai-quantum-6g-campus/",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.nokia.com/newsroom/nokia-canada-breaks-ground-on-new-ottawa-innovation-campus-helping-to-shape-the-future-of-canadian-tech-leadership/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": null
+  },
+  {
     "id": "norbot",
     "name": "NorBot",
     "legal_name": "NorBot Technology",
@@ -26978,6 +28698,56 @@
     "review_note": null
   },
   {
+    "id": "nutanix",
+    "name": "Nutanix",
+    "legal_name": null,
+    "city": "Vancouver",
+    "municipality": null,
+    "province": "BC",
+    "country": "CA",
+    "lat": 49.2827,
+    "lng": -123.1207,
+    "location": null,
+    "hq": "San Jose, US",
+    "category": "ML Infrastructure",
+    "tags": [
+      "Agentic AI platform",
+      "Hybrid cloud",
+      "Kubernetes",
+      "Networking"
+    ],
+    "topics": [
+      "Agentic AI platform",
+      "Hybrid cloud",
+      "Kubernetes",
+      "Networking"
+    ],
+    "keywords": null,
+    "description": "US cloud software company with an engineering hub in Vancouver.",
+    "about": "Nutanix makes software for running applications and data across data centres and clouds. Vancouver engineers work on networking, cloud management and its platform for AI agents.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.nutanix.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/nutanix.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://techcouver.com/2026/05/14/nutanix-opens-vancouver-engineering-hub/",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": null
+  },
+  {
     "id": "nutramate",
     "name": "NutraMate",
     "legal_name": "NutraMate Technologies Inc.",
@@ -27164,6 +28934,76 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "nvidia",
+    "name": "NVIDIA",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": null,
+    "hq": "Santa Clara, US",
+    "category": "ML Infrastructure",
+    "tags": [
+      "GPUs",
+      "Generative AI",
+      "3D vision",
+      "Simulation",
+      "Robotics"
+    ],
+    "topics": [
+      "GPUs",
+      "Generative AI",
+      "3D vision",
+      "Simulation",
+      "Robotics"
+    ],
+    "keywords": null,
+    "description": "US chip maker with an AI research lab in Toronto.",
+    "about": "NVIDIA makes the processors used to train and run most large AI models. Its Toronto AI Lab researches generative vision models, 3D worlds, simulation and robotics.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.nvidia.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/nvidia.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://aisupercity.torontoglobal.ca/ecosystem-explorer/key-companies/",
+        "type": "municipal business directory",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://research.nvidia.com/labs/toronto-ai",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.utoronto.ca/news/u-t-computer-vision-expert-lead-new-nvidia-research-lab-toronto",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
     "review_note": null
   },
   {
@@ -27767,6 +29607,65 @@
     "status": "listed",
     "last_checked": "2026-12-24",
     "review_note": null
+  },
+  {
+    "id": "openai",
+    "name": "OpenAI",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": null,
+    "hq": "San Francisco, US",
+    "category": "LLMs & Agents",
+    "tags": [
+      "Large language models",
+      "Generative AI",
+      "AI agents",
+      "Foundation models"
+    ],
+    "topics": [
+      "Large language models",
+      "Generative AI",
+      "AI agents",
+      "Foundation models"
+    ],
+    "keywords": null,
+    "description": "US maker of ChatGPT, opening its first Canadian office in Toronto.",
+    "about": "OpenAI builds the GPT models and ChatGPT. It announced a downtown Toronto office in December 2026 and plans technical and business roles there.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://openai.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/openai.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://betakit.com/openai-to-open-office-in-toronto/",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://openai.com/index/opening-an-openai-office-in-canada/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": "The Toronto office was announced on 22 December 2026 and may not be open yet."
   },
   {
     "id": "opifiny",
@@ -28739,6 +30638,67 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "oxa",
+    "name": "Oxa",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": {
+      "lat": 43.65,
+      "lng": -79.378,
+      "precision": "postal code",
+      "url": "https://oxa.tech/contact/"
+    },
+    "hq": "Oxford, UK",
+    "category": "Mobility & Transport",
+    "tags": [
+      "Self-driving software",
+      "Autonomous vehicles",
+      "Industrial vehicles"
+    ],
+    "topics": [
+      "Self-driving software",
+      "Autonomous vehicles",
+      "Industrial vehicles"
+    ],
+    "keywords": null,
+    "description": "UK self-driving software company with a Toronto office.",
+    "about": "Oxa makes software that lets shuttles, industrial vehicles and other fleets drive themselves.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://oxa.tech/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/oxa.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://oxa.tech/contact/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://oxa.tech/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
     "review_note": null
   },
   {
@@ -31827,6 +33787,68 @@
     "review_note": null
   },
   {
+    "id": "qualcomm",
+    "name": "Qualcomm",
+    "legal_name": null,
+    "city": "Markham",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.8668,
+    "lng": -79.2663,
+    "location": {
+      "lat": 43.839,
+      "lng": -79.383,
+      "precision": "postal code",
+      "url": "https://www.yorklink.ca/qualcomms-office-lease-renewal-and-expansion-in-markham-builds-momentum-in-ontario"
+    },
+    "hq": "San Diego, US",
+    "category": "ML Infrastructure",
+    "tags": [
+      "Mobile chips",
+      "On-device AI",
+      "Chip design"
+    ],
+    "topics": [
+      "Mobile chips",
+      "On-device AI",
+      "Chip design"
+    ],
+    "keywords": null,
+    "description": "US mobile chip maker with an engineering office in Markham.",
+    "about": "Qualcomm designs chips for phones, cars and connected devices, including parts that run AI on the device. Markham engineers contribute to that AI work.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.qualcomm.com/",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://yorklink.ca/2026/07/22/markham-based-qualcomm-is-advancing-canadas-ai-revolution/",
+        "type": "municipal business directory",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.yorklink.ca/qualcomms-office-lease-renewal-and-expansion-in-markham-builds-momentum-in-ontario",
+        "type": "municipal business directory",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": null
+  },
+  {
     "id": "qualiteas",
     "name": "qualiTEAS",
     "legal_name": "qualiTEAS Inc.",
@@ -32896,6 +34918,65 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "recursion",
+    "name": "Recursion",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": null,
+    "hq": "Salt Lake City, US",
+    "category": "Healthcare & Bio",
+    "tags": [
+      "Drug discovery",
+      "Generative chemistry",
+      "Molecular modelling",
+      "Foundation models"
+    ],
+    "topics": [
+      "Drug discovery",
+      "Generative chemistry",
+      "Molecular modelling",
+      "Foundation models"
+    ],
+    "keywords": null,
+    "description": "US biotech that uses AI to find new medicines, with a Toronto hub.",
+    "about": "Recursion combines lab experiments with machine learning to look for new drugs. The Toronto team works on molecule design and chemistry models. Its Valence Labs research group is in Montréal.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.recursion.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/recursion.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://aisupercity.torontoglobal.ca/ecosystem-explorer/key-companies/",
+        "type": "municipal business directory",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://techtalent.ca/recursion-biotech-toronto-hq/",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
     "review_note": null
   },
   {
@@ -35008,6 +37089,71 @@
     "review_note": null
   },
   {
+    "id": "samsung-ai-center-toronto",
+    "name": "Samsung AI Center Toronto",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": {
+      "lat": 43.66,
+      "lng": -79.388,
+      "precision": "postal code",
+      "url": "https://research.samsung.com/aicenter_toronto"
+    },
+    "hq": "Suwon, South Korea",
+    "category": "Computer Vision",
+    "tags": [
+      "Computer vision",
+      "NLP",
+      "Multimodal AI",
+      "On-device AI"
+    ],
+    "topics": [
+      "Computer vision",
+      "NLP",
+      "Multimodal AI",
+      "On-device AI"
+    ],
+    "keywords": null,
+    "description": "Toronto research lab of South Korea's Samsung.",
+    "about": "The lab studies vision, language and multimodal models that can run on phones and other Samsung devices. It opened in 2018 in the MaRS Discovery District, beside the University of Toronto.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://research.samsung.com/",
+    "careers": null,
+    "github": null,
+    "logo": null,
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://aisupercity.torontoglobal.ca/ecosystem-explorer/key-companies/",
+        "type": "municipal business directory",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://research.samsung.com/aicenter_toronto",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": null
+  },
+  {
     "id": "sanctuary-ai",
     "name": "Sanctuary AI",
     "legal_name": null,
@@ -35075,6 +37221,130 @@
       "precision": "postal code",
       "url": "https://www.google.com/maps/search/?api=1&query=Sanctuary+Cognitive+Systems+Corporation+425+W+6th+Ave+Vancouver"
     }
+  },
+  {
+    "id": "sanofi",
+    "name": "Sanofi",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": null,
+    "hq": "Paris, France",
+    "category": "Healthcare & Bio",
+    "tags": [
+      "Drug discovery",
+      "Clinical AI",
+      "Machine learning",
+      "Vaccines"
+    ],
+    "topics": [
+      "Drug discovery",
+      "Clinical AI",
+      "Machine learning",
+      "Vaccines"
+    ],
+    "keywords": null,
+    "description": "French drug and vaccine maker with an AI Centre of Excellence in Toronto.",
+    "about": "Sanofi develops medicines and vaccines. Its Toronto AI centre uses machine learning to choose drug targets, design molecules and learn from clinical data.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.sanofi.ca/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/sanofi.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://aisupercity.torontoglobal.ca/ecosystem-explorer/key-companies/",
+        "type": "municipal business directory",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.sanofi.ca/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": null
+  },
+  {
+    "id": "sap-labs-canada",
+    "name": "SAP Labs Canada",
+    "legal_name": null,
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "location": {
+      "lat": 45.502,
+      "lng": -73.568,
+      "precision": "postal code",
+      "url": "https://news.sap.com/canada/?p=1904"
+    },
+    "hq": "Walldorf, Germany",
+    "category": "Enterprise AI",
+    "tags": [
+      "Business software",
+      "Analytics",
+      "Databases",
+      "Applied AI"
+    ],
+    "topics": [
+      "Business software",
+      "Analytics",
+      "Databases",
+      "Applied AI"
+    ],
+    "keywords": null,
+    "description": "Canadian research and development arm of German software company SAP.",
+    "about": "SAP Labs Canada builds analytics, database and customer software and does AI research for SAP. It has labs in Montréal, Vancouver and Waterloo.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.sap.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/sap-labs-canada.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://news.sap.com/canada/?p=1904",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.sap.com/india/about/company/innovation/labs.html",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": "The AI source page was read through search results."
   },
   {
     "id": "sapien",
@@ -35863,6 +38133,56 @@
     "review_note": null
   },
   {
+    "id": "servicenow-research",
+    "name": "ServiceNow Research",
+    "legal_name": null,
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "location": null,
+    "hq": "Santa Clara, US",
+    "category": "LLMs & Agents",
+    "tags": [
+      "Large language models",
+      "AI agents",
+      "Multimodal AI",
+      "AI research"
+    ],
+    "topics": [
+      "Large language models",
+      "AI agents",
+      "Multimodal AI",
+      "AI research"
+    ],
+    "keywords": null,
+    "description": "Research group of US software company ServiceNow, mostly based in Montréal.",
+    "about": "The group studies language models and AI agents for office software. It grew from Element AI, the Montréal company ServiceNow bought.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.servicenow.com/research/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/servicenow-research.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.servicenow.com/research/contact.html",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": "The source page blocks automated checks and was read through search results."
+  },
+  {
     "id": "shakudo",
     "name": "Shakudo",
     "legal_name": null,
@@ -36317,6 +38637,65 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "sierra",
+    "name": "Sierra",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": null,
+    "hq": "San Francisco, US",
+    "category": "LLMs & Agents",
+    "tags": [
+      "AI agents",
+      "Customer service",
+      "Voice agents",
+      "Conversational AI"
+    ],
+    "topics": [
+      "AI agents",
+      "Customer service",
+      "Voice agents",
+      "Conversational AI"
+    ],
+    "keywords": null,
+    "description": "US maker of AI customer service agents, with a Toronto office.",
+    "about": "Sierra gives companies an AI agent that answers customers by chat and phone and can complete tasks such as returns.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://sierra.ai/",
+    "careers": "https://sierra.ai/careers",
+    "github": null,
+    "logo": "logos/sierra.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://sierra.ai/careers",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://techtalent.ca/american-tech-firms-canadian-office-2026/",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
     "review_note": null
   },
   {
@@ -36960,6 +39339,70 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "snowflake",
+    "name": "Snowflake",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": {
+      "lat": 43.642,
+      "lng": -79.382,
+      "precision": "postal code",
+      "url": "https://www.snowflake.com/en/news/press-releases/snowflake-expands-canadian-footprint-with-opening-of-new-toronto-office"
+    },
+    "hq": "United States",
+    "category": "ML Infrastructure",
+    "tags": [
+      "Data platforms",
+      "Data sharing",
+      "Analytics",
+      "AI/ML workloads"
+    ],
+    "topics": [
+      "Data platforms",
+      "Data sharing",
+      "Analytics",
+      "AI/ML workloads"
+    ],
+    "keywords": null,
+    "description": "US cloud data company with an engineering hub in Toronto.",
+    "about": "Snowflake runs a cloud platform where companies store, share and analyse data and run AI workloads. Its Toronto engineers build core parts of that platform.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.snowflake.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/snowflake.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://aisupercity.torontoglobal.ca/ecosystem-explorer/key-companies/",
+        "type": "municipal business directory",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.snowflake.com/en/news/press-releases/snowflake-expands-canadian-footprint-with-opening-of-new-toronto-office",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
     "review_note": null
   },
   {
@@ -40131,6 +42574,56 @@
     "review_note": null
   },
   {
+    "id": "tenstorrent",
+    "name": "Tenstorrent",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": null,
+    "hq": "Santa Clara, US",
+    "category": "ML Infrastructure",
+    "tags": [
+      "AI chips",
+      "RISC-V",
+      "Open-source software",
+      "Inference"
+    ],
+    "topics": [
+      "AI chips",
+      "RISC-V",
+      "Open-source software",
+      "Inference"
+    ],
+    "keywords": null,
+    "description": "AI chip company founded in Toronto and now based in California.",
+    "about": "Tenstorrent designs AI processors and RISC-V computer cores. It moved its headquarters to Santa Clara in 2023, but BetaKit reports that Toronto is still its largest office.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://tenstorrent.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/tenstorrent.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://betakit.com/tenstorrent-secures-1-5-billion-usd-at-6-2-billion-valuation-to-challenge-gpu-dominance/",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": null
+  },
+  {
     "id": "terramera",
     "name": "Terramera",
     "legal_name": null,
@@ -40367,6 +42860,56 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "thales",
+    "name": "Thales",
+    "legal_name": null,
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "location": null,
+    "hq": "Paris, France",
+    "category": "Industrial AI",
+    "tags": [
+      "Trustworthy AI",
+      "Aerospace",
+      "Air traffic",
+      "Defence"
+    ],
+    "topics": [
+      "Trustworthy AI",
+      "Aerospace",
+      "Air traffic",
+      "Defence"
+    ],
+    "keywords": null,
+    "description": "French aerospace and defence company with an AI research team in Québec.",
+    "about": "Thales builds systems for aviation, defence and security. Its cortAIx team works with Québec researchers on AI for safety-critical uses such as air travel.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.thalesgroup.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/thales.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.mitacs.ca/our-innovation-insights/thales-builds-safer-skies-in-quebec-with-mitacs-fueled-ai-research/",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
     "review_note": null
   },
   {
@@ -40832,6 +43375,56 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
+    "review_note": null
+  },
+  {
+    "id": "torc-robotics",
+    "name": "Torc Robotics",
+    "legal_name": null,
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "location": null,
+    "hq": "Blacksburg, US",
+    "category": "Mobility & Transport",
+    "tags": [
+      "Autonomous trucks",
+      "Computer vision",
+      "Perception",
+      "Machine learning"
+    ],
+    "topics": [
+      "Autonomous trucks",
+      "Computer vision",
+      "Perception",
+      "Machine learning"
+    ],
+    "keywords": null,
+    "description": "US self-driving truck company with a computer vision team in Montréal.",
+    "about": "Torc develops driverless long-haul trucks. It came to Montréal in 2023 by buying Algolux, a local computer vision company.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://torc.ai/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/torc-robotics.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://torc.ai/contact/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
     "review_note": null
   },
   {
@@ -41762,6 +44355,70 @@
     "review_note": null
   },
   {
+    "id": "uber",
+    "name": "Uber",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": {
+      "lat": 43.671,
+      "lng": -79.383,
+      "precision": "area",
+      "url": "https://torontolife.com/style/inside-ubers-new-toronto-engineering-hub-with-indoor-mini-putt-e-scooters-and-kombucha-on-tap/"
+    },
+    "hq": "San Francisco, US",
+    "category": "Mobility & Transport",
+    "tags": [
+      "Ride hailing",
+      "Mapping",
+      "Routing",
+      "Optimization"
+    ],
+    "topics": [
+      "Ride hailing",
+      "Mapping",
+      "Routing",
+      "Optimization"
+    ],
+    "keywords": null,
+    "description": "US ride and delivery company with a large engineering hub in Toronto.",
+    "about": "Uber matches riders, drivers and deliveries. Toronto engineers build mapping, routing and other core systems for the app.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.uber.com/",
+    "careers": "https://jobs.uber.com/en/locations/toronto/",
+    "github": null,
+    "logo": "logos/uber.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://aisupercity.torontoglobal.ca/ecosystem-explorer/key-companies/",
+        "type": "municipal business directory",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://torontolife.com/style/inside-ubers-new-toronto-engineering-hub-with-indoor-mini-putt-e-scooters-and-kombucha-on-tap/",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": null
+  },
+  {
     "id": "ubisoft-la-forge",
     "name": "Ubisoft La Forge",
     "legal_name": null,
@@ -41771,6 +44428,13 @@
     "country": "CA",
     "lat": 45.5019,
     "lng": -73.5674,
+    "location": {
+      "lat": 45.526,
+      "lng": -73.599,
+      "precision": "postal code",
+      "url": "https://en.wikipedia.org/wiki/Peck_Building"
+    },
+    "hq": "Paris area, France",
     "category": "Media & Creative",
     "tags": [
       "Gaming",
@@ -41823,13 +44487,7 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": null,
-    "location": {
-      "lat": 45.526,
-      "lng": -73.599,
-      "precision": "postal code",
-      "url": "https://en.wikipedia.org/wiki/Peck_Building"
-    }
+    "review_note": null
   },
   {
     "id": "uken-games",
@@ -42013,6 +44671,56 @@
     "review_note": null
   },
   {
+    "id": "unilever-horizon3-labs",
+    "name": "Unilever Horizon3 Labs",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": null,
+    "hq": "London, UK",
+    "category": "Enterprise AI",
+    "tags": [
+      "AI agents",
+      "Demand forecasting",
+      "Procurement",
+      "Applied AI"
+    ],
+    "topics": [
+      "AI agents",
+      "Demand forecasting",
+      "Procurement",
+      "Applied AI"
+    ],
+    "keywords": null,
+    "description": "Toronto AI lab of UK consumer goods maker Unilever.",
+    "about": "Horizon3 Labs builds AI for the parent company, including demand forecasts, purchasing tools and software agents. Unilever is a sponsor of the Vector Institute.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.unilever.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/unilever-horizon3-labs.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://aisupercity.torontoglobal.ca/ecosystem-explorer/key-companies/",
+        "type": "municipal business directory",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": null
+  },
+  {
     "id": "unisystech",
     "name": "Unisystech",
     "legal_name": "Unisystech Consulting Inc.",
@@ -42056,6 +44764,66 @@
     "status": "listed",
     "last_checked": "2026-12-24",
     "review_note": "Listing rests on a federal grant record; no website confirmed."
+  },
+  {
+    "id": "unity",
+    "name": "Unity",
+    "legal_name": null,
+    "city": "Montréal",
+    "municipality": null,
+    "province": "QC",
+    "country": "CA",
+    "lat": 45.5019,
+    "lng": -73.5674,
+    "location": null,
+    "hq": "San Francisco, US",
+    "category": "Media & Creative",
+    "tags": [
+      "Game engine",
+      "Real-time 3D",
+      "Generative AI",
+      "Machine learning"
+    ],
+    "topics": [
+      "Game engine",
+      "Real-time 3D",
+      "Generative AI",
+      "Machine learning"
+    ],
+    "keywords": null,
+    "description": "US maker of the Unity game engine, with a large Montréal studio.",
+    "about": "Unity makes software for building games and 3D apps. Montréal teams work on the engine, and job postings there cover AI assistants and advertising models.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://unity.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/unity.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://www.montrealinternational.com/en/?p=11350",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://careers.unity.com/en/position/6075600",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": "The AI lab source is from 2019, and the job posting may expire."
   },
   {
     "id": "upside-robotics",
@@ -44125,6 +46893,7 @@
       "precision": "postal code",
       "url": "https://wayve.ai/company/"
     },
+    "hq": "London, UK",
     "category": "Mobility & Transport",
     "tags": [
       "Autonomous driving",
@@ -44172,7 +46941,7 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-28",
-    "review_note": "Canadian office of a company based in London, UK."
+    "review_note": null
   },
   {
     "id": "weevva",
@@ -45013,6 +47782,54 @@
       {
         "checked_on": "2026-12-28",
         "url": "https://betakit.com/?p=385657",
+        "type": "news report",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-28",
+    "review_note": null
+  },
+  {
+    "id": "xero",
+    "name": "Xero",
+    "legal_name": null,
+    "city": "Vancouver",
+    "municipality": null,
+    "province": "BC",
+    "country": "CA",
+    "lat": 49.2827,
+    "lng": -123.1207,
+    "location": null,
+    "hq": "Wellington, New Zealand",
+    "category": "Fintech",
+    "tags": [
+      "Accounting",
+      "Small business",
+      "AI assistants"
+    ],
+    "topics": [
+      "Accounting",
+      "Small business",
+      "AI assistants"
+    ],
+    "keywords": null,
+    "description": "New Zealand accounting software company with a product and tech hub in Vancouver.",
+    "about": "Xero makes online accounting software for small businesses. Its Vancouver hub, announced in 2026, works on the accounting engine and the AI plans built on it.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://www.xero.com/",
+    "careers": null,
+    "github": null,
+    "logo": "logos/xero.png",
+    "evidence": [
+      {
+        "checked_on": "2026-12-28",
+        "url": "https://techcouver.com/2026/04/29/xero-technology-hub-vancouver-toaccelerate-ai/",
         "type": "news report",
         "supports": [
           "identity",
