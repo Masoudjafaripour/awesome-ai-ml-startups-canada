@@ -211,7 +211,7 @@ function renderMap(zoom){
   show(state.streets,streets);show(state.regions,!streets);show(state.neighbours,!streets);state.neighbours?.bringToBack();
   el('mapCaption').textContent=streets?'Pins mark each company’s postal code area, not its exact door. Where pins are crowded, a line leads to the real spot. Select one for details.':'Select a province or a marker to filter. Select a city for its street map.';
   const missing=streets&&state.city?state.filtered.filter(c=>!c.location):[];
-  if(missing.length)el('mapCaption').insertAdjacentHTML('beforeend',` Not on the map, no address found: ${missing.map(c=>`<button type="button" class="text-button" data-open="${html(c.id)}">${html(c.name)}</button>`).join(', ')}.`);
+  if(missing.length)el('mapCaption').insertAdjacentHTML('beforeend',` No address found, so shown at the city centre: ${missing.map(c=>`<button type="button" class="text-button" data-open="${html(c.id)}">${html(c.name)}</button>`).join(', ')}.`);
   state.markers.clearLayers();state.labels.clearLayers();
   if(streets){renderCompanyPins();return;}
   if(state.regions)state.regions.setStyle(regionStyle);
@@ -261,8 +261,9 @@ function showCity(city){
   // Filtered: frame every match. Otherwise leave out a few distant companies only where they would shrink a busy city.
   const inCity=list=>list.filter(c=>c.city===city.city&&c.province===city.province&&c.location),matching=inCity(state.filtered),all=inCity(state.companies),filtered=matching.length>0&&matching.length<all.length;
   const here=(filtered?matching:all).map(c=>L.latLng(c.location.lat,c.location.lng));
-  const centre=L.latLng(city.lat,city.lng),near=here.filter(p=>p.distanceTo(centre)<15000),points=!filtered&&near.length>=10&&here.length-near.length<=near.length*.05?near:here;
-  if(!points.length){state.map.setView(centre,12,{animate:false});return;}
+  const centre=L.latLng(city.lat,city.lng),near=here.filter(p=>p.distanceTo(centre)<15000),points=!filtered&&near.length>=10&&here.length-near.length<=near.length*.05?[...near]:[...here];
+  if((filtered?state.filtered:state.companies).some(c=>c.city===city.city&&c.province===city.province&&!c.location))points.push(centre);
+  if(points.length<2&&!here.length){state.map.setView(centre,12,{animate:false});return;}
   const bounds=L.latLngBounds(points),zoom=Math.floor(state.map.getBoundsZoom(bounds,false,L.point(80,80)));
   state.map.setView(bounds.getCenter(),Math.max(STREET_ZOOM,Math.min(zoom,14)),{animate:false});
 }
@@ -282,7 +283,17 @@ function renderCompanyPins(){
   for(const group of AtlasCore.clusterPoints(located,32)){
     if(group.members.length<=PIN_GROUP)pins.push(...group.members);else crowds.push({...group.members[0],fixed:true,members:group.members});
   }
+  // Companies with no known address share one marker at the city centre, so none is left off the map.
+  const unplaced=new Map();
+  for(const c of state.filtered.filter(c=>!c.location)){const key=`${c.province}:${c.city}`;if(!unplaced.has(key))unplaced.set(key,[]);unplaced.get(key).push(c);}
+  for(const companies of unplaced.values())pins.push({...at(companies[0].lat,companies[0].lng),unplaced:companies});
   for(const pin of AtlasCore.spreadPoints([...crowds,...pins],40)){
+    if(pin.unplaced){
+      const n=pin.unplaced.length;
+      add(state.map.layerPointToLatLng([pin.x,pin.y]),L.divIcon({className:'',html:`<div class="company-pin unplaced">${n}</div>`,iconSize:[36,36]}),
+        `${n} ${n===1?'company':'companies'} in ${pin.unplaced[0].city} with no address found`,`<p class="pin-note">No address found. Shown at the city centre.</p>${list(pin.unplaced)}`);
+      continue;
+    }
     if(pin.members){
       const companies=pin.members.map(m=>m.company),bounds=L.latLngBounds(pin.members.map(m=>[m.lat,m.lng]));
       const together=bounds.getNorthEast().equals(bounds.getSouthWest())||state.map.getZoom()>=state.map.getMaxZoom();

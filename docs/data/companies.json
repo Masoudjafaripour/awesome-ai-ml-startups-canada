@@ -69,7 +69,12 @@
     "country": "CA",
     "lat": 50.6998,
     "lng": -119.2691,
-    "location": null,
+    "location": {
+      "lat": 50.704,
+      "lng": -119.287,
+      "precision": "postal code",
+      "url": "https://4ag.ai/contact/"
+    },
     "category": "Robotics",
     "tags": [
       "Harvesting robots",
@@ -1829,7 +1834,12 @@
     "country": "CA",
     "lat": 49.32,
     "lng": -123.0724,
-    "location": null,
+    "location": {
+      "lat": 49.315,
+      "lng": -123.098,
+      "precision": "postal code",
+      "url": "https://underwaterrobotics.ca/contact-us/"
+    },
     "category": "Robotics",
     "tags": [
       "Underwater robots",
@@ -3802,7 +3812,12 @@
     "country": "CA",
     "lat": 49.2827,
     "lng": -123.1207,
-    "location": null,
+    "location": {
+      "lat": 49.261,
+      "lng": -123.25,
+      "precision": "postal code",
+      "url": "https://bayesstudio.com/"
+    },
     "category": "Computer Vision",
     "tags": [
       "Wildfire detection",
@@ -5435,7 +5450,13 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": null
+    "review_note": null,
+    "location": {
+      "lat": 45.507,
+      "lng": -73.569,
+      "precision": "postal code",
+      "url": "https://botpress.com/careers"
+    }
   },
   {
     "id": "brainbox-ai",
@@ -6426,7 +6447,12 @@
     "country": "CA",
     "lat": 49.2488,
     "lng": -122.9805,
-    "location": null,
+    "location": {
+      "lat": 49.196,
+      "lng": -122.996,
+      "precision": "postal code",
+      "url": "https://cellula.com/locations/"
+    },
     "category": "Robotics",
     "tags": [
       "Underwater robots",
@@ -9559,7 +9585,13 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": "A large financial cooperative, not a startup. The AI partnership was announced in 2022."
+    "review_note": "A large financial cooperative, not a startup. The AI partnership was announced in 2022.",
+    "location": {
+      "lat": 46.821,
+      "lng": -71.179,
+      "precision": "postal code",
+      "url": "https://www.desjardins.com/privacy-policy"
+    }
   },
   {
     "id": "diagnos",
@@ -10443,7 +10475,13 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": null
+    "review_note": null,
+    "location": {
+      "lat": 43.655,
+      "lng": -79.675,
+      "precision": "postal code",
+      "url": "https://www.e-zinc.ca/contact/"
+    }
   },
   {
     "id": "eagle-eyes-search",
@@ -16434,7 +16472,13 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": "Guidewire acquired its insurance business, technology and team. Confirm current status."
+    "review_note": "Guidewire acquired its insurance business, technology and team. Confirm current status.",
+    "location": {
+      "lat": 43.647,
+      "lng": -79.376,
+      "precision": "postal code",
+      "url": "https://www.integrate.ai/request-a-demo"
+    }
   },
   {
     "id": "intelligence-industrielle",
@@ -16503,7 +16547,12 @@
     "country": "CA",
     "lat": 49.2664,
     "lng": -122.7693,
-    "location": null,
+    "location": {
+      "lat": 49.246,
+      "lng": -122.762,
+      "precision": "postal code",
+      "url": "https://ise.bc.ca/"
+    },
     "category": "Robotics",
     "tags": [
       "Underwater robots",
@@ -24870,7 +24919,12 @@
     "country": "CA",
     "lat": 49.2827,
     "lng": -123.1207,
-    "location": null,
+    "location": {
+      "lat": 49.278,
+      "lng": -123.118,
+      "precision": "postal code",
+      "url": "https://norbot.ca/privacy-policy/"
+    },
     "category": "Robotics",
     "tags": [
       "Service robots",
@@ -25423,7 +25477,12 @@
     "country": "CA",
     "lat": 49.2488,
     "lng": -122.9805,
-    "location": null,
+    "location": {
+      "lat": 49.252,
+      "lng": -122.919,
+      "precision": "postal code",
+      "url": "https://nupeak.com/"
+    },
     "category": "Robotics",
     "tags": [
       "Harvesting robots",
@@ -31183,7 +31242,13 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": null
+    "review_note": null,
+    "location": {
+      "lat": 43.659,
+      "lng": -79.382,
+      "precision": "postal code",
+      "url": "https://rbcborealis.com/careers/"
+    }
   },
   {
     "id": "real-life-robotics",
@@ -32122,7 +32187,12 @@
     "country": "CA",
     "lat": 49.2488,
     "lng": -122.9805,
-    "location": null,
+    "location": {
+      "lat": 49.253,
+      "lng": -123.011,
+      "precision": "postal code",
+      "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2024-2025-Q4-1029609,current"
+    },
     "category": "Robotics",
     "tags": [
       "Mining",
@@ -32544,7 +32614,13 @@
     ],
     "status": "listed",
     "last_checked": "2026-12-24",
-    "review_note": null
+    "review_note": null,
+    "location": {
+      "lat": 53.493,
+      "lng": -113.497,
+      "precision": "postal code",
+      "url": "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2024-2025-Q4-1028808,current"
+    }
   },
   {
     "id": "robotiq",
@@ -35877,7 +35953,12 @@
     "country": "CA",
     "lat": 49.2827,
     "lng": -123.1207,
-    "location": null,
+    "location": {
+      "lat": 49.284,
+      "lng": -123.114,
+      "precision": "postal code",
+      "url": "https://www.cbinsights.com/company/spexi-geospatial"
+    },
     "category": "Geospatial",
     "tags": [
       "Drones",
@@ -42936,7 +43017,12 @@
     "country": "CA",
     "lat": 49.2827,
     "lng": -123.1207,
-    "location": null,
+    "location": {
+      "lat": 49.283,
+      "lng": -123.121,
+      "precision": "postal code",
+      "url": "https://www.sec.gov/Archives/edgar/data/1997403/000137647426000218/zena-20241231_20fz.htm"
+    },
     "category": "Robotics",
     "tags": [
       "Drones",

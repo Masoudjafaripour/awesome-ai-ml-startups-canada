@@ -195,7 +195,7 @@ class Site(unittest.TestCase):
             self.assertTrue(small.evaluate('''() => { const m = document.querySelector('#map').getBoundingClientRect();
                 return [...document.querySelectorAll('.company-pin')].every(e => { const p = e.getBoundingClientRect();
                     return p.left >= m.left && p.right <= m.right && p.top >= m.top && p.bottom <= m.bottom; }); }'''), query)
-            self.assertEqual(small.locator('.company-pin').count() + small.locator('#mapCaption button').count(), self.count(small))
+            self.assertEqual(small.locator('.company-pin:not(.unplaced)').count() + small.locator('#mapCaption button').count(), self.count(small))
         toronto = self.open('?province=ON&city=Toronto')
         self.assertIn('Waabi', toronto.inner_text('#mapCaption'))
         self.assertEqual(self.errors, [])
@@ -310,6 +310,17 @@ class Site(unittest.TestCase):
             outside = page.evaluate('''() => { const b = state.map.getBounds();
                 return state.filtered.filter(x => x.location && !b.contains([x.location.lat, x.location.lng])).map(x => x.name); }''')
             self.assertEqual(outside, [], query)
+
+    def test_every_company_is_on_the_map(self):
+        page = self.open()
+        missing = page.evaluate('''() => { const shown = () => [...document.querySelectorAll('#map .atlas-pin, #map .company-pin')]
+                .reduce((n, e) => n + (e.matches('.atlas-pin, .unplaced') ? Number(e.textContent) : 1), 0);
+            const bad = shown() === state.filtered.length ? [] : ['Canada'];
+            const places = new Map(state.companies.map(c => [c.province + c.city, c]));
+            for (const c of places.values()) { setPlace(c.province, c.city);
+                if (state.map.getZoom() < STREET_ZOOM || shown() !== state.filtered.length) bad.push(c.city); }
+            return bad; }''')
+        self.assertEqual(missing, [])
 
     def test_details_link_and_suggestion(self):
         page = self.open('?company=waabi')
