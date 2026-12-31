@@ -11,11 +11,11 @@ A company is listed when a source shows who it is, where it works and what it do
 ## Companies by city
 
 <!-- companies:start -->
-**745 companies in 98 cities and communities, across 13 provinces and territories.**
+**746 companies in 98 cities and communities, across 13 provinces and territories.**
 
 \* Has an office in Canada, with headquarters in another country.
 
-[Toronto](#toronto) (166) · [Montréal](#montréal) (99) · [Vancouver](#vancouver) (90) · [Calgary](#calgary) (46) · [Edmonton](#edmonton) (36) · [Ottawa](#ottawa) (35) · [Kitchener](#kitchener) (21) · [Québec City](#québec-city) (17) · [Waterloo](#waterloo) (14) · [Markham](#markham) (11) · [Burnaby](#burnaby) (10) · [Winnipeg](#winnipeg) (10) · [Fredericton](#fredericton) (9) · [Halifax](#halifax) (9) · [North York](#north-york) (8) · [St. John's](#st-johns) (8) · [Mississauga](#mississauga) (7) · [Hamilton](#hamilton) (6) · [London](#london) (6) · [Richmond Hill](#richmond-hill) (6) · [Saskatoon](#saskatoon) (6) · [Sherbrooke](#sherbrooke) (6) · [Victoria](#victoria) (6) · [Dartmouth](#dartmouth) (5) · [Sudbury](#sudbury) (5) · [North Vancouver](#north-vancouver) (4) · [Oakville](#oakville) (4) · [Regina](#regina) (4) · [More communities](#more-communities) (91) · [Early listings](#early-listings) (43)
+[Toronto](#toronto) (167) · [Montréal](#montréal) (99) · [Vancouver](#vancouver) (90) · [Calgary](#calgary) (46) · [Edmonton](#edmonton) (36) · [Ottawa](#ottawa) (35) · [Kitchener](#kitchener) (21) · [Québec City](#québec-city) (17) · [Waterloo](#waterloo) (14) · [Markham](#markham) (11) · [Burnaby](#burnaby) (10) · [Winnipeg](#winnipeg) (10) · [Fredericton](#fredericton) (9) · [Halifax](#halifax) (9) · [North York](#north-york) (8) · [St. John's](#st-johns) (8) · [Mississauga](#mississauga) (7) · [Hamilton](#hamilton) (6) · [London](#london) (6) · [Richmond Hill](#richmond-hill) (6) · [Saskatoon](#saskatoon) (6) · [Sherbrooke](#sherbrooke) (6) · [Victoria](#victoria) (6) · [Dartmouth](#dartmouth) (5) · [Sudbury](#sudbury) (5) · [North Vancouver](#north-vancouver) (4) · [Oakville](#oakville) (4) · [Regina](#regina) (4) · [More communities](#more-communities) (91) · [Early listings](#early-listings) (43)
 
 ### Toronto
 
@@ -30,6 +30,7 @@ A company is listed when a source shows who it is, where it works and what it do
 | [Ada](https://www.ada.cx/) | LLMs & Agents | AI agents that answer customer service questions for large companies. |
 | [Alexi](https://www.alexi.com/) | Enterprise AI | AI platform for legal research, drafting and analysis at law firms. |
 | [Altis Labs](https://www.altislabs.com/) | Healthcare & Bio | Predicts cancer treatment outcomes from medical images for clinical trials. |
+| [APLAI](https://apl.ai) | LLMs & Agents | Free approval-first AI job-application skill built in Toronto that searches live employer ATS postings, tailors 1-page PDFs locally, and submits approved applications. |
 | [Arcanus Aerial Systems](https://arcanus.ca/) | Robotics | AI-enabled drones and counter-drone systems for defence. |
 | [ArenaX Labs](https://www.arenaxlabs.com/) | Media & Creative | Maker of the game AI Arena, now building ways to evaluate robots and learning agents. |
 | [Armilla AI](https://www.armilla.ai/) | Fintech | Liability insurance for companies that build and deploy AI. |
