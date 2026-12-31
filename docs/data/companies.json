@@ -2293,6 +2293,72 @@
     "review_note": null
   },
   {
+    "id": "aplai",
+    "name": "APLAI",
+    "legal_name": null,
+    "city": "Toronto",
+    "municipality": null,
+    "province": "ON",
+    "country": "CA",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "location": null,
+    "hq": null,
+    "category": "LLMs & Agents",
+    "tags": [
+      "AI agents",
+      "Job applications",
+      "Careers"
+    ],
+    "topics": [
+      "AI agents",
+      "Job applications",
+      "Careers"
+    ],
+    "keywords": null,
+    "description": "Free approval-first AI job-application skill built in Toronto that searches live employer ATS postings, tailors 1-page PDFs locally, and submits approved applications.",
+    "about": "APLAI (apl.ai) is a free job-application skill for Meta Muse with portable packs for Claude, ChatGPT, Codex, Cursor, and Grok Build. It reads a candidate's resume once, queries public employer ATS boards directly, compiles tailored 1-page PDFs from confirmed facts with an ATS Match Score Card, pauses for explicit human approval, submits real forms, and sends self-sent Gmail receipts.",
+    "size": null,
+    "ai_team": null,
+    "website": "https://apl.ai",
+    "careers": null,
+    "github": "https://github.com/knat01/aplai-free-job-agent",
+    "logo": null,
+    "evidence": [
+      {
+        "checked_on": "2026-12-30",
+        "url": "https://apl.ai/",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-30",
+        "url": "https://apl.ai/toronto",
+        "type": "official company website",
+        "supports": [
+          "location",
+          "ai_activity"
+        ]
+      },
+      {
+        "checked_on": "2026-12-30",
+        "url": "https://apl.ai/llms.txt",
+        "type": "official company website",
+        "supports": [
+          "identity",
+          "location",
+          "ai_activity"
+        ]
+      }
+    ],
+    "status": "listed",
+    "last_checked": "2026-12-30",
+    "review_note": null
+  },
+  {
     "id": "appetronix",
     "name": "Appetronix",
     "legal_name": null,
